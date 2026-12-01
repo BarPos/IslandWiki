@@ -6,7 +6,7 @@ This guide leads through the '''first day''': from waking up to going to bed wit
 * A {{i|Handline}} and two {{i|Tin of beans|tins of beans}} in the trunk, in the shack.
 * A leaky [[rowboat]] at the dock.
 * A cracked [[phone]].
-* A [[Bank#The loan|loan]] of $1,800, of which $45.00 are due on the fourth day.
+* A [[Bank#The loan|loan]] of $600, of which $45.00 are due on the fourth day.
 
 == Morning: the line ==
 # Go into the shack and press {{key|E}} at the trunk. Take the handline. Press {{key|1}} over it, so that {{key|1}} takes it into the hand from now on.

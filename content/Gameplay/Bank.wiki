@@ -2,9 +2,11 @@
 A '''bank''' is in every [[town]], and in an app on the [[phone]].
 
 == The loan ==
-Every home comes with a loan of $1,800. $45.00 are due every seven days, the first time at noon of the fourth day. The bank rings the day before. The player can pay any part of it at any time, at the counter or with the app.
+Every home comes with a loan of $600. $45.00 are due every seven days, the first time at noon of the fourth day. The bank rings the day before. The player can pay any part of it at any time, at the counter or with the app.
 
 A missed payment costs $12.00. Once a week 1% of what is owed is added.
+
+Paid on every day it is due, the loan is gone after 15 instalments; paying more ends it sooner. Whoever owes nothing has no bank days. A bill that cannot be paid, from the [[Death|clinic]] for example, starts a new debt, which is due in one to two weeks.
 
 == Savings ==
 Money put aside brings about 1.5% a week.

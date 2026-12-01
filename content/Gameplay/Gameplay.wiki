@@ -1,5 +1,5 @@
 # Gameplay
-'''Island? I Hardly Know Her''' is a survival tycoon for one to six players. The player wakes up on a small island with a leaky boat, a handline and a loan of $1,800, and ends, if the player ends at all, with a company, a seaplane and a golden toilet.
+'''Island? I Hardly Know Her''' is a survival tycoon for one to six players. The player wakes up on a small island with a leaky boat, a handline and a loan of $600, and ends, if the player ends at all, with a company, a seaplane and a golden toilet.
 
 == A life in stages ==
 # '''The first days.''' [[Fishing]], [[Beachcombing|collecting]], [[Captain Doug]], the market, and the [[bank]] on the fourth day.
