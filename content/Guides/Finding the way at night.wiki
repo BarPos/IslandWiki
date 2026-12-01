@@ -1,0 +1,10 @@
+# Tutorial:Finding the way at night
+This guide is about '''getting home''' after 19:00.
+
+# Follow a pin: [[Map]], the player's own island, "follow". The arrow at the top of the screen points there all night.
+# No phone: a {{i|Compass}}, and knowing where the player lives.
+# A {{i|Torch}} shows what is in front of the player, rocks for example. Row slowly.
+# No moon, no stars, no phone: anchor ({{key|F}}) and wait. A boat at anchor with nobody at the oars takes hardly any water.
+# [[Captain Doug]] sees in the dark.
+
+[[Category:Guides]]

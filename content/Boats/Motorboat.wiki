@@ -1,0 +1,12 @@
+# Motorboat
+{{infobox
+| picture = motorboat
+| Top speed = 12 m/s
+| Cargo = 160 kg
+| Price = $1,150
+| Tank = 45 L
+}}
+A '''motorboat''' is fast. It is also the better taxi: four people fit in.
+
+{{nav|Boats}}
+[[Category:Boats]]

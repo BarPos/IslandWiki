@@ -1,0 +1,13 @@
+# Painted rock
+{{item}}
+A '''painted rock''' has a gull on it, perhaps, or a hat. [[Visitors]] buy it.
+
+{{obtaining}}
+
+== Usage ==
+Called ''authentic'' it brings more than twice as much, and one time in eight somebody local hears it.
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

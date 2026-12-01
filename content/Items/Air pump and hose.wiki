@@ -1,0 +1,16 @@
+# Air pump and hose
+{{item}}
+An '''air pump and hose''' gives air to a friend in a {{i|Diving helmet}}, as far as thirty metres away.
+
+{{obtaining}}
+
+== Usage ==
+It is held in the hands, and {{key|R}} is held to pump. {{key|T}} pulls at the hose. See [[Diving]].
+
+{{usage}}
+
+== Trivia ==
+* It cannot be put down. It has to be somebody's job.
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Diving gear]]

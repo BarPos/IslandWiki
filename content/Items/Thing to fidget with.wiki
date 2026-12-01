@@ -1,0 +1,10 @@
+# Thing to fidget with
+{{item}}
+A '''thing to fidget with''' turns. It goes on turning.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

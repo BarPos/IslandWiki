@@ -1,0 +1,13 @@
+# Plank
+{{item}}
+A '''plank''' is what houses, docks and nearly everything else is made of.
+
+{{obtaining}}
+
+== Usage ==
+Driftwood gives two.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

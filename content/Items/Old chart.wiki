@@ -1,0 +1,10 @@
+# Old chart
+{{item}}
+An '''old chart''' puts a [[wreck]] on the player's map.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

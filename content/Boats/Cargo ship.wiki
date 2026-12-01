@@ -1,0 +1,11 @@
+# Cargo ship
+{{infobox
+| picture = cargo
+| Length = 45 m
+| Price = $11,800
+| Crew = a skipper and two deckhands
+}}
+A '''cargo ship''' is the largest thing anybody can own. With a crew it carries freight between islands and tins to the mainland.
+
+{{nav|Boats}}
+[[Category:Boats]]

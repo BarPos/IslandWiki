@@ -1,0 +1,10 @@
+# Bowling trophy
+{{item}}
+A '''bowling trophy''' fell off a boat. Somebody pays to have it back.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Job things]]

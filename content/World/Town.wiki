@@ -1,0 +1,35 @@
+# Town
+{{infobox
+| picture = island-town
+| How many = two
+| Signal = yes
+| Distance = the first one 800 to 1,350 m from the middle village
+| Has = all that a village has, and bank, harbour, mechanic, boat dealer, two docks
+}}
+A '''town''' is a larger place with everything a [[village]] has and much that it has not. Towns have names such as Greater Loss, Overdraft Bay, Saint Invoice and Port Interest.
+
+== Places ==
+{|
+! Place !! What the player does there
+| [[Bank]] || saves, insures, buys islands, founds a [[company]]
+| Harbour || registers boats, buys fuel and air, sells heavy [[salvage]] and pictures of poachers, hires [[Company#People|people]], weighs [[Fishing tournament|fish]]
+| [[Greta|Mechanic]] || has boats, screens and wet phones mended
+| Boat dealer || buys [[boats]]
+| Shop || has tools, furniture and toys that villages do not have
+| Market || pays 12% more than a village, and buys [[salvage]] and jungle finds
+| [[Job board]] || has up to seven jobs instead of four, which pay 30% more
+| Cafe || charges phones; [[beer pong]] from 17:00 to 2:00
+| Clinic || patches people up
+|}
+
+{{gallery|street-town=The streets|town-square=The square, with the job board and the well}}
+
+== Mooring ==
+A night at a town's dock costs $0.60 for boats in the harbour master's book and $3.50 for all others. Registering a boat costs $12 once.
+
+== Customs ==
+{{main|Customs}}
+Whoever comes with cheese or gnomes may be searched.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

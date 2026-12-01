@@ -1,0 +1,13 @@
+# Coil of rope
+{{item}}
+A '''coil of rope''' is a material for building, and what ties a boat down before a [[hurricane]].
+
+{{obtaining}}
+
+== Usage ==
+Two coils, used from the bag beside a boat, [[Hurricane#Tying boats up|tie it up]] for a storm. One coil mends a torn [[fishing net]]. It can be swung at friends.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

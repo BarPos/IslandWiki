@@ -1,0 +1,13 @@
+# Military rations
+{{item}}
+'''Military rations''' are the only salvage the player can eat.
+
+{{obtaining}}
+
+== Usage ==
+[[Nothing Cove]] buys them, no questions asked.
+
+{{usage}}
+
+{{nav|Food|Diving and salvage}}
+[[Category:Items]] [[Category:Food]] [[Category:Salvage]]

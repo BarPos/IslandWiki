@@ -1,0 +1,10 @@
+# Power bank
+{{item}}
+A '''power bank''' charges a [[phone]] by 45%, three times.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Phone things]]

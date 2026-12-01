@@ -1,0 +1,10 @@
+# Very old wine
+{{item}}
+'''Very old wine''' comes from wrecks. The [[Very Exclusive]] pays more than twice what it is worth.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

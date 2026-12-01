@@ -1,0 +1,28 @@
+# Tutorial:Best things to sell early
+This guide lists what '''brings money''' before the player owns anything.
+
+{|
+! What !! About, each !! Where from !! Note
+| {{i|Grouper}} || $10.80 || deep water || rare, fights
+| {{i|Snapper}} || $4.15 || three metres and deeper || 
+| {{i|Inflatable flamingo}} || $8.80 || the beach || one find in a hundred
+| {{i|Sunglasses}} || $3.35 || the beach, crates || 
+| {{i|Washed-up crate}} || what is in it || the beach || open it, do not sell it
+| {{i|Coil of rope}} || $2.10 || the beach, 4 fibre || keep two for storms
+| {{i|Crab}} || $1.70 || wild islands || pinches
+| {{i|Mackerel}} || $1.50 || the dock || 
+| {{i|Scrap metal}} || $0.90 || reefs at low tide || or five nails
+| {{i|Coconut}} || $0.65 || palms || heavy for what it brings
+| {{i|Sea glass}} || $0.65 || the beach || light
+| {{i|Sardine}} || $0.55 || the dock || villages have too many
+| {{i|Driftwood}} || $0.50 || the beach || two planks are worth three times that
+|}
+
+== Rules of thumb ==
+# Never sell more than ten of one thing in one place. Carry the rest to the next village.
+# Look at the Marketplace app first: the four nearest markets differ by up to a third.
+# Before selling anything, read the [[job board]]: it pays a third more.
+# Two {{i|Plank|planks}} out of one piece of driftwood: five seconds of work.
+# Cooked fish is worth half as much again, if it does not burn. {{i|Smoker|Smoked}} nearly twice.
+
+[[Category:Guides]]

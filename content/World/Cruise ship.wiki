@@ -1,0 +1,10 @@
+# Cruise ship
+{{infobox
+| picture = liner
+| Happens = once a year
+| Stays = four days
+}}
+A '''cruise ship''' runs aground and stays for four days, with everybody on board and nothing left in the kitchen. The passengers buy forty kinds of things, for up to 4.2 times what they are worth, and less for every one.
+
+{{nav|Events}}
+[[Category:Events]]

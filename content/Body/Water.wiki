@@ -1,0 +1,22 @@
+# Water
+The body holds three litres of '''water''' and uses about 2.6 a day, more in the sun and when working hard. Without any, health goes within hours.
+
+== Kinds of water ==
+{|
+! Kind !! From !! Drinking it
+| Safe || shops, wells, rain, boiling, a {{i|Solar still}} || helps
+| Spring || [[Spring|springs]] || helps, and one time in three brings [[Illness#Dysentery|dysentery]]
+| Sea || the sea || costs 0.6 L for every litre, and makes queasy
+|}
+What is in a bottle, tin or cup is part of what it is. Poured together, the worse one wins.
+
+== Where to get it ==
+* The well of every [[village]] and [[town]], for nothing.
+* {{i|Coconut|Coconuts}}: 0.4 L each.
+* Rain, held out under the sky, or a {{i|Rain catcher}}.
+* Beer, which takes it back with interest.
+
+See [[Tutorial:Not dying of thirst]].
+
+{{nav|Survival}}
+[[Category:Survival]]

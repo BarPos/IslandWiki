@@ -1,0 +1,13 @@
+# Pale ale
+{{item}}
+'''Pale ale''' is the simplest beer the player can [[Brewing|brew]].
+
+{{obtaining}}
+
+== Usage ==
+How good it is, in five grades from awful to lovely, decides what it is worth.
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

@@ -1,0 +1,6 @@
+# Customs
+'''Customs''' are the [[harbour master]]'s nose. Whoever comes to a [[town]] with {{i|Goat cheese}} or {{i|Unlicensed garden gnome|unlicensed gnomes}} in the bag is searched in three cases of ten by day, and one in twelve between 21:00 and 6:00, once for every time they come. What is found is taken, with up to $12.00, and the town hears about it.
+
+Villages do not search. Boats are not searched. Whoever is registered in [[Tax Haven]] has a bag in which nothing is found.
+
+[[Category:Gameplay]]

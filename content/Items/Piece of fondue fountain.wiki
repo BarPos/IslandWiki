@@ -1,0 +1,13 @@
+# Piece of fondue fountain
+{{item}}
+A '''piece of fondue fountain''' is a piece of the [[dead resort]]'s pride.
+
+{{obtaining}}
+
+== Usage ==
+It goes from the ground straight into a boat.
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

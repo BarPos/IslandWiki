@@ -1,0 +1,10 @@
+# Baseball cap
+{{item}}
+A '''baseball cap''' shades the face.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

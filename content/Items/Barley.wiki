@@ -1,0 +1,13 @@
+# Barley
+{{item}}
+'''Barley''' is for [[brewing]].
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* Goats accept two bags of it as a fee on some days.
+
+{{nav|Materials|Beer and smoking}}
+[[Category:Items]] [[Category:Materials]] [[Category:Beer]]

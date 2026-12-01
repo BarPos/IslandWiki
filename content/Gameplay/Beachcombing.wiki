@@ -1,0 +1,17 @@
+# Beachcombing
+'''Beachcombing''' is picking up what the sea leaves on the beaches of homes, villages and wild islands: about eighteen things a day on each, until nine lie there. Storms bring much more.
+
+{{auto|beach}}
+
+== Washed-up crates ==
+A {{i|Washed-up crate}} holds one of these:
+{{auto|crates}}
+
+== After a hurricane ==
+Other people's things lie on every beach: planks, crates, corrugated sheet, rope, copper and brass.
+
+== Bottles ==
+On more than half of all days a {{i|Message in a bottle}} washes up somewhere.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

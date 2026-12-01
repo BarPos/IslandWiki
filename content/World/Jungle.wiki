@@ -1,0 +1,25 @@
+# Jungle
+{{infobox
+| picture = island-jungle
+| How many = two
+| Signal = only once its mast is mended
+| Has = orchids, truffles, vanilla, feathers, tobacco, a cave
+| Animals = [[Boar|boars]], [[Monkey|monkeys]], [[Snake|snakes]]
+| For sale = $4,200
+}}
+A '''jungle''' is an island of tall trees where everything that grows is worth money and everything that walks wants something.
+
+== Finding the way ==
+In the middle of a jungle the [[phone]] does not know where it is, until the island's [[mast]] works or one carries a {{i|Compass}}.
+
+== Foraging ==
+{{i|Orchid|Orchids}} and {{i|Truffle|truffles}} grow high up, {{i|Vanilla pods}} and {{i|Leaf of tobacco|tobacco}} lower down, {{i|Parrot feather|feathers}} everywhere. They come back slowly: one to five a day.
+
+== The cave ==
+The cave is dark. Bring a {{i|Torch}}.
+{{auto|loot Jungle}}
+
+{{picture|palms|Under the trees}}
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

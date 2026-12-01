@@ -1,0 +1,6 @@
+# Spring
+A '''spring''' is where fresh water comes out of a [[wild island]], a [[jungle]] or [[Norman's Sandbar]]. Bottles, tins and cups can be filled at it with {{key|E}}, and the player can drink from it.
+
+Spring water is not safe: one drink in three brings [[Illness#Dysentery|dysentery]]. Boiled over a [[campfire]] for eight seconds, it is as good as any.
+
+[[Category:World]]

@@ -1,0 +1,22 @@
+# Cooking
+'''Cooking''' is done at a burning {{i|Campfire}}. Cooked food is worth more, keeps about as long, and is safe.
+
+{{recipes|Fire}}
+
+== Burning ==
+A beginner burns 22% of what they cook, a master 1%. {{i|Burnt something|What is burnt}} is hardly worth anything. Now and then a hand is burnt with it.
+
+== Freshness ==
+What is cooked, smoked or dried is half as old as what went in. Something that has gone off stays gone off.
+
+== Boiling water ==
+A tin can be put on the fire as it is, bottles and cups need a {{i|Cooking pot}} in the bag. It takes eight seconds. Sea water does not become drinkable by it.
+
+== Smoking and drying ==
+A {{i|Smoker}} makes 1.8 times the price out of fish in three hours. A {{i|Drying rack}} needs sun and, for fish, {{i|Salt}}.
+
+== All food ==
+{{auto|foods}}
+
+{{nav|Food|Gameplay}}
+[[Category:Gameplay]] [[Category:Food]]

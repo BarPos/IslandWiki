@@ -1,0 +1,10 @@
+# Roll of cable
+{{item}}
+A '''roll of cable''' is for mending [[Mast|masts]]: each takes two, and a {{i|Circuit board}}.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Boat things]]

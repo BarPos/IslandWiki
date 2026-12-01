@@ -1,0 +1,12 @@
+# Death
+'''Death''' is a stay at the nearest clinic. The player wakes up there with a bill.
+
+* $25.00 for the first time, $5.00 more each time up to $50.00. What the player cannot pay is added to the [[Bank#The loan|loan]].
+* 10 to 30% of the cash is gone. Nobody saw anything.
+* Of each kind of thing in the bag, some may be gone. Lines and rods stay, and so does what the player wears.
+* [[Captain Doug]] takes the player home for free. Once.
+
+The bill names the cause: "swimming with too much luggage", "drinking too much sea at once", "a boar", "not eating".
+
+{{nav|Survival}}
+[[Category:Survival]]

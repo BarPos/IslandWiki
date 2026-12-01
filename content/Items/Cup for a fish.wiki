@@ -1,0 +1,10 @@
+# Cup for a fish
+{{item}}
+A '''cup for a fish''' is won at the [[Fishing tournament|tournament]]. It says "2nd Prize". They only made the one.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

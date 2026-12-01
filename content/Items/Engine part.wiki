@@ -1,0 +1,10 @@
+# Engine part
+{{item}}
+An '''engine part''' makes a worn engine run like new, and a broken parrot like a bad dream.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Boat things]]

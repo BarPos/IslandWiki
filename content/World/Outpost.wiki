@@ -1,0 +1,17 @@
+# Outpost
+{{infobox
+| picture = island-outpost
+| How many = one
+| Signal = only once its mast is mended
+| For sale = $3,900
+}}
+The '''outpost''' was a military one. All personnel left in one night. The radio was left on.
+
+== Searching ==
+{{auto|loot Outpost}}
+
+== The radio ==
+It only hisses. See [[The light under the water]], which is a spoiler.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

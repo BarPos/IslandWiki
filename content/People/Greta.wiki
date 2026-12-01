@@ -1,0 +1,16 @@
+# Greta
+'''Greta''' is the mechanic of the towns. She charges by the sigh.
+
+== What she does ==
+{|
+! Work !! Price
+| A new screen for a cracked phone || $24.00
+| Drying a drowned phone, rice included || $18.00
+| A boat's hull and engine, for boats that lie in her town || up to 35% of what it costs new for the hull, up to 20% for the engine
+| Filling a {{i|Tank of air}} || $4.50
+| Coming out to one of the player's own [[Company|businesses]]' boats || 1.3 times her price
+|}
+She answers texts about boats, fuel, screens and water.
+
+{{nav|People and creatures}}
+[[Category:People]]

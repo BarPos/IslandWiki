@@ -1,0 +1,10 @@
+# Doubloon
+{{item}}
+A '''doubloon''' is what treasure is made of. Only towns buy them.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

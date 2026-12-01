@@ -1,0 +1,37 @@
+# Boats
+'''Boats''' are how the player gets about. A rowboat comes with every [[home island]]; everything after it costs money.
+
+{{auto|boats}}
+
+== Prices ==
+{|
+! Boat !! Price !! Insurance a day
+| [[Rowboat]] || $60 new, about $55 used in shops || $0.25
+| [[Outboard]] || $340, with a full tank || $1.30
+| [[Cargo skiff]] || $780 || $2.90
+| [[Motorboat]] || $1,150 || $4.20
+| [[Jet ski]] || $1,400 || $5.18
+| [[Ferry]] || $2,600 || $9.62
+| [[Trawler]] || $2,900 || $10.74
+| [[Seaplane]] || $7,200 || $26.66
+| [[Cargo ship]] || $11,800 || $43.70
+|}
+
+== Steering ==
+The player gets in with {{key|E}} and takes the oars or the wheel. {{key|W}} and {{key|S}} row or give power, {{key|A}} and {{key|D}} steer, {{key|F}} ties up at a dock or drops the anchor. In a boat that takes water, {{key|Space}} bails. Friends can walk about on board. Tall boats have a ladder ({{key|E}} beside the hull, also while swimming).
+
+== Damage ==
+* '''Hull.''' Running into something solid faster than 1.2 m/s wears it down, the more the faster. So do storms. Beaches are soft. A hole lets water in. A {{i|Hull patch kit}} mends up to 80%, until the player is good at [[Skills|mechanics]]; [[Greta]] mends all of it.
+* '''Engine.''' It is worn out after 300 real minutes at full power. A worn one is weaker and thirstier, and from half on it dies now and then: let go of the throttle for a second. An {{i|Engine part}} or Greta help.
+
+== Mooring ==
+A boat that is tied up or anchored with nobody in it is safe from most waves, and a leaky one stops taking water before it sinks. What is not tied drifts. A night at a [[town]] costs money; a [[hurricane]] wants more than a knot.
+
+== Cargo ==
+What lies in a boat presses it down. Holds are open to everybody. [[Gull|Gulls]] take fish from boats nobody watches.
+
+== Sinking ==
+What was in a sunk boat floats up. The neighbour sends a text.
+
+{{nav|Boats}}
+[[Category:Boats]]

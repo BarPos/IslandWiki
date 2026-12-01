@@ -1,0 +1,10 @@
+# Sea chest
+{{item}}
+A '''sea chest''' is the largest storage there is, besides the trunk of the player's shack.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Storage]]

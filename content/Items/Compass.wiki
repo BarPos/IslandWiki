@@ -1,0 +1,10 @@
+# Compass
+{{item}}
+A '''compass''' works where the [[phone]] does not know where it is: in the middle of a [[jungle]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

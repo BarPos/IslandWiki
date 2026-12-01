@@ -1,0 +1,32 @@
+# Captain Doug
+{{infobox
+| picture = taxi
+| Boat = a yellow one
+| Stars = 4.2
+| Fare = $1.80, and $0.65 for every 100 m
+| Speed = 15 m/s
+}}
+'''Captain Doug''' is the taxi. He is always five minutes away, has 4.2 stars, and sings.
+
+== Riding ==
+He is called with the [[Phone#Apps|Doug's Taxi]] app, or by text: a [[Map|pin]] on an island with a dock, or "home". He comes to the nearest dock and waits 75 seconds. The player gets in with {{key|E}} and sits in his boat while he sings.
+
+The fare is $1.80 plus $0.65 for every 100 metres, more in bad weather, and 40% more for people who are [[Drinking|drunk]]. After a stay at the clinic he takes the player home for free, once.
+
+== Where he does not go ==
+* Anywhere in a storm.
+* To islands without a dock: [[Wild island|wild islands]] and [[Reef|reefs]].
+* To islands whose [[mast]] is dead.
+
+He can only be called where there is a [[Phone#Signal|signal]]. Whoever has him bring them to [[Nothing Cove]] needs another way back.
+
+== Trivia ==
+* People who are queasy in his boat pay $6.00 for the cushions.
+* "Second verse! There are eleven." It is one chord.
+* He will not forgive Herringford.
+
+== See also ==
+* [[Company#Taxi|The player's own taxi]]
+
+{{nav|People and creatures}}
+[[Category:People]]

@@ -1,0 +1,42 @@
+# Tutorial:First day
+This guide leads through the '''first day''': from waking up to going to bed with more money than before. It takes 48 minutes at most.
+
+== What the player has ==
+* $15.00, a {{i|Bottle of water}} and a {{i|Coconut}} in the bag.
+* A {{i|Handline}} and two {{i|Tin of beans|tins of beans}} in the trunk, in the shack.
+* A leaky [[rowboat]] at the dock.
+* A cracked [[phone]].
+* A [[Bank#The loan|loan]] of $1,800, of which $45.00 are due on the fourth day.
+
+== Morning: the line ==
+# Go into the shack and press {{key|E}} at the trunk. Take the handline. Press {{key|1}} over it, so that {{key|1}} takes it into the hand from now on.
+# Walk to the end of the dock. On the way pick up what lies on the beach and under the palms: {{key|E}}. Driftwood and coconuts first. Keep the bag below 16 kg.
+# [[Tutorial:Fishing|Fish]] until there are eight to twelve in the bag. Anything will do.
+
+== Noon: the market ==
+# Open the phone ({{key|Q}}), Doug's Taxi, and choose the nearest village. [[Captain Doug]] says he is five minutes away. He is nearer. Wait at the end of the dock and get in with {{key|E}}.
+# Or row, if the sea is calm: a village is three to five minutes away. Follow a [[map]] pin.
+# Sell at the MARKET. Do not sell everything of one kind in one place if there is a lot of it: see [[Trading#Dumping]].
+# Fill the bottle at the well. It costs nothing.
+# Buy {{i|Bread}}. A day of fish alone makes breathless.
+# Charge the phone at the CAFE if it needs it. It does not yet.
+# Read the [[job board]]. An odd job pays more than fish and needs nothing but time.
+
+== Evening ==
+# Be home before dark, about 19:00. Nights are black.
+# Eat and drink until the belly is round. Raw fish is a risk of one in twelve; bread and beans are none.
+# Put what is left into the trunk: it stays cool there, and gulls do not open trunks.
+# [[Sleep]] in the bed until morning.
+
+== Mistakes everybody makes ==
+* Eating on the beach. [[Gull]]. Beside the trunk nothing comes down.
+* Swimming with a full bag.
+* Leaving the boat untied. {{key|F}}.
+* Buying the {{i|Fishing rod}} first. Save for the bank.
+
+== What next ==
+* [[Tutorial:Best things to sell early]]
+* [[Tutorial:Not dying of thirst]]
+* [[Tutorial:Paying the bank]]
+
+[[Category:Guides]]

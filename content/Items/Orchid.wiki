@@ -1,0 +1,10 @@
+# Orchid
+{{item}}
+An '''orchid''' grows high up in the [[jungle]]. Towns pay well for it.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Jungle finds]]

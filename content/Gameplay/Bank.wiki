@@ -1,0 +1,28 @@
+# Bank
+A '''bank''' is in every [[town]], and in an app on the [[phone]].
+
+== The loan ==
+Every home comes with a loan of $1,800. $45.00 are due every seven days, the first time at noon of the fourth day. The bank rings the day before. The player can pay any part of it at any time, at the counter or with the app.
+
+A missed payment costs $12.00. Once a week 1% of what is owed is added.
+
+== Savings ==
+Money put aside brings about 1.5% a week.
+
+== Insurance ==
+{|
+! What !! A day !! Pays
+| A boat || see [[Boats#Prices]] || 60% of a new one, when it sinks
+| Buildings || 1/250 of what they are worth, at least $0.20 || all the material a storm takes
+| Against [[Gull|gulls]] || $0.70 || what they steal
+|}
+Once there is a warning of a [[hurricane]], insuring costs five days at once, and nobody gets out of it. The insurance pays for a hole in a hull if it sees a [[camera|picture]], once, until the mechanic has mended it.
+
+== Other things ==
+* [[Islands#Buying an island|Deeds]] of islands.
+* Founding a [[company]].
+* Buying out [[Discount Fish Ltd.]].
+* Turning a {{i|Deed to a bar}} into a bar.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Money]]

@@ -1,0 +1,10 @@
+# Bottle of Gary
+{{item}}
+A '''bottle of Gary''' is the beer of [[Gary]]. It is cheap. He is on it.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

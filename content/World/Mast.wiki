@@ -1,0 +1,7 @@
+# Mast
+A '''mast''' stands on every island that nobody lives on any more. They are dead. A working one brings [[Phone#Signal|signal]], and with it [[Captain Doug]].
+
+== Mending one ==
+It takes three pieces of work: a {{i|Roll of cable}}, another one, and a {{i|Circuit board}}. Each takes up to nine seconds, less for good [[Skills|mechanics]]. The two nearest villages hear about it and like it.
+
+[[Category:World]]

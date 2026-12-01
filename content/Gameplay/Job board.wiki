@@ -1,0 +1,28 @@
+# Job board
+A '''job board''' hangs in every [[village]] and [[town]]; the Jobs [[Phone#Apps|app]] shows all of them. New paper is put up every morning, up to four jobs in a village and seven in a town, where they pay 30% more.
+
+== Kinds of jobs ==
+{|
+! Kind !! What the player does !! Pays about
+| Supply || bring so many of something || a third more than it is worth
+| Delivery || carry a {{i|Parcel}} from this board to another || $4.20 and $0.95 for every 100 m
+| Odd job || stand where the player is told, awake, for one to three hours || $3.40 to $9.50
+| Fetch || find something on a wild island or a reef and bring it || $13 to $17 and more for the way
+| [[Company|Salvage]] || bring heavy things from a wreck || well
+| Festival || bring ten to thirty bottles of one kind of home-made [[Brewing|beer]] || well
+|}
+No job pays less than $2.60.
+
+== Rules ==
+* Four jobs at a time.
+* They are due in one to three days. Missing one costs [[opinion]].
+* Within two days somebody else has taken half of what the player did not.
+
+== Odd jobs ==
+"Stare at my goat for 3 hours", "Hold my ladder. Do not look up", "Guard this bucket", "Count the waves. All of them", "Listen to my opinions on rope". The player stays within nine metres. An hour is two real minutes.
+
+== Saying sorry ==
+{{main|Opinion#Saying sorry}}
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Money]]

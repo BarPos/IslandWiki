@@ -1,0 +1,6 @@
+# Beer pong
+'''Beer pong''' is played in the cafes of towns from 17:00 to 2:00, once a night, for $5.00. Six cups each, three rounds: against Uncle Pete, the twins, and [[Gary]]. Two presses throw: where to, and how hard. The more the player has had, the more the hand shakes. Whoever is hit drinks.
+
+Beating Gary brings $50.00 and a {{i|Golden cup (plastic)}}. Hammered people are not let in.
+
+[[Category:Gameplay]] [[Category:Money]]

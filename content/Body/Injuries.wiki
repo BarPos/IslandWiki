@@ -1,0 +1,31 @@
+# Injuries
+An '''injury''' is one of nine kinds on one of six parts of the body: head, torso, arms, hands, legs, feet. The body page of the [[bag]] shows each with a number, how bad it is, when it heals, whether it bleeds or festers, and what to do next.
+
+== Kinds ==
+{|
+! Kind !! From !! Treatment
+| Cut || wrecks, boars, pelicans, storms || {{i|Antiseptic}}, {{i|Bandage}}
+| Coral cut || reefs || {{i|Antiseptic}}, {{i|Bandage}}. The dirtiest of all.
+| Spines || sea urchins || {{i|Tweezers}}, {{i|Antiseptic}}
+| Sprain || running tired or with too much || {{i|Splint}} or {{i|Bandage}}
+| Fracture || falls || {{i|Splint}}, {{i|Painkillers}}
+| Sting || jellyfish, snakes || {{i|Vinegar}}, {{i|Painkillers}}
+| Burn || fires, steam || {{i|Burn cream}}, {{i|Antiseptic}}
+| Bruise || falls, boars, goats, members || {{i|Painkillers}}
+| Dignity || falling off the dock || none
+|}
+
+== What they do ==
+Feet and legs cost speed, hands and arms slow work and shake, the torso costs breath, the head sight.
+
+== Infection ==
+A dirty wound becomes infected within about a day: fever, and health goes. {{i|Antiseptic}} before, {{i|Antibiotics}} after.
+
+== Falls ==
+Nothing happens below 3.7 metres. From ten metres or so on the player is knocked out.
+
+== Friends ==
+Friends can be treated on their own body page, standing beside them, asleep or not. Somebody else's hands do a little more.
+
+{{nav|Survival|Medicines}}
+[[Category:Survival]]

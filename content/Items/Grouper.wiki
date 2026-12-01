@@ -1,0 +1,13 @@
+# Grouper
+{{item}}
+A '''grouper''' is the largest fish the player can catch by hand, and the most valuable.
+
+{{obtaining}}
+
+== Usage ==
+It fights hard: expect a long struggle, and let go of the line while it pulls.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

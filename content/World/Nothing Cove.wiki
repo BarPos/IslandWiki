@@ -1,0 +1,28 @@
+# Nothing Cove
+{{infobox
+| picture = island-cove
+| How many = one
+| Inhabitants = nobody. Ask anybody
+| Open = 20:00 to 5:00, or always for those who know how the player says it
+}}
+There is no shop in '''Nothing Cove'''. It is in a cave, and has a counter.
+
+{{picture|cove-cave|The shop that is not there}}
+
+== Getting in ==
+After eight in the evening anybody is served, until five in the morning. Whoever has bought the right words from the pirates of [[Safe Harbour]] is served at any hour. The cove is dark: bring a {{i|Torch}}.
+
+== Trade ==
+{|
+! What !! Price
+| It buys {{i|Goat cheese}} || $12.50 for the first one, less for every one after it, and nothing for one that has gone off
+| It buys {{i|Military rations}} || $2.10 and less
+| It sells {{i|Unlicensed garden gnome|unlicensed gnomes}} || $9.00
+|}
+
+== See also ==
+* [[Customs]]
+* [[Tutorial:Smuggling cheese]]
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

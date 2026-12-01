@@ -1,0 +1,16 @@
+# Goat
+{{item}}
+A '''goat''' is an animal that the player wakes up with.
+
+{{obtaining}}
+
+== Usage ==
+It can be put up at home, where it stands, judges, and may wear a {{i|Hat for a goat}}.
+
+{{usage}}
+
+== Trivia ==
+* Nobody has ever bought one. They come out of [[Drinking#Blackout|blackouts]].
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

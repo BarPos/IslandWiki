@@ -1,0 +1,9 @@
+# Medicine
+'''Medicine''' is sold in shops, and all of it at clinics. It is used from the hand with {{key|R}}, from the bag, or on the body page, where the right thing for a wound is offered.
+
+{{auto|medicines}}
+
+A clinic patches the player up altogether for $18.00, illnesses included.
+
+{{nav|Medicines|Survival}}
+[[Category:Survival]]

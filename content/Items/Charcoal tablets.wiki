@@ -1,0 +1,10 @@
+# Charcoal tablets
+{{item}}
+'''Charcoal tablets''' are for a stomach with regrets: [[Illness#Food poisoning|food poisoning]] takes a third of the time, and nothing comes up.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

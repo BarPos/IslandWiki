@@ -1,0 +1,13 @@
+# Hammock
+{{item}}
+A '''hammock''' is a bed that fits into a bag.
+
+{{obtaining}}
+
+== Usage ==
+Sleeping in it is 85% as good as in a bed. It is only for whoever lies in it.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

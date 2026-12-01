@@ -1,0 +1,13 @@
+# Bottle of beer
+{{item}}
+A '''bottle of beer''' is water now and thirst later.
+
+{{obtaining}}
+
+== Usage ==
+It gives a third of a litre and takes more than that back over the next hours. See [[Drinking]].
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

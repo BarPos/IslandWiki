@@ -1,0 +1,13 @@
+# Animatronic parrot
+{{item}}
+An '''animatronic parrot''' was the star of the [[dead resort]]. It is found broken; an {{i|Engine part}} mends it and makes it worth five times as much.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* Mended, it says what it was made to say. Nobody likes it.
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

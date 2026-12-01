@@ -1,0 +1,10 @@
+# Leaf of tobacco
+{{item}}
+A '''leaf of tobacco''' grows in the [[jungle]]. Three and a thread make a {{i|Good cigar}}.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials|Beer and smoking}}
+[[Category:Items]] [[Category:Materials]] [[Category:Smoking things]]

@@ -1,0 +1,17 @@
+# Tutorial:Treating wounds
+This guide is about '''not losing a leg''' to a piece of coral.
+
+# Open the [[bag]] ({{key|Tab}}), page Body. Injuries have numbers that are also in the picture.
+# Choose one. The box below says what it takes, and what to do next.
+# '''Clean first, then cover:''' {{i|Antiseptic}}, then {{i|Bandage}}.
+# {{i|Tweezers}} for spines. Keep them: they are not used up.
+# {{i|Splint}} for what is bent.
+# Rest. Sleep heals twice as fast.
+
+== A box for the boat ==
+Two bandages, an antiseptic, tweezers, painkillers: about $11 and a quarter of a kilo. With it every wound of the first month can be treated.
+
+== When it is too late ==
+Fever means an infection: {{i|Antibiotics}} from a clinic, or the clinic itself, $18.00 for everything.
+
+[[Category:Guides]]

@@ -1,0 +1,10 @@
+# Vest
+{{item}}
+A '''vest''' is the coolest thing the player can wear on top, and the worst against the [[Sunburn|sun]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

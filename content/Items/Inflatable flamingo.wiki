@@ -1,0 +1,16 @@
+# Inflatable flamingo
+{{item}}
+An '''inflatable flamingo''' is a rare find from the beach.
+
+{{obtaining}}
+
+== Usage ==
+Held while swimming, it carries whoever holds it: the player does not tire. It squeaks.
+
+{{usage}}
+
+== Trivia ==
+* The pool of the [[dead resort]] is full of them.
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

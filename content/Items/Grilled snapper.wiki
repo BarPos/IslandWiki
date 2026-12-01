@@ -1,0 +1,10 @@
+# Grilled snapper
+{{item}}
+A '''grilled snapper''' is a [[snapper]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

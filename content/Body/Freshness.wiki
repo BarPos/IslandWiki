@@ -1,0 +1,10 @@
+# Freshness
+'''Freshness''' is how long food has before it goes off. The [[bag]] shows a dot: yellow, orange, green with flies. Food ages twice as fast for every nine degrees more, slower in a trunk, and not at all faster for being carried. Nothing makes it younger.
+
+* The market pays up to half less for what is old and nothing for what is off.
+* Eating what is off brings [[Illness#Food poisoning|food poisoning]] about half of the time and more.
+* What rots on the ground is taken by crabs.
+* What lies in a net or pot keeps ten times as long.
+
+{{nav|Survival}}
+[[Category:Survival]]

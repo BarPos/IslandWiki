@@ -1,0 +1,10 @@
+# Burner phone
+{{item}}
+A '''burner phone''' does messages, the map, the taxi and the bank while the player's own phone is wet.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Phone things]]

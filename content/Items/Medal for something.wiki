@@ -1,0 +1,10 @@
+# Medal for something
+{{item}}
+A '''medal for something''' was given to somebody on the [[outpost]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

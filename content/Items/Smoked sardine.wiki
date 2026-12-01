@@ -1,0 +1,10 @@
+# Smoked sardine
+{{item}}
+A '''smoked sardine''' keeps ten days and is worth about twice a raw one.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

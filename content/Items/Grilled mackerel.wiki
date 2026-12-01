@@ -1,0 +1,10 @@
+# Grilled mackerel
+{{item}}
+A '''grilled mackerel''' is a [[mackerel]] that has been over a [[campfire]]. The mayor likes it.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

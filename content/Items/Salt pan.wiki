@@ -1,0 +1,13 @@
+# Salt pan
+{{item}}
+A '''salt pan''' makes {{i|Salt}} from the sea and the sun: ten litres and seven hours of sun give three.
+
+{{obtaining}}
+
+== Usage ==
+Rain thins it.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

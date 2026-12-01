@@ -1,0 +1,111 @@
+Gameplay
+Money: Fishing; Beachcombing; Foraging; Trading; Job board; Bank; Company; Camera; Crab racing; Treasure hunting; Beer pong
+Making: Crafting; Cooking; Building; Brewing
+Out there: Diving; Wreck; Boats; Map
+People: Opinion; Multiplayer; Phone; Complaint; Customs; Spam call
+The player: Survival; Skills; Bag; Carrying; Controls
+
+Survival
+Needs: Water; Food; Sleep; Temperature; Health
+Trouble: Injuries; Illness; Sunburn; Collapse; Death
+Habits: Drinking; Smoking
+Help: Medicine; Clothing; Freshness; Carrying
+
+Islands
+Lived on: Home island; Village; Town
+Nature: Wild island; Reef; Jungle
+Abandoned: Lighthouse; Fish farm; Dead resort; Outpost; Waive HQ; Airstrip
+Special: Goat Island; Safe Harbour; Nothing Cove; Tax Haven; Very Exclusive; Norman's Sandbar
+Things on them: Spring; Mast; Wreck; Job board
+
+Boats
+Small: Rowboat; Outboard; Motorboat; Cargo skiff; Jet ski
+Large: Ferry; Trawler; Cargo ship
+Other: Seaplane; Captain Doug|Doug's Taxi
+
+People and creatures
+In villages and towns: Greta; Harbour master; Merv; Gary; Mrs Halloran
+Out there: Captain Doug; Norman; Barnaby Gold; Discount Fish Ltd.; Brenda; Visitors; Tourists; Kevin
+Creatures: Gull; Boar; Monkey; Snake; Jellyfish; Crab; Goat
+
+Events
+Every year: Hurricane; Kevin; Blimp; Cruise ship; Election
+In between: Events#Fishing ban|Fishing ban; Events#Fuel shortage|Fuel shortage; Events#A craze|Craze; Events#A glut|Glut
+Every week: Fishing tournament
+Why: The light under the water
+
+Food
+Fish: Sardine; Mackerel; Snapper; Grouper; Crab; Clam
+Cooked: Grilled sardine; Grilled mackerel; Grilled snapper; Grilled grouper; Boiled crab; Baked clams; Fish stew; Berry mash; Burnt something
+Smoked and dried: Smoked sardine; Smoked mackerel; Smoked snapper; Smoked grouper; Dried fish; Dried seaweed
+Grown: Coconut; Berries; Seaweed; Truffle
+Bought: Bread; Tin of beans; Crisps; Goat cheese
+Other: Military rations; Tin of fish, own label
+
+Drinks
+Water: Bottle of water; Tin of water; Cup of water
+Other: Coconut; Glass of kombucha; Bottle of beer; Bottle of Gary; Pale ale; Dark ale; Coconut beer; Berry beer
+Containers: Empty bottle; Empty tin; Coconut cup
+
+Beer and smoking
+Beer: Bottle of beer; Pale ale; Dark ale; Coconut beer; Berry beer; Bottle of Gary
+Brewing: Brewing barrel; Barley; Hops; Sugar
+Smoking: Cigarette; Pack of cigarettes; Good cigar; Leaf of tobacco; Lighter; Box of matches; Waterproof case for smokes
+Quitting: Nicotine patch; Nicotine gum
+
+Clothing
+Hats: Straw hat; Baseball cap; Nurse's cap; Captain's hat; Beanie; Diving helmet
+Eyes: Sunglasses; Diving mask
+Tops: T-shirt; Holiday shirt; Vest; Sweater; Raincoat; Captain's jacket
+Bottoms: Shorts; Swimming trunks; Trousers
+Shoes: Trainers; Shoes; Wellies; Flip-flops; Fins
+
+Medicines
+Wounds: Bandage; Antiseptic; Tweezers; Splint; Vinegar; Burn cream
+Inside: Painkillers; Charcoal tablets; Antibiotics; Rehydration salts
+Outside: Sun cream
+Habits: Nicotine patch; Nicotine gum
+
+Things that are put up
+Making: Campfire; Workbench; Smoker; Salt pan; Drying rack; Brewing barrel
+Water: Rain catcher; Solar still
+Catching: Fishing net; Crab pot
+Sleeping: Hammock; Camp bed
+Storage: Wooden crate; Sea chest; Shelf
+Electricity: Solar charger; Generator
+Protection: Storm barricade; Decoy owl
+Buildings: Beach bar, flat-packed; Cabin, flat-packed; Cannery, very flat-packed
+Luxuries: Statue of yourself; Golden toilet; Aquarium; Goat
+
+Materials
+Wood and metal: Driftwood; Plank; Nails; Scrap metal; Corrugated sheet; Stone
+Fibre: Coconut cup; Coconut fibre; Coil of rope
+Leftovers: Empty bottle; Empty tin; Fish bones
+Other: Salt; Leaf of tobacco; Barley; Hops; Sugar
+Jungle: Orchid; Vanilla pods; Parrot feather; Truffle
+Wholesale: Trade goods
+
+Tools
+Hands: Hammer; Crowbar; Shovel; Torch; Compass; Wheelbarrow; Cooking pot; Pot of paint
+Fishing: Handline; Fishing rod; Fishing net; Crab pot
+Boats: Hull patch kit; Engine part; Canister of fuel; Roll of cable; Circuit board; Old chart
+Phone: Memory card; Waterproof case; Burner phone; Power bank; Signal antenna
+
+Diving and salvage
+Gear: Diving mask; Fins; Tank of air; Diving helmet; Air pump and hose; Lifting bag; Crowbar; Torch
+From wrecks: Copper pipe; Brass fitting; Old coin; Very old wine; Porcelain; Sextant
+Heavy: Ship's bell; Engine block; Safe; Piece of fondue fountain
+From ruins: Fondue set; Hotel towel; Animatronic parrot; Medal for something; Military rations; Lighthouse lens; Bag of fish feed
+Pages: Page of a logbook
+
+Business and luxuries
+Business: Beach bar, flat-packed; Cabin, flat-packed; Cannery, very flat-packed; Tin of fish, own label; Deed to a bar
+Luxuries: Statue of yourself; Golden toilet; Aquarium; Box of fireworks; Hat for a goat
+
+Curiosities
+From the beach: Pretty shell; Sea glass; Old boot; Rubber duck; Sunglasses; Inflatable flamingo; Washed-up crate; Message in a bottle
+Treasure: Treasure map; Doubloon; Bad poem; Old coin
+Contraband: Goat cheese; Unlicensed garden gnome
+Won: Cup for a fish; Golden cup (plastic)
+Other: Painted rock; Jar of coconut oil; Thing to fidget with; Goat; Deed to a bar; Shell that hums; Page of a logbook; Broken glass; Broken brown glass
+Jobs: Parcel; Dentures; Lost suitcase; Bowling trophy

@@ -1,0 +1,52 @@
+# Phone
+{{infobox
+| picture = phone
+| Battery = three days of the game, or 40 real minutes with the screen on
+| Room = 24 MB, and 12 for each of two {{i|Memory card|cards}}
+| Condition = cracked
+}}
+The '''phone''' ({{key|Q}}) is cheap, cracked, and everything depends on it. What lies under the crack cannot be touched, and hardly be read. [[Greta]] replaces the screen for $24.00.
+
+== Apps ==
+{|
+! App !! MB !! What it is for
+| Messages ||  || texts, calls, pins, rights of friends
+| [[Map]] ||  || the whole sea, and pins
+| Doug's Taxi ||  || [[Captain Doug]]
+| Weather ||  || a forecast that is right four times out of five, and [[Tide|tides]]
+| Calendar ||  || bank days, the moon, tides
+| Marketplace ||  || what the four nearest markets pay
+| Bank ||  || the [[Bank#The loan|loan]], savings, sending money
+| BodyBuddy ||  || what the player is doing to themselves
+| Eel ||  || a game
+| Island News || 0 || headlines, warnings, how [[Kevin]] is
+| Notes, Government || 0 || [[Treasure hunting|hunts]], [[The light under the water|a story]], [[Complaint|complaints]]
+| Storage || 0 || what takes room
+| Boss || 1 || the player's [[company]]
+| Brews || 2 || the player's [[Brewing|beer]]
+| QuitBuddy || 2 || [[Smoking#Quitting|not smoking]]
+| Jobs || 3 || all [[Job board|boards]]
+| Ledger || 3 || what brought and cost how much, by day
+| Squawk || 4 || what people think
+| Deliver-ish || 4 || shops that come to the dock
+| [[Camera]] || 5 || pictures
+|}
+What the phone comes with fills it. Something has to go before anything else fits.
+
+== Battery ==
+It beeps at 10%. Charging: at a cafe ($1.00), with a {{i|Solar charger}}, a {{i|Generator}} or a {{i|Power bank}}. A dead phone does nothing: no texts, no pins, no jobs. [[Captain Doug]] comes all the same if he was called before.
+
+== Signal ==
+Bars come from the nearest island with a tower. Without any there are no calls, no texts and no taxi. A {{i|Signal antenna}} is one bar more. Dead [[Mast|masts]] can be mended.
+
+== Water ==
+Under water it warns twice, then one time in five it drowns. In the pocket it dries by itself, the warmer the faster: ten hours at 25 degrees, under two beside a fire. [[Greta]] dries it at once for $18.00. One that has been wet is likelier to drown again. A {{i|Waterproof case}} prevents it, and a {{i|Burner phone}} helps meanwhile.
+
+== Texting ==
+Up to 80 letters. The first press of send corrects one word ("sell" becomes "smell"), with "undo" above the line; the second sends it. Doug, the bank, [[Merv]], [[Greta]] and the [[harbour master]] answer.
+
+== Deliver-ish ==
+Anything a shop has, for its price, 15% and $2.50, in five to thirteen hours, to the player's own dock, not in storms.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Phone]]

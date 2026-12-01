@@ -1,0 +1,38 @@
+# Trading
+'''Trading''' is selling things where they are wanted.
+
+== What things cost ==
+Everything has a worth. A shop asks about 15% more than it, a market pays about 20% less, and then it depends on:
+{|
+! What !! How much
+| The place's taste || 15% either way, always the same for a place and a thing
+| How much they have || a full shelf down to 30%, an empty one up to 2.2 times the price. It evens out by about a third a day.
+| Being a [[town]] || markets pay 12% more and take more of everything
+| [[Opinion]] || up to 10% when buying, 8% when selling
+| Haggling || 8% off, see below
+| [[Drinking|Beer]] || tipsy and buzzed people get 4 to 7% better prices, hammered ones worse
+| A {{i|Good cigar}} || 6%
+| [[Freshness]] || what is old brings up to half less, what is off nothing
+| [[Events]] || whatever they say
+|}
+
+== Dumping ==
+Every one that is sold is one more on their shelf. Three hundred sardines halve the price for days, and people who have over three times what they usually have [[Opinion|like the player less]] for every further one. Carry half of it to the next village.
+
+== Haggling ==
+Once a day and place, in a shop or at a market. It works 35% of the time at first and 80% for somebody good at it, more where the player is liked, and then everything there is 8% better that day. When it does not work, everything is 4% worse, and they like the player a little less.
+
+== What to buy where ==
+The [[phone]]'s Marketplace app shows the four nearest markets and what they pay.
+
+== Trade goods ==
+{{picture|skiff|The boat for it}}
+Markets and harbours sell eight kinds of goods by the crate. Every village and town makes two of them cheaply and wants four, for ever the same. Where they are wanted they bring 22 to 35% over the usual price, and less with every crate.
+{{auto|trade}}
+Crates go from the quay into the boat: a [[cargo skiff]] takes about twenty.
+
+== Sold by the crate and by nobody ==
+Nobody in a village wants salvage, orchids or cigars. [[Town|Towns]] do.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Money]]

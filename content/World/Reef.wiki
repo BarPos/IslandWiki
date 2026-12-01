@@ -1,0 +1,22 @@
+# Reef
+{{infobox
+| picture = island-reef
+| How many = several
+| Signal = no
+| Has = scrap, clams, the wreck of a ferry
+| For sale = $1,300
+}}
+A '''reef''' is an island that is there at low [[tide]] only.
+
+== Foraging ==
+Reefs have more {{i|Scrap metal}} than any other place. It lies down to 1.4 metres under the middle of the sea: come when the tide is out.
+
+== The ferry ==
+The wreck of a ferry lies on the reef. With a {{i|Crowbar}} it can be searched.
+{{auto|loot Reef}}
+
+== Dangers ==
+Coral cuts are the dirtiest [[Injuries|wounds]] there are. Clean them.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

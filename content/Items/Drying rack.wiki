@@ -1,0 +1,13 @@
+# Drying rack
+{{item}}
+A '''drying rack''' dries sardines and seaweed in ten hours of sun.
+
+{{obtaining}}
+
+== Usage ==
+Six sardines need a salt. Seaweed needs none.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

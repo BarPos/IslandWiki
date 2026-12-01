@@ -1,0 +1,10 @@
+# Lost suitcase
+{{item}}
+A '''lost suitcase''' is to be fetched and not to be opened.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Job things]]

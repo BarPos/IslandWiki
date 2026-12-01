@@ -1,0 +1,26 @@
+# Safe Harbour
+{{infobox
+| picture = island-pirates
+| How many = one
+| Inhabitants = three retired pirates
+| Money = cigarettes
+| Has = a [[Crab racing|crab track]]
+}}
+'''Safe Harbour''' is a home for retired pirates. They have forgotten where the treasure is, but all of them have maps.
+
+{{picture|pirates-home|The home}}
+
+== Three men at a table ==
+They deal in {{i|Cigarette|cigarettes}}. {{i|Pack of cigarettes|Packs}} are opened and the player gets change.
+{|
+! What !! Price
+| A {{i|Treasure map}}, probably || 8 cigarettes
+| A story || 1 cigarette
+| What the player has to say in [[Nothing Cove|a cave]] || 2 cigarettes
+|}
+
+== Trivia ==
+* "The sea hums. We hummed back once. Once."
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

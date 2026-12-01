@@ -1,0 +1,10 @@
+# Fins
+{{item}}
+'''Fins''' make a swimmer a third faster. On land they are hopeless.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage|Clothing}}
+[[Category:Items]] [[Category:Diving gear]] [[Category:Clothing]]

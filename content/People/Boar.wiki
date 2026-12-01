@@ -1,0 +1,14 @@
+# Boar
+{{infobox
+| picture = boar
+| Where = jungles and abandoned islands
+| Charges at = 7.2 m/s
+}}
+A '''boar''' roams, sees somebody within nine metres, thinks about it for a moment and a half, and runs straight at where they are.
+
+It does not turn well: whoever steps aside in time is missed. Whoever is not is knocked over, bruised, and two times in five cut.
+
+A ringing phone or a swung piece of {{i|Driftwood}} scares it off.
+
+{{nav|People and creatures}}
+[[Category:Creatures]]

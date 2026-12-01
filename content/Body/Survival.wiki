@@ -1,0 +1,18 @@
+# Survival
+'''Survival''' is a matter of five things, and of not being silly about them.
+
+{|
+! What !! Lasts about !! Comes back with
+| [[Water]] || a day || drinking
+| [[Food]] || two days || eating
+| [[Sleep]] || 22 hours awake || a bed
+| [[Temperature|Warmth]] || as long as the player is dry || clothes, fire, shade
+| [[Health]] || a lifetime || all of the above
+|}
+
+The bars at the bottom left show health, water, the belly and rest. Signs beside them appear only when something matters: temperature, wet, wounds, queasiness, sun. The body page of the [[bag]] explains all of it.
+
+Whoever is dry, fed, rested and wears a T-shirt, shorts and shoes notices nothing of this at any hour in calm weather.
+
+{{nav|Survival}}
+[[Category:Survival]]

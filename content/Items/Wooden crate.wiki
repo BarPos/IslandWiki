@@ -1,0 +1,13 @@
+# Wooden crate
+{{item}}
+A '''wooden crate''' is the cheapest storage the player can make.
+
+{{obtaining}}
+
+== Usage ==
+It stands on a floor, or on the ground.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Storage]]

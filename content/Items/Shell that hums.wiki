@@ -1,0 +1,13 @@
+# Shell that hums
+{{item}}
+A '''shell that hums''' is a present. Listened to with {{key|R}}, it says how somebody feels and when they will sleep badly.
+
+{{obtaining}}
+
+== Usage ==
+See [[The light under the water]], which is a spoiler.
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

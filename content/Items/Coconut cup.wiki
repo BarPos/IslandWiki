@@ -1,0 +1,13 @@
+# Coconut cup
+{{item}}
+A '''coconut cup''' is half a coconut.
+
+{{obtaining}}
+
+== Usage ==
+It holds water, stew, mash and [[Glass of kombucha|kombucha]], and is three pieces of fibre.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

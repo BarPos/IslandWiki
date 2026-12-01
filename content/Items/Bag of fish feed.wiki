@@ -1,0 +1,10 @@
+# Bag of fish feed
+{{item}}
+A '''bag of fish feed''' is left over from the [[fish farm]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

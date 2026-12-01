@@ -1,0 +1,10 @@
+# Rehydration salts
+{{item}}
+'''Rehydration salts''' keep water in: whoever is ill loses a quarter of what they would have lost.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

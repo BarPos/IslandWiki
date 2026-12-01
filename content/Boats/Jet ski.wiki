@@ -1,0 +1,12 @@
+# Jet ski
+{{infobox
+| picture = jetski
+| Top speed = 17 m/s
+| Cargo = 10 kg
+| Price = $1,400
+| Tank = 18 L
+}}
+A '''jet ski''' is the fastest thing on the water and earns nothing.
+
+{{nav|Boats}}
+[[Category:Boats]]

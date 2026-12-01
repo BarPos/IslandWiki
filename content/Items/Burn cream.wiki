@@ -1,0 +1,10 @@
+# Burn cream
+{{item}}
+'''Burn cream''' helps with burns, also the sun's.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

@@ -1,0 +1,34 @@
+# Drinking
+'''Drinking''' is done with the hand: the bottle goes to the mouth and is tipped farther the less is in it.
+
+== Stages ==
+{|
+! Stage !! What it is like
+| Sober || nothing
+| Tipsy || 4% better prices
+| Buzzed || 7% better prices
+| Drunk || hands shake, the view sways, the player sees double. Doug wants 40% more
+| Hammered || pays too much, writes the wrong texts, orders things
+| Gone || [[Drinking#Blackout|see below]]
+|}
+Two beers are drunk for a beginner, five for somebody used to it. A body gets rid of 0.8 beers an hour.
+
+== What it costs ==
+* '''Water now, thirst later.''' A bottle gives 0.33 litres and takes 0.55 back.
+* '''Warm now, cold later.''' It feels up to six degrees warmer, and heat goes out faster.
+* Swimming costs more breath.
+
+== The phone ==
+It asks "Are you sure?" before texts, calls, orders, money and Doug. That can be turned off, in Storage, by somebody who is sure.
+
+== Hangover ==
+When the last drop is gone: worse the more it was, after smoke, in the sun and without water. It lasts nine hours, half of that with water and food, less asleep. Sirens are inside the player's head.
+
+== Blackout ==
+Whoever is gone wakes up somewhere else: on some dock up to 1.8 km away half of the time, or on the nearest one. Perhaps with a tattoo (40%), a {{i|Goat}} (22%), a {{i|Deed to a bar}}, having bought rounds for everybody, and with less battery. The report of the morning says which.
+
+== With friends ==
+A beer beside a friend with a beer is better for both for an hour.
+
+{{nav|Beer and smoking|Survival}}
+[[Category:Survival]]

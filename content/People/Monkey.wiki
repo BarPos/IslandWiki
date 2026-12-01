@@ -1,0 +1,9 @@
+# Monkey
+{{infobox
+| picture = monkey
+| Where = jungles and abandoned islands
+}}
+A '''monkey''' takes what the player has in the hand, carries it home, gets bored of it and drops it there. It is annoying and harms nobody. Noise scares it.
+
+{{nav|People and creatures}}
+[[Category:Creatures]]

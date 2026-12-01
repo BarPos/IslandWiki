@@ -1,0 +1,11 @@
+# Treasure hunting
+'''Treasure hunting''' begins with a {{i|Treasure map}}, out of a {{i|Message in a bottle|bottle}} or from the pirates of [[Safe Harbour]] for eight cigarettes.
+
+# Read it with {{key|R}}. The phone remembers where, more or less: up to thirteen metres off either way.
+# Go there, with a {{i|Shovel}}. Treasure is in the grass of [[Wild island|wild islands]] and [[Jungle|jungles]].
+# Dig with {{key|R}}. "Cold", "warmer", "warm": thirty, fourteen, six metres. A stone that somebody has put there is nearer still.
+# Three to seven {{i|Doubloon|doubloons}} and something else.
+
+About one in five is a letter from 1782.
+
+[[Category:Gameplay]] [[Category:Money]]

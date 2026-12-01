@@ -1,0 +1,10 @@
+# Memory card
+{{item}}
+A '''memory card''' gives a [[phone]] twelve more megabytes. Two fit.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Phone things]]

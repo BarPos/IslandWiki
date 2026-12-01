@@ -1,0 +1,10 @@
+# Cooking pot
+{{item}}
+A '''cooking pot''' in the bag is all that is needed to boil bottles and cups of water over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

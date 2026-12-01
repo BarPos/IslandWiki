@@ -1,0 +1,13 @@
+# Goat cheese
+{{item}}
+'''Goat cheese''' is made by the state of [[Goat Island]], six wheels a day, and may not leave it.
+
+{{obtaining}}
+
+== Usage ==
+[[Nothing Cove]] pays three times as much. [[Customs]] do not laugh about it.
+
+{{usage}}
+
+{{nav|Food|Curiosities}}
+[[Category:Items]] [[Category:Food]] [[Category:Contraband]]

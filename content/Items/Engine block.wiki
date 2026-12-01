@@ -1,0 +1,13 @@
+# Engine block
+{{item}}
+An '''engine block''' is the most valuable thing there is in a wreck, and weighs sixty kilos.
+
+{{obtaining}}
+
+== Usage ==
+[[Harbour master|Harbour masters]] buy it out of the boat.
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

@@ -1,0 +1,31 @@
+# Controls
+Everything in '''Island? I Hardly Know Her''' can be done with keyboard and mouse or with a gamepad, and every key can be changed in the settings.
+
+{|
+! What !! Keyboard and mouse !! Gamepad
+| Walk, row || {{key|W}} {{key|A}} {{key|S}} {{key|D}} || left stick
+| Look || mouse || right stick
+| Jump, bail || {{key|Space}} || A
+| Crouch, dive || {{key|Ctrl}} || B
+| Faster || {{key|Shift}} || press the left stick
+| Use, take, get in, row, stand up || {{key|E}} || X
+| Tie up, anchor || {{key|F}} || Y
+| Hands: cast, eat, hit, shoo, light || {{key|R}} or left button || RB
+| The other thing: give, pour out, turn, breathe out || {{key|T}} or right button || press the right stick
+| Let go of it (tap) or throw it (hold) || {{key|G}} || RT
+| [[Bag]] || {{key|Tab}} || back
+| [[Phone]] || {{key|Q}} || LB
+| [[Crafting|Make something]] || {{key|C}} || cross down
+| What is in the hand || {{key|1}} to {{key|9}}, wheel || cross left and right
+| Talk || hold {{key|V}} || hold LT
+| Mute yourself || {{key|M}} || 
+| Everything twice as big || {{key|Z}} || share button, touchpad
+| Menu || {{key|Esc}} || start
+|}
+
+On a gamepad letters are written with a keyboard on the screen: X opens it wherever something waits for text.
+
+== Easier on eyes and stomach ==
+In the settings the view can be kept steady, the picture wobble less, flashes and blinking be turned off, green be shown as blue, and everything be shown twice as big. Nobody else sees any of it.
+
+[[Category:Gameplay]]

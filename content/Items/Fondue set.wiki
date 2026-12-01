@@ -1,0 +1,10 @@
+# Fondue set
+{{item}}
+A '''fondue set''' comes from the kitchen of the [[dead resort]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

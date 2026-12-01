@@ -1,0 +1,13 @@
+# Sea glass
+{{item}}
+'''Sea glass''' is glass the sea has rubbed smooth.
+
+{{obtaining}}
+
+== Usage ==
+Looked through, it makes the whole world green. [[Visitors]] buy it.
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

@@ -1,0 +1,6 @@
+# Map
+The '''map''' is an app of the [[phone]]. It shows the whole sea, and friends. Dragging moves it, the wheel zooms around the pointer, a press on a spot makes a pin.
+
+Up to eight pins can be kept. A pin can be followed: an arrow at the top of the screen points to it. It can be sent to friends, and to [[Captain Doug]], who comes if there is a dock. In the middle of a [[jungle]] the phone does not know where it is.
+
+[[Category:Phone]]

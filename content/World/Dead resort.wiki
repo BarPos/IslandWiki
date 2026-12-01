@@ -1,0 +1,19 @@
+# Dead resort
+{{infobox
+| picture = island-resort
+| How many = one
+| Signal = only once its mast is mended
+| For sale = $6,500
+}}
+The '''dead resort''' was a hotel with a pool, a fondue fountain and an animatronic parrot that knew the guests' names.
+
+{{picture|resort-pool|The pool}}
+
+== Searching ==
+{{auto|loot Dead resort}}
+
+== As a business ==
+Whoever buys the island at a [[bank]] can do up its four wings, one after the other, for $1,800 each. Each has eight rooms. See [[Company]].
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

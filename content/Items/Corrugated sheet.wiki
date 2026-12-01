@@ -1,0 +1,13 @@
+# Corrugated sheet
+{{item}}
+A '''corrugated sheet''' is for roofs, smokers and salt pans.
+
+{{obtaining}}
+
+== Usage ==
+It cannot be made.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

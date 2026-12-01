@@ -1,0 +1,17 @@
+# Rowboat
+{{item}}
+A '''rowboat''' is the boat everybody begins with. It leaks.
+
+{{infobox
+| picture = rowboat
+| Top speed = 2 m/s
+| Cargo = 90 kg
+| Price = $60 new
+| Leaks = 0.06 L a second
+}}
+Rowing to a village takes three to five minutes. Water comes in all the time; {{key|Space}} bails. It goes under with 420 litres in it, which takes nearly two real hours of nobody caring. Tied up or at anchor with nobody aboard, it stops filling at 126 litres.
+
+{{obtaining}}
+
+{{nav|Boats}}
+[[Category:Boats]] [[Category:Items]]

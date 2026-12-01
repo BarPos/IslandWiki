@@ -1,0 +1,10 @@
+# Smoked grouper
+{{item}}
+A '''smoked grouper''' is the most valuable food the player can make out of the sea.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

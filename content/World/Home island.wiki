@@ -1,0 +1,31 @@
+# Home island
+{{infobox
+| picture = island-home
+| How many = one for each player
+| Signal = yes
+| Has = a shack with a bed and a trunk, a dock, a boat
+| Forage = stones, seaweed, clams, some berries
+}}
+A '''home island''' is the island the player wakes up on. Every player has one, with a deed, a loan of $1,800 on it, a shack, a dock and a [[rowboat]] that leaks. Homes lie around the [[Village|villages]] in the middle, 330 to 600 metres from them.
+
+== The shack ==
+There is a '''bed''', the best place to [[sleep]], and a '''trunk''', which holds 200 kg. In the trunk lies a {{i|Handline}}. Both belong to their owner alone, until they allow friends to use them, at the trunk.
+
+== Building ==
+With a {{i|Hammer}} in the hand, the player can [[building|build]] within 54 metres of the middle of the hill, and docks up to 82 metres. Orange flags show where it ends.
+
+== Foraging ==
+{{auto|forage}}
+Homes are scrubby; [[Wild island|wild islands]] are worth the way.
+
+== Safety ==
+Beaches of homes are free of sea urchins and jellyfish do not come close. [[Gull|Gulls]] do.
+
+== Trivia ==
+* A friend's home appears when they first join, and never under somebody's boat.
+
+== See also ==
+* [[Tutorial:First day]]
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

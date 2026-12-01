@@ -1,0 +1,19 @@
+# Calendar
+A '''day''' takes 48 real minutes, an hour two. A '''season''' has 28 days, a '''year''' two seasons.
+
+{{note|In this wiki hours and days are those of the game, and seconds and minutes are real ones.}}
+
+{|
+! Season !! What it is like
+| Tourist season || calm weather, visitors, good prices
+| Storm season || eight times as many storms, two [[Hurricane|hurricanes]], fewer people, much on the beaches
+|}
+
+== A week ==
+Bank days are seven days apart. So are [[fishing tournament|tournaments]].
+
+== A year ==
+{{main|Events}}
+Everything on the list happens at least once a year, on days nobody knows. The vote is on the 25th day.
+
+[[Category:World]]

@@ -1,0 +1,10 @@
+# Storm barricade
+{{item}}
+A '''storm barricade''' spares nearly everything within 6.5 metres from a [[hurricane]]. It lasts for three of them.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

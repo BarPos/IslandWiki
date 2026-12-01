@@ -1,0 +1,10 @@
+# Sugar
+{{item}}
+'''Sugar''' is for [[brewing]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials|Beer and smoking}}
+[[Category:Items]] [[Category:Materials]] [[Category:Beer]]

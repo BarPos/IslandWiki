@@ -1,0 +1,10 @@
+# Lighthouse lens
+{{item}}
+A '''lighthouse lens''' is what the [[lighthouse]]'s lamp was made of.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

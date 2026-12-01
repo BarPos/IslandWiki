@@ -1,0 +1,33 @@
+# Building
+'''Building''' puts up houses and docks on the player's own island, piece by piece.
+
+== How ==
+* Take a {{i|Hammer}} into the hand. A row of pieces appears at the bottom.
+* The wheel, or left and right, chooses a piece. A ghost shows where it would stand.
+* {{key|R}} puts it up, {{key|T}} turns it.
+* The last two things in the row take down what the player looks at, and put the hammer away.
+
+Cells are two metres wide, a storey is 2.5 metres high. Orange flags show where the player's land ends: 54 metres from the middle of the hill, 82 for docks. An island holds 400 pieces.
+
+== Pieces ==
+{{auto|pieces}}
+
+== Rules ==
+* A piece needs ground or a neighbour when it is put up. From then on it stays, whatever happens to the neighbour.
+* Foundations bridge three metres of slope. Docks stand in up to six metres of water, and boats can be tied to them.
+* Nothing goes through palms, rocks, the shack, things or people.
+* Taking a piece down gives back 75% of it.
+* Doors are for everybody. What is behind them is not.
+* A storey up, a {{i|Camp bed}}, a {{i|Sea chest}} and everything else that is put up can stand on floors.
+
+== Friends ==
+In the conversation with a friend ([[Phone|Messages]]), they can be allowed to build here and to use what stands here, each by itself. What the player put up themselves one may always take down.
+
+== Storms ==
+Storms from 75% on take roofs, gables and fences, up to 2.5% of them an hour. Walls stay. A [[hurricane]] takes doors, too.
+
+== See also ==
+* [[Tutorial:Building a house]]
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

@@ -1,0 +1,13 @@
+# Fish bones
+{{item}}
+'''Fish bones''' are left over from fish.
+
+{{obtaining}}
+
+== Usage ==
+They bait a [[crab pot]] for eight hours. A [[gull]] on its way to your lunch prefers bones thrown within sixteen metres.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

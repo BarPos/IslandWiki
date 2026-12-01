@@ -1,0 +1,43 @@
+# Fishing
+'''Fishing''' is how everybody earns their first money.
+
+== By hand ==
+# Take a {{i|Handline}} or a {{i|Fishing rod}} into the hand and look at the water, from the end of a dock or out of a boat.
+# {{key|R}} casts. The line stays where it landed.
+# After five to seventeen seconds something bites: "A BITE!" Press {{key|R}} within a second and a half.
+# Now hold {{key|R}} to pull while the fish is quiet, and let go while it pulls. Two bars show how near it is and how tight the line.
+# When the line is full of tension it slips; when the fish has gone far enough it swims off.
+
+Nothing has to be put on the hook.
+
+== What bites ==
+{|
+! Fish !! Depth !! How common !! How strong
+| {{i|Sardine}} || 0 to 14 m || 5 || 0.5
+| {{i|Mackerel}} || 1.4 to 40 m || 3.4 || 0.9
+| {{i|Snapper}} || 3 to 60 m || 1.7 || 1.4
+| {{i|Grouper}} || 8 to 60 m || 0.7 || 2.1
+| {{i|Old boot}} || 0 to 4 m || 0.5 || 0.2
+|}
+Out of what lives at the depth where the line lies, the commoner ones bite more often. From a boat over deep water there are groupers.
+
+== Fishing grounds ==
+Around every island there are about eighty fish. Every catch is one fewer, and bites come later; four fifths come back in a day. [[Merv]] knows where there are most. [[Discount Fish Ltd.]] empties them.
+
+== Noise ==
+A ringing [[phone]] scares what was about to bite.
+
+== Nets and pots ==
+{{main|Fishing net|Crab pot}}
+A {{i|Fishing net}} and a {{i|Crab pot}} do it without one.
+
+== Skill ==
+Good fishers have longer to react, and their lines bear more. Shaking hands, from drink or cold, make it harder.
+
+== See also ==
+* [[Tutorial:Fishing]]
+* [[Fishing tournament]]
+* [[Events#Fishing ban|Fishing ban]]
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

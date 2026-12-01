@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Reads the game's own tables and takes pictures of its things, for the wiki. Needs the game's repository beside this one. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <AssemblyName>Island.Client.Tests</AssemblyName>
+    <Game>$(MSBuildThisFileDirectory)../../../IslandIHardlyKnowHer/</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(Game)src/Island.App/Island.App.csproj" />
+  </ItemGroup>
+</Project>

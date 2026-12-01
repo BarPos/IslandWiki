@@ -1,0 +1,10 @@
+# Smoked mackerel
+{{item}}
+A '''smoked mackerel''' keeps ten days. For many it is the first real business.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

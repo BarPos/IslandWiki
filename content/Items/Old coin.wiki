@@ -1,0 +1,10 @@
+# Old coin
+{{item}}
+An '''old coin''' comes from wrecks, caves and other people's desks.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

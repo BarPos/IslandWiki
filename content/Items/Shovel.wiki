@@ -1,0 +1,10 @@
+# Shovel
+{{item}}
+A '''shovel''' digs for [[Treasure hunting|treasure]], and says how near the player is: cold, warm, hot.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

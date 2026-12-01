@@ -1,0 +1,13 @@
+# Crab
+{{item}}
+A '''crab''' is caught in [[Crab pot|crab pots]], or picked up, with care.
+
+{{obtaining}}
+
+== Usage ==
+Whoever picks one up may be pinched; so may whoever picks up what the player sits under. A crab can also be kept and [[Crab racing|raced]], or let go in [[Very Exclusive#Pranks|somebody's pool]].
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

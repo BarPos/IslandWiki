@@ -1,0 +1,16 @@
+# Fishing net
+{{item}}
+A '''fishing net''' stands in the water and catches fish by itself, day and night.
+
+{{obtaining}}
+
+== Usage ==
+It wants knee-deep water, at least seven metres from a dock, and catches 0.62 things an hour: less where fish are scarce, and when the tide leaves it dry. It holds sixteen days, or nine hours of storm, until it tears; a {{i|Coil of rope}} mends it. A full one waits. One islander can have eight nets and pots out at a time.
+
+{{usage}}
+
+== Trivia ==
+* Fish in a net are in the sea, and keep ten times as long.
+
+{{nav|Things that are put up|Tools}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Fishing gear]]

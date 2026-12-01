@@ -1,0 +1,13 @@
+# Captain's jacket
+{{item}}
+A '''captain's jacket''' is the warmest garment there is, and the only one that impresses the [[Very Exclusive]].
+
+{{obtaining}}
+
+== Usage ==
+A man at a gate wants to see it, dry.
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

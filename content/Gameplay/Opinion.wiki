@@ -1,0 +1,30 @@
+# Opinion
+Every village and town has an '''opinion''' of every islander, from -1 to 1. The Squawk [[Phone#Apps|app]] shows all of them, and what people post about the player.
+
+== What changes it ==
+{|
+! What !! By
+| A fair sale || +0.003
+| A job done || +0.06 to +0.09
+| A mended [[mast]], for the two nearest villages || +0.12
+| A prank at the [[Very Exclusive]], in two villages || +0.04
+| Dumping, for each thing too many || -0.004
+| Selling food that smells || -0.04 for each, -0.12 at most
+| A haggle that went wrong || -0.02
+| A missed job || -0.14
+| Theft, when it is seen || -0.22
+| Being found with contraband || -0.04
+| Time || 0.025 a day towards nothing
+|}
+
+== What it does ==
+* Prices move by up to 10% when buying and 8% when selling.
+* From 0.35 on there are tips.
+* Below -0.5 the player is not served.
+* The [[Very Exclusive]] wants people who are liked; so do voters.
+
+== Saying sorry ==
+At the board, for $10.00 or four {{i|Cigarette|cigarettes}}: +0.2, but never to more than 0. It makes good, not better.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

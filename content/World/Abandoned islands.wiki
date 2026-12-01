@@ -1,0 +1,13 @@
+# Abandoned islands
+'''Abandoned islands''' are those that somebody lived or worked on once: the [[lighthouse]], the [[fish farm]], the [[dead resort]], the [[outpost]], the [[airstrip]] and [[Waive HQ]].
+
+== What they have in common ==
+* '''Places to search''', which are full again after some days. Many want a {{i|Crowbar}}.
+* '''Rotten floors.''' They creak, and most of them give way after one to three seconds under somebody. They stay fallen. Running and carrying a lot make it worse.
+* A dead '''[[mast]]'''.
+* '''Animals''' on some of them.
+* {{i|Page of a logbook|Pages}} of [[The light under the water|a story]].
+* Scrap on the beach, and nothing that washes up.
+
+{{nav|Islands}}
+[[Category:World]]

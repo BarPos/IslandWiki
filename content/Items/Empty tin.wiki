@@ -1,0 +1,13 @@
+# Empty tin
+{{item}}
+An '''empty tin''' is left over from beans.
+
+{{obtaining}}
+
+== Usage ==
+Filled with water it can be boiled over a fire as it is, without a pot.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

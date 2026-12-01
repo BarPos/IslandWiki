@@ -1,0 +1,10 @@
+# Dried seaweed
+{{item}}
+'''Dried seaweed''' is light, keeps for over a month, and is worth more than twice as much as wet.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

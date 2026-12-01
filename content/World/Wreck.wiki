@@ -1,0 +1,34 @@
+# Wreck
+{{infobox
+| picture = wreck_trawler
+| How many = 5 to 20 in a world
+| Depth = 4.5 to 24 m
+| Kinds = trawler, seaplane, barge
+}}
+A '''wreck''' is a ship or a plane on the bottom of the sea, with two to five places in it that can be searched. They are full again after eight to ten days.
+
+== Finding one ==
+Swimming over a wreck puts it on the map, within 26 metres. So does an {{i|Old chart}}. They lie before islands, and look like dark blocks from above.
+
+== Kinds ==
+{|
+! Wreck !! What can be searched
+| Trawler || wheelhouse, hold, engine room, a locker
+| Seaplane || wheelhouse, a locker, engine room
+| Barge || crates (twice), hold, engine room, a locker
+|}
+{{gallery|wreck_trawler=Trawler|wreck_plane=Seaplane|wreck_barge=Barge}}
+
+== What there is ==
+Holds, crates and engine rooms want a {{i|Crowbar}}. Below fifteen metres nobody has been before, and there is more of everything.
+{{auto|loot Wreck}}
+
+== Heavy things ==
+{{main|Tutorial:Salvaging a wreck}}
+Bells, engine blocks and safes go into no bag. A {{i|Lifting bag}} is tied to them under water with {{key|E}}; on the surface {{key|E}} hauls them into a boat beside them, and the [[harbour master]] buys them out of it.
+
+== Dangers ==
+One search in ten cuts a hand. Coming up from below nine metres too fast brings [[Diving#The bends|the bends]].
+
+{{nav|Diving and salvage}}
+[[Category:World]] [[Category:Diving]]

@@ -1,0 +1,10 @@
+# Raincoat
+{{item}}
+A '''raincoat''' keeps most of the rain off, and nothing else is as dry to work in.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

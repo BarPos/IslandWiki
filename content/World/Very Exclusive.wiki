@@ -1,0 +1,43 @@
+# Very Exclusive
+{{infobox
+| title = The Very Exclusive
+| picture = island-club
+| How many = one
+| Inhabitants = members
+| Fee = $300, once
+}}
+'''The Very Exclusive''' is an island for rich people, with a pool, a bar, a hedge and a man at the gate.
+
+{{picture|club-pool|Behind the hedge}}
+
+== Becoming a member ==
+The man at the gate wants four things:
+* $2,500 altogether, in the pocket, at the [[bank]] and in the [[company]]'s till,
+* that the player is liked on average in the [[Opinion|villages]],
+* a {{i|Captain's jacket}}, dry,
+* $300.
+
+Whoever goes in without being a member, through the gate or over the hedge, is outside again after five seconds.
+
+== The bar ==
+Members buy what they have no use for, for far too much, and less for every one:
+{|
+! What !! For the first one
+| {{i|Good cigar}} || $34.00
+| {{i|Unlicensed garden gnome}}. "It is art." || $36.00
+| {{i|Very old wine}} || $27.50
+|}
+
+== Pranks ==
+Four things can be done to members. Each is told in two villages, which like the player better for it.
+{|
+! Prank !! Needs !! How much they notice
+| Let a crab into the pool || a {{i|Crab}} || 34%
+| Swap the champagne for Gary || a {{i|Bottle of Gary}} || 28%
+| Sell them a painted rock as a meteorite, for $42 || a {{i|Painted rock}} || 40%
+| Whisper that the sea is closing. [[Barnaby Gold]] hears it, and sleeps badly || nothing || 22%
+|}
+When they have noticed enough, the player is thrown out for three days.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

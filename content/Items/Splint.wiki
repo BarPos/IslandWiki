@@ -1,0 +1,10 @@
+# Splint
+{{item}}
+A '''splint''' is for what is bent or broken: sprains and fractures.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

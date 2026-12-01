@@ -1,0 +1,13 @@
+# Handline
+{{item}}
+A '''handline''' is a line with a hook, thrown by hand. Everybody begins with one, in the [[Home island#The shack|trunk of their shack]].
+
+{{obtaining}}
+
+== Usage ==
+It is thrown six metres, which is enough from the end of a dock. See [[Fishing]].
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]] [[Category:Fishing gear]]

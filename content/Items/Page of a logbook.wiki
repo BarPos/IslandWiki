@@ -1,0 +1,10 @@
+# Page of a logbook
+{{item}}
+A '''page of a logbook''' tells a piece of [[The light under the water|a story]]. There are twelve.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

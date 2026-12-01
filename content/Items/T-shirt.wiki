@@ -1,0 +1,10 @@
+# T-shirt
+{{item}}
+A '''T-shirt''' is right for a fine day and a fine night. New islanders are given one.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

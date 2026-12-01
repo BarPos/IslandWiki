@@ -1,0 +1,13 @@
+# Antiseptic
+{{item}}
+'''Antiseptic''' cleans a wound, so that it does not become infected. It stings, so it works.
+
+{{obtaining}}
+
+== Usage ==
+Best used before the [[bandage]].
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

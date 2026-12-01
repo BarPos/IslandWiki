@@ -1,0 +1,25 @@
+# Seaplane
+{{infobox
+| picture = seaplane
+| Top speed = 44 m/s
+| Takes off at = 17 m/s
+| Cargo = 120 kg
+| Price = $7,200
+| Tank = 120 L
+}}
+A '''seaplane''' lands on water and, on wheels, on the [[airstrip]].
+
+== Flying ==
+{|
+! Key !! What it does
+| {{key|W}} / {{key|S}} || power; it stays where the player leaves it
+| {{key|A}} / {{key|D}} || lean left and right
+| {{key|Space}} || nose up
+| {{key|Ctrl}} || nose down
+|}
+It wants to fly level, lets one pull only as far as it can, sinks nose first when it is too slow, and comes down by itself when nobody steers it. Friends sit beside, with {{key|E}}. Nobody gets out in the air.
+
+See [[Tutorial:Flying the seaplane]].
+
+{{nav|Boats}}
+[[Category:Boats]]

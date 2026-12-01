@@ -1,0 +1,13 @@
+# Crisps
+{{item}}
+'''Crisps''' are a light food: no other weighs so little for so much energy.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* Goats accept two bags as a fee for landing on some days.
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

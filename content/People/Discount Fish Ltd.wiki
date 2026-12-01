@@ -1,0 +1,8 @@
+# Discount Fish Ltd.
+'''Discount Fish Ltd.''' is a rival that opens about the seventh day. It floods markets and empties fishing grounds, the larger it is, and grows unless islanders land fish against it: about 29 kg a day keep it from growing.
+
+* Its trawler goes round all ports. At night, without lights, it has its nets out where it should not. A [[camera|picture]] of that, given to the [[harbour master]], fines it.
+* A [[bank]] buys it out for 24 days.
+
+{{nav|People and creatures}}
+[[Category:People]]

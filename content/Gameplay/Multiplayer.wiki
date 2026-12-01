@@ -1,0 +1,25 @@
+# Multiplayer
+'''Multiplayer''' is for up to six people in one world. The full game hosts; everybody can join, with the free game, too.
+
+== Joining ==
+Over the internet with a code of six letters that the host sees in the menu, or on one network by address. All have to have the same version.
+
+== Together ==
+* Everybody has an island, a character and a [[phone]] of their own. Characters go along from world to world, with what is in their pockets.
+* '''Money''' is chosen with the world: separate, shared, or own and a common account.
+* '''The night''' passes when all sleep.
+* Friends are carried, wheeled, treated, shown about, sold to and sung at.
+* The trunk and the bed are the player's own until the player says otherwise. Boats' holds are open to everybody.
+* '''Rights''' are given in a friend's conversation: to build, to use what stands there, to run the company.
+
+== Talking ==
+Friends within 45 metres are heard, and the one at the other end of a [[phone]] call, wherever they are. {{key|V}} talks, {{key|M}} mutes; the settings have other ways. Walls and hills take their share of a voice. A call needs battery and a signal at both ends.
+
+== Being cut off ==
+Whoever loses the connection is brought back for a minute, and comes back as they were.
+
+== Undercutting ==
+In the market the player can undercut their friends: the player's own fish are 6% cheaper, everybody else's bring 24% less, until tomorrow. They are told.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

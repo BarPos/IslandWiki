@@ -1,0 +1,13 @@
+# Trade goods
+{{item}}
+'''Trade goods''' are crates of one thing, sold wholesale at markets and harbours and carried by boat. There are eight kinds.
+
+{{obtaining}}
+
+== Usage ==
+They are too heavy for a bag: they go from the quay into the boat. See [[Trading#Trade goods]].
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Trade]]

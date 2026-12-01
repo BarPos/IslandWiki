@@ -1,0 +1,10 @@
+# Shorts
+{{item}}
+'''Shorts''' are part of what everybody begins with.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

@@ -1,0 +1,22 @@
+# Gull
+{{infobox
+| picture = gull
+| Wants = lunch, cigarettes
+| Afraid of = ringtones, owls, being shooed
+}}
+A '''gull''' takes food out of hands, out of boats that nobody watches, and cigarettes out of mouths.
+
+== Behaviour ==
+By day, from 6:00 to 19:00, eating or holding food on an island is an invitation. A gull that has seen something comes down for it; {{key|R}} in time shoos it away. Food or bones thrown within sixteen metres are preferred to what is in the hand.
+
+Before rain gulls fly off, and are silent in it. Nothing comes down beside a bed, a trunk or a counter, nor out at sea.
+
+== Defence ==
+* Eating in the shack beside the trunk or the bed, in a shop, at night, in the rain, or out in a boat.
+* A ringing phone.
+* A {{i|Decoy owl}}: nothing is stolen within 28 metres, for six days.
+* Gull insurance at the [[bank]], $0.70 a day.
+* A mayor who makes gulls register (see [[Election]]): half as many steal.
+
+{{nav|People and creatures}}
+[[Category:Creatures]]

@@ -1,0 +1,10 @@
+# Lifting bag
+{{item}}
+A '''lifting bag''' brings up what is too heavy for any bag: {{key|E}} ties it on under water.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Diving gear]]

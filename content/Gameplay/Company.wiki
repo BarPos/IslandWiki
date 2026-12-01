@@ -1,0 +1,53 @@
+# Company
+{{picture|beachbar|A beach bar}}
+A '''company''' earns while its owner sleeps, and loses money when nobody asks after it.
+
+== Founding one ==
+It costs $200 at a [[bank]] or a harbour. A company has a '''till''' of its own: wages (at midnight), fuel, upkeep and help come out of it, what it earns goes into it. It never holds less than nothing. Who is not paid twice, goes. The Boss [[Phone#Apps|app]] has everything: businesses, people, the till, prices (cheap, usual, dear), and what is wrong.
+
+== Businesses ==
+{{auto|ventures}}
+What each brings in the tourist season, looked after:
+{|
+! Business !! About, a day
+| Taxi || $110
+| [[Cargo skiff]] with trade goods || $85
+| [[Ferry]] line || $330
+| [[Trawler]] || $310
+| Bar with three cabins || $55, with a ferry line $500 together
+| Cannery with a trawler || $60 to $170
+| [[Cargo ship]] || $770 more, with the tins
+| [[Dead resort|Resort]] with a ferry || $1,400
+|}
+
+=== Taxi ===
+An [[outboard]] or [[motorboat]], with a skipper. The player can also do it themselves: people at docks say where they want to be and what they pay, and {{key|E}} takes them along. Bumps and lateness cost. Friends can be charged by the 100 metres.
+
+=== Ferry line ===
+A [[ferry]] between two docks. It brings [[tourists]] for everything else.
+
+=== Trawler ===
+Goes out at dawn, sells what it catches, or brings it to the cannery.
+
+=== Freight ===
+A skiff between islands, from their crates to where they are wanted; the ship also to the mainland.
+
+== People ==
+They look for work at town harbours, six at a time, new ones every three days: skippers ($14 a day), deckhands ($8), keepers ($9), cleaners ($7) and workers ($8), more for better ones.
+
+== Neglect ==
+Nobody works harder than they have to. From the third day on that nobody asked, every day brings 16% less, and something goes wrong more often: a pelican in the wheelhouse, a strike for a second spoon. A trouble halves what a business earns and after 48 hours stops it. Asking is free by phone; putting right costs money by phone and a moment in person.
+
+Businesses have up to five stars: 0.08 more for a good day, 0.18 fewer for a bad one.
+
+== While the player is away ==
+A company stands still while neither its owner nor a friend who may run it is in the world. Nobody loses anything by not playing.
+
+== Friends ==
+A friend who "may be boss" decides everything and puts money in, but takes none out.
+
+== See also ==
+* [[Tutorial:Your first company]]
+
+{{nav|Business and luxuries|Gameplay}}
+[[Category:Gameplay]] [[Category:Money]]

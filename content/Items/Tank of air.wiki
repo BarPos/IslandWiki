@@ -1,0 +1,13 @@
+# Tank of air
+{{item}}
+A '''tank of air''' lasts six real minutes at the surface, and less the deeper the player is.
+
+{{obtaining}}
+
+== Usage ==
+It works from the bag, by itself. An empty one is filled at harbours and by the [[Greta|mechanic]] for $4.50.
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Diving gear]]

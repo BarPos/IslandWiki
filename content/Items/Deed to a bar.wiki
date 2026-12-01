@@ -1,0 +1,10 @@
+# Deed to a bar
+{{item}}
+A '''deed to a bar''' is a piece of paper from a [[Drinking#Blackout|blackout]]. At a [[bank]] it is worth a [[Beach bar, flat-packed|beach bar]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

@@ -1,0 +1,10 @@
+# Waterproof case
+{{item}}
+A '''waterproof case''' keeps the sea out of a [[phone]]. Every diver needs one sooner than they think.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Phone things]]

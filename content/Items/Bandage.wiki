@@ -1,0 +1,13 @@
+# Bandage
+{{item}}
+A '''bandage''' stops bleeding and keeps dirt out.
+
+{{obtaining}}
+
+== Usage ==
+For [[Injuries#Kinds|cuts, coral cuts and sprains]].
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

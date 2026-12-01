@@ -1,0 +1,10 @@
+# Box of matches
+{{item}}
+A '''box of matches''' holds ten. They do not burn in the rain.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

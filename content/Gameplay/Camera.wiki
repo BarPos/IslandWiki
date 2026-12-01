@@ -1,0 +1,33 @@
+# Camera
+The '''camera''' is an app of 5 MB. The player looks through the [[phone]] and walks about with it; {{key|R}} takes a picture, {{key|T}} puts it away. Up to 24 pictures fit.
+
+== Tropical Regret ==
+The magazine buys pictures. How good one is depends on how large and how central the thing is, on light, and on steady hands. A gull in it costs more than half. The same thing is worth less every time. Two things a day are wanted for two and a half times the price.
+
+{|
+! Subject !! Perfect
+| A wreck, under water || $15.00
+| A blimp || $14.00
+| A snake || $12.00
+| A boar || $11.00
+| The outpost, a parliament of goats || $9.50
+| The lighthouse, the Very Exclusive, a ship on a beach || $9.00
+| The dead resort || $8.50
+| A monkey, a start-up that stopped || $8.00
+| A man on a sandbar, a very small bank || $7.50
+| A storm, the fish farm, a home for pirates || $7.00
+| The ferry on the reef, a friend asleep on the job || $6.00
+| [[Captain Doug]] || $5.50
+| A full moon, a shop that is not there || $5.00
+| A goat || $4.50
+| A sunset || $4.20
+| The sea || $0.60
+|}
+
+== Other buyers ==
+* The insurance pays for a hole it sees.
+* The [[harbour master]] likes pictures of nets at night.
+* [[Norman]] needs one.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Money]]

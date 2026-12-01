@@ -1,0 +1,35 @@
+# Village
+{{infobox
+| picture = island-village
+| How many = a few, in the middle
+| Signal = yes
+| Has = shop, market, clinic, cafe, well, job board, dock
+| Trade goods = makes two, wants four
+}}
+A '''village''' is where islanders sell what they catch and buy what they need. Villages lie in the middle of the archipelago, with the homes around them, and have names such as Port Regret, Lower Haddock, Wetfoot, New Debt or Soggy Point.
+
+== Places ==
+{|
+! Place !! What the player does there
+| Shop || buys [[Item|things]], clothes on shelves of their own; refills canisters of fuel for $5.20
+| Market || sells what the player has caught, made or found; [[Trading#Trade goods|trade goods]] by the crate
+| Clinic || is [[Death|woken up in]]; $18 for being patched up; [[Medicine|medicines]]
+| Cafe || charges the [[phone]] for $1.00
+| Well || drinks, and fills bottles, tins and cups with safe water, for nothing
+| [[Job board]] || takes jobs; campaigns in [[Election|elections]]; says sorry
+| [[Crab racing|Crab track]] || loses money
+| Dock || is picked up by [[Captain Doug]]; meets [[visitors]]
+|}
+
+{{picture|street-village|A village street}}
+
+== Opinion ==
+{{main|Opinion}}
+Every village has its own opinion of every islander. It changes what things cost and what is paid, and a village with a very low one serves nobody.
+
+== Prices ==
+{{main|Trading}}
+Every village has its own stock and taste. What one of them has too much of, another may lack.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

@@ -1,0 +1,10 @@
+# Broken brown glass
+{{item}}
+'''Broken brown glass''' is what is left of a thrown beer.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

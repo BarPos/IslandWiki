@@ -1,0 +1,20 @@
+# Election
+Once a year a village looks for a '''mayor'''. The campaign begins on the 21st day of the tourist season and lasts four days, on that village's board; they vote at noon.
+
+== Running ==
+It costs $30.00 and a promise. After that the player makes speeches, once a day, gives out beer, and hands over envelopes of $25.00, which somebody may see.
+
+== Promises ==
+{|
+! Promise !! What it does until the next vote
+| Tax every yacht || there is one yacht; everybody gets $12 a week
+| Beer is a vegetable || beer costs a third less in shops
+| Gulls must register || half as many gulls steal
+| Fuel for the people || fuel costs a third less
+| A hat for everyone || a hat for everyone, today
+| Ban Mondays || every job pays a tenth more
+|}
+The mayor is paid $12 a day for as long as they are in the world.
+
+{{nav|Events}}
+[[Category:Events]]

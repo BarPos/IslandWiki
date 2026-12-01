@@ -1,0 +1,10 @@
+# Holiday shirt
+{{item}}
+A '''holiday shirt''' is a T-shirt that has been somewhere.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

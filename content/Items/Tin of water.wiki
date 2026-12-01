@@ -1,0 +1,13 @@
+# Tin of water
+{{item}}
+A '''tin of water''' is an [[empty tin]] that has been filled. There is safe, spring and sea water.
+
+{{obtaining}}
+
+== Usage ==
+Unlike a bottle, it can stand in a fire.
+
+{{usage}}
+
+{{nav|Drinks}}
+[[Category:Items]] [[Category:Drinks]]

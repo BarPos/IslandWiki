@@ -1,0 +1,10 @@
+# Scrap metal
+{{item}}
+'''Scrap metal''' is what the sea leaves of other people's plans.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

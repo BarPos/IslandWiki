@@ -1,0 +1,12 @@
+# Visitors
+'''Visitors''' are people with cameras and one map, who stand at the docks of villages and towns from 10:00 to 17:00. There are more of them in the tourist season and none in storms.
+
+== Souvenirs ==
+They buy {{i|Painted rock|painted rocks}} ($1.70, or $3.60 as authentic), {{i|Pretty shell|shells}}, {{i|Sea glass}}, {{i|Rubber duck|ducks}} and {{i|Inflatable flamingo|flamingos}} for half as much again as they are worth, and less for every one that day. Whoever calls a rock ''authentic'' is heard by an islander one time in eight.
+
+== Tours ==
+{{main|Tutorial:Giving tours}}
+Once a day the player can show them round: three stops, three answers at each.
+
+{{nav|People and creatures}}
+[[Category:People]]

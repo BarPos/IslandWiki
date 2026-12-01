@@ -1,0 +1,22 @@
+# Temperature
+A body is 37 °C '''warm''' and wants to stay it.
+
+{|
+! Temperature !! What happens
+| above 39.4 || heatstroke
+| above 38.5 || too hot
+| 37 || nothing
+| below 36 || shivering
+| below 35 || hypothermia
+|}
+
+== What matters ==
+* The air: 22 to 26 °C on average, by day four more, at night four fewer, six fewer in storms.
+* Wind, sun, rain, fires, being in the sea.
+* [[Clothing]]. Wet clothes hardly warm.
+* Work, and weight.
+
+A fire warms and dries. A roof keeps rain and sun off. Half a stormy night outside kills.
+
+{{nav|Survival}}
+[[Category:Survival]]

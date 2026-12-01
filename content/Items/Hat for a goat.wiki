@@ -1,0 +1,13 @@
+# Hat for a goat
+{{item}}
+A '''hat for a goat''' is worn by the player's own {{i|Goat}}, better than by its owner.
+
+{{obtaining}}
+
+== Usage ==
+Handed over on [[Goat Island]] it makes the player a citizen for ever.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Luxuries]]

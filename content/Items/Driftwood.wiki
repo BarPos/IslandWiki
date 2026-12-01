@@ -1,0 +1,13 @@
+# Driftwood
+{{item}}
+'''Driftwood''' is the most useful thing that washes up: it is fuel, planks and half a hammer.
+
+{{obtaining}}
+
+== Usage ==
+A [[campfire]] burns a piece for two hours, a [[smoker]] for an hour and a half. Swung at a friend, it hits, harmlessly; swung near [[Boar|boars]] and [[Monkey|monkeys]], it scares them.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

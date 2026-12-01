@@ -1,0 +1,10 @@
+# Pot of paint
+{{item}}
+A '''pot of paint''' and four stones make four [[Painted rock|painted rocks]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

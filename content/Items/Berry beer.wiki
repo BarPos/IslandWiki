@@ -1,0 +1,10 @@
+# Berry beer
+{{item}}
+'''Berry beer''' is brewed from berries. Old berries make poor beer.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

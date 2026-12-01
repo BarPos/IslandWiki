@@ -1,0 +1,13 @@
+# Campfire
+{{item}}
+A '''campfire''' boils water, cooks food, dries clothes and keeps warm.
+
+{{obtaining}}
+
+== Usage ==
+It burns {{i|Driftwood}}, two hours for each piece and at most five pieces, four times as fast in the rain. It boils a tin as it is, and anything else with a {{i|Cooking pot}} in the bag, in eight seconds. Standing in it burns.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

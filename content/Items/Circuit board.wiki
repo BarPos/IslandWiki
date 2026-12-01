@@ -1,0 +1,10 @@
+# Circuit board
+{{item}}
+A '''circuit board''' is the last thing a dead [[mast]] needs.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Boat things]]

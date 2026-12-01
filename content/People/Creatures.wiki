@@ -1,0 +1,18 @@
+# Creatures
+'''Creatures''' other than people are few, and all of them want something.
+
+{|
+! Creature !! Where !! What it does !! What helps
+| [[Gull]] || wherever there is sea || steals food and cigarettes || {{key|R}} to shoo, a {{i|Decoy owl}}
+| [[Boar]] || [[Jungle|jungles]], abandoned islands || charges || stepping aside
+| [[Monkey]] || jungles, abandoned islands || takes what is in the hand || empty hands
+| [[Snake]] || jungles, abandoned islands || bites || {{i|Wellies}}
+| [[Jellyfish]] || deeper water || stings || {{i|Vinegar}}
+| Sea urchin || reefs, wild islands || spines in feet || shoes, {{i|Tweezers}}
+| Pelican || the sea || snatches at a catch || luck
+| {{i|Crab}} || beaches || pinches || care
+| {{i|Goat}} || homes, [[Goat Island]] || judges || a hat
+|}
+
+{{nav|People and creatures}}
+[[Category:Creatures]]

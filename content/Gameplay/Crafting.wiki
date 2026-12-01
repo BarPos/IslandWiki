@@ -1,0 +1,18 @@
+# Crafting
+'''Crafting''' ({{key|C}}, or down on the gamepad's cross) makes things out of other things: with bare hands, at a {{i|Workbench}}, or at a burning {{i|Campfire}}. The list says what is missing, how long it takes and how likely it burns. The player can make one, five, or as many as there is material for. Walking away ends it and costs nothing.
+
+== By hand ==
+{{recipes|Hand}}
+
+== At a workbench ==
+{{recipes|Bench}}
+
+== At a fire ==
+{{main|Cooking}}
+{{recipes|Fire}}
+
+== Getting better ==
+Building makes the player better at building and cooking at cooking. A master is up to 45% faster. See [[Skills]].
+
+{{nav|Gameplay}}
+[[Category:Gameplay]] [[Category:Crafting]]

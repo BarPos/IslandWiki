@@ -1,0 +1,14 @@
+# Harbour master
+The '''harbour master''' of a [[town]] writes down where everybody ties up.
+
+* Registers boats ($12.00): after that a night costs $0.60 instead of $3.50.
+* Sells fuel, for canisters and by the litre ($1.00), and air for tanks.
+* Buys heavy [[salvage]] out of the boat that lies there.
+* Has the list of people who look for [[Company#People|work]].
+* Strikes out [[Complaint|complaints]] for $6.00, or not.
+* Weighs fish at the [[Fishing tournament]].
+* Has a nose: see [[Customs]].
+* Fines [[Discount Fish Ltd.]] for nets at night, given a picture of it.
+
+{{nav|People and creatures}}
+[[Category:People]]

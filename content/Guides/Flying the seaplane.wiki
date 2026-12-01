@@ -1,0 +1,24 @@
+# Tutorial:Flying the seaplane
+This guide is about '''taking off and coming down''' in the same plane.
+
+== Taking off ==
+# Untie it ({{key|F}}), get in ({{key|E}}).
+# {{key|W}} until the power is full. It stays where it is put.
+# In calm water, with room.
+# At 17 m/s a little {{key|Space}}. Not much.
+
+== Flying ==
+* {{key|A}} and {{key|D}} lean, and it turns the way it leans.
+* It wants to be level. Let it.
+* "STALL: nose down, more power" means exactly that.
+* Look at the fuel: 120 litres are 40 minutes.
+
+== Landing ==
+# Power to a third, a kilometre before.
+# Nose a little up, so that it sinks slowly.
+# Over the water let it come. Power off when it touches.
+# On the [[airstrip]] the same, on wheels.
+
+Nobody gets out in the air. If nobody flies it, it comes down by itself, somewhere.
+
+[[Category:Guides]]

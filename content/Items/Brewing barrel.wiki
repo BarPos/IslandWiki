@@ -1,0 +1,13 @@
+# Brewing barrel
+{{item}}
+A '''brewing barrel''' turns ingredients and water into ten bottles of beer.
+
+{{obtaining}}
+
+== Usage ==
+Three barrels of one islander work at once. See [[Brewing]].
+
+{{usage}}
+
+{{nav|Things that are put up|Beer and smoking}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Beer]]

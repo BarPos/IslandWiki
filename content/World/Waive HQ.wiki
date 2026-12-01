@@ -1,0 +1,20 @@
+# Waive HQ
+{{infobox
+| picture = island-startup
+| How many = one
+| Signal = only once its mast is mended
+}}
+'''Waive HQ''' was the headquarters of a start-up. It lasted nine months. The posters are still up.
+
+== Searching ==
+{{auto|loot Waive HQ}}
+
+== The kombucha tap ==
+It is broken. Two {{i|Copper pipe|copper pipes}} and a {{i|Circuit board}} mend it, and from then on it gives eight glasses of {{i|Glass of kombucha|kombucha}} a day, to whoever brings a {{i|Coconut cup}}.
+
+== Trivia ==
+* "FAIL FASTER. (They did: nine months.)"
+* "HUSTLE LIKE THE TIDE. Twice a day, then go away again."
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

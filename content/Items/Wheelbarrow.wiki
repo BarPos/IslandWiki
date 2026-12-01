@@ -1,0 +1,13 @@
+# Wheelbarrow
+{{item}}
+A '''wheelbarrow''' in the hands makes everything the player carries weigh less than half.
+
+{{obtaining}}
+
+== Usage ==
+A friend who sleeps, lies there or is [[Drinking|hammered]] fits into it. Whoever is awake gets out with {{key|E}}.
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

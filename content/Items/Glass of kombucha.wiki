@@ -1,0 +1,10 @@
+# Glass of kombucha
+{{item}}
+A '''glass of kombucha''' comes from the mended tap at [[Waive HQ]], and settles the stomach.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks}}
+[[Category:Items]] [[Category:Drinks]]

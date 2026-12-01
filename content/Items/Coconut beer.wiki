@@ -1,0 +1,10 @@
+# Coconut beer
+{{item}}
+'''Coconut beer''' needs no barley, hops or berries: only coconuts and sugar.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

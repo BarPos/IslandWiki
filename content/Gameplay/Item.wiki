@@ -1,0 +1,7 @@
+# Item
+An '''item''' is anything that can be owned. There are so many kinds of them:
+
+{{auto|items}}
+
+{{nav|Food|Drinks|Materials|Tools|Things that are put up|Clothing|Medicines|Diving and salvage|Beer and smoking|Business and luxuries|Curiosities}}
+[[Category:Gameplay]]

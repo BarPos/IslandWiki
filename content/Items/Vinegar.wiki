@@ -1,0 +1,10 @@
+# Vinegar
+{{item}}
+'''Vinegar''' is for jellyfish stings, and for chips.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

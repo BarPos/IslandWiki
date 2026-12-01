@@ -1,0 +1,13 @@
+# Workbench
+{{item}}
+A '''workbench''' is needed for everything that is too fiddly to be made by hand.
+
+{{obtaining}}
+
+== Usage ==
+See [[Crafting]].
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

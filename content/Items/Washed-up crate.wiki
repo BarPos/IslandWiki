@@ -1,0 +1,13 @@
+# Washed-up crate
+{{item}}
+A '''washed-up crate''' is a closed wooden box that the sea brings.
+
+{{obtaining}}
+
+== Usage ==
+Opened in the hand or from the bag, it holds one kind of thing, and leaves a piece of {{i|Driftwood}}.
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

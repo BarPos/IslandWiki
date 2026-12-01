@@ -1,0 +1,13 @@
+# Clothing
+{{picture|islanders|Islanders, dressed}}
+'''Clothing''' is worn in five places: hat, eyes, top, bottom and shoes. It is put on with {{key|R}} from the hand, or in the bag, where it also comes off.
+
+What is worn weighs nothing, is not lost by dying, and is seen by everybody.
+
+{{auto|clothes}}
+
+== Shoes ==
+They keep sea urchins' spines out: {{i|Wellies}} nearly always, trainers and shoes mostly, {{i|Flip-flops}} half of the time, bare feet not.
+
+{{nav|Clothing|Survival}}
+[[Category:Survival]]

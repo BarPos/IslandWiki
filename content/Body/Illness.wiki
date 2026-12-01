@@ -1,0 +1,14 @@
+# Illness
+There are three '''illnesses'''. The clinic ends all of them for $18.00.
+
+== Food poisoning ==
+From raw fish (one in twelve), from what has gone off (half and more). Begins after one to three hours, lasts eleven to eighteen. One vomits every hour and a half and is weak. {{i|Charcoal tablets}} take two thirds of it away.
+
+== Dysentery ==
+From [[spring]] water that was not boiled (one drink in three). Begins after three to seven hours, lasts forty to sixty. It costs 0.13 litres an hour and more. {{i|Antibiotics}} end it six times as fast; {{i|Rehydration salts}} keep water in.
+
+== Infected wound ==
+From [[Injuries#Infection|dirt]]. Begins after about a day, lasts about five. Fever.
+
+{{nav|Survival|Medicines}}
+[[Category:Survival]]

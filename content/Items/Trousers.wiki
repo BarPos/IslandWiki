@@ -1,0 +1,10 @@
+# Trousers
+{{item}}
+'''Trousers''' warm, and keep the sun off legs.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

@@ -1,0 +1,34 @@
+# Tutorial:Building a house
+This guide builds a '''house of one room''' with a roof, a bed and a chest.
+
+== Material ==
+{|
+! Piece !! Number !! Materials
+| Foundation || 4 || 12 {{i|Plank|planks}}, 8 {{i|Stone|stones}}
+| Wall || 6 || 18 planks, 12 {{i|Nails|nails}}
+| Wall with a door || 1 || 4 planks, 2 nails, 1 {{i|Coil of rope|rope}}
+| Wall with a window || 1 || 3 planks, 3 nails
+| Roof || 4 || 4 {{i|Corrugated sheet|sheets}}, 4 planks, 8 nails
+| Gable || 4 || 4 planks, 4 nails
+| Steps || 1 || 2 planks, 1 nail
+|}
+Altogether 47 planks, 30 nails, 8 stones, 4 sheets and a rope. That is 24 pieces of driftwood, six of scrap, and about $13 for the sheets.
+
+== Steps ==
+# Take a {{i|Hammer}} into the hand on your own island.
+# Choose Foundation with the wheel. Find a place that is not too steep, where the ghost fits, and press {{key|R}}. Put three more beside it, to a square of four metres.
+# Walls on the edges. {{key|T}} turns them. Leave one for the door.
+# The roof rests on walls and rises the way the player looks: two from one side, two from the other, so that they meet.
+# Gables fill the triangles.
+# Steps to the door.
+# Put the hammer away: the last thing in the row.
+
+== Inside ==
+* A {{i|Camp bed}} sleeps as well as the one in the shack.
+* A {{i|Sea chest}} holds 140 kg.
+* A {{i|Campfire}} inside warms and dries. Do not stand in it.
+
+== Where ==
+Above the high tide and a [[hurricane]]'s 0.9 metres. A {{i|Storm barricade}} within 6.5 metres protects roof and gables.
+
+[[Category:Guides]]

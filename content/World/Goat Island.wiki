@@ -1,0 +1,30 @@
+# Goat Island
+{{infobox
+| picture = island-goats
+| How many = one
+| Inhabitants = goats
+| Needs = form 27b
+| Exports = none. It is a crime
+}}
+'''Goat Island''' is a state. It is governed by goats, in a parliament on a hillside, and everybody who lands needs a permit.
+
+{{picture|parliament|The house is sitting}}
+
+== Landing ==
+At the dock and at the counter of the '''Ministry of Landing''' everybody may stand. Anywhere else civil servants run into those without a permit, from behind, on purpose. There are three ways to a permit:
+{|
+! How !! What it costs !! How long it holds
+| Form 27b || what the counter wants that day: four berries, four seaweed, a loaf of bread, a straw hat, two barley or two bags of crisps. It eats the form as well. || seven days
+| Bleating, and hoping || four seconds and the player's dignity. It works two times in five, and not twice within the same hour. || one day
+| A {{i|Hat for a goat}}, handed over || the hat || for ever: the player is a citizen
+|}
+
+== State cheese ==
+Six wheels of {{i|Goat cheese}} are sold a day, for $4.20 and a little more for each. They may not leave the island. See [[Tutorial:Smuggling cheese]].
+
+== Trivia ==
+* Once the goats lived on the island of the [[lighthouse]]. They took the good boat.
+* "Question time. The question was 'Baa?'."
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

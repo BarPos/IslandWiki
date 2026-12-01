@@ -1,0 +1,29 @@
+# People
+{{picture|people|From the left: a captain, a shopkeeper, a fishmonger, a man with cake, a nurse}}
+'''People''' live in villages, in towns, on special islands, and inside the phone.
+
+== The player meets ==
+{|
+! Who !! Where !! What for
+| [[Captain Doug]] || at docks || the taxi
+| Shopkeepers, market people, cooks, nurses || [[Village|villages]] and [[Town|towns]] || their work
+| [[Greta]] || towns || boats, screens, wet phones
+| [[Harbour master]] || towns || fees, fuel, salvage, people
+| [[Merv]] || markets of towns, his pots everywhere || competition
+| [[Mrs Halloran]] || towns, every seventh day || the heaviest fish
+| [[Gary]] || a bottle, a cafe, other people's markets || beer
+| [[Norman]] || [[Norman's Sandbar]] || company
+| Three pirates || [[Safe Harbour]] || maps
+| Members || [[Very Exclusive]] || overpaying
+| [[Visitors]] || docks, 10:00 to 17:00 || rocks and tours
+| [[Tourists]] || the player's own businesses || money
+| [[Barnaby Gold]] || a yacht || islands
+|}
+
+== On the phone ==
+* The '''bank''', which rings the day before.
+* The '''neighbour''', who sends pins of things worth fetching and tells the player that the player's boat is a submarine now.
+* [[Brenda]], and other [[Spam call|strangers]].
+
+{{nav|People and creatures}}
+[[Category:People]]

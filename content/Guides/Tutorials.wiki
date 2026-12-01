@@ -1,0 +1,45 @@
+# Tutorials
+'''Guides''' explain how to do certain things, step by step. Articles say what is; guides say what to do about it.
+
+{{auto|tutorials}}
+
+== By stage ==
+=== The first week ===
+* [[Tutorial:First day]]
+* [[Tutorial:Fishing]]
+* [[Tutorial:Not dying of thirst]]
+* [[Tutorial:Best things to sell early]]
+* [[Tutorial:Paying the bank]]
+* [[Tutorial:Keeping the phone alive]]
+
+=== Getting on ===
+* [[Tutorial:Nets, pots and a smoker]]
+* [[Tutorial:Building a house]]
+* [[Tutorial:Outboard by day 14]]
+* [[Tutorial:Doing jobs]]
+* [[Tutorial:Being liked]]
+* [[Tutorial:Treating wounds]]
+
+=== Out there ===
+* [[Tutorial:Trading by the crate]]
+* [[Tutorial:Salvaging a wreck]]
+* [[Tutorial:Exploring abandoned islands]]
+* [[Tutorial:Surviving a hurricane]]
+* [[Tutorial:Finding the way at night]]
+
+=== Money that is not serious ===
+* [[Tutorial:Smuggling cheese]]
+* [[Tutorial:Giving tours]]
+* [[Tutorial:Selling pictures]]
+* [[Tutorial:Getting into the Very Exclusive]]
+
+=== Serious money ===
+* [[Tutorial:Brewing beer people like]]
+* [[Tutorial:Your first company]]
+* [[Tutorial:Flying the seaplane]]
+
+=== With friends ===
+* [[Tutorial:Playing with friends]]
+* [[Tutorial:Winning an election]]
+
+[[Category:Guides]]

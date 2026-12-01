@@ -1,0 +1,13 @@
+# Salt
+{{item}}
+'''Salt''' is needed for drying fish, one for every six.
+
+{{obtaining}}
+
+== Usage ==
+A [[salt pan]] makes three from ten litres of sea.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

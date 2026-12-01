@@ -1,0 +1,22 @@
+# Carrying
+'''Carrying''' is limited by weight. Up to 16 kg nobody notices; more slows down; 40 kg is the most.
+
+* Running out of breath with more than 29 kg makes one [[Collapse|collapse]].
+* Swimming with luggage drains the breath up to eight times as fast. "Swimming with too much luggage" is a cause of [[death]].
+* What is worn weighs nothing.
+* A {{i|Wheelbarrow}} in the hands makes everything weigh less than half.
+
+== Containers ==
+{|
+! Container !! Holds
+| Trunk in the shack || 200 kg
+| {{i|Sea chest}} || 140 kg
+| {{i|Shelf}} || 60 kg
+| {{i|Wooden crate}} || 40 kg
+| [[Boats|A boat]] || 10 to 2,000 kg and more
+|}
+
+== Carrying friends ==
+A friend who sleeps or cannot walk is lifted with {{key|E}} and put down with it.
+
+[[Category:Gameplay]]

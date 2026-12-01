@@ -1,0 +1,13 @@
+# Burnt something
+{{item}}
+'''Burnt something''' is what a beginner's fire makes of food about one time in five. Nobody is sure what it was.
+
+{{obtaining}}
+
+== Usage ==
+It can be eaten.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

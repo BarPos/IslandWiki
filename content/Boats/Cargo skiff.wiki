@@ -1,0 +1,12 @@
+# Cargo skiff
+{{infobox
+| picture = skiff
+| Top speed = 6 m/s
+| Cargo = 600 kg
+| Price = $780
+| Tank = 50 L
+}}
+A '''cargo skiff''' is a flat boat that carries 600 kg. It is what [[Trading#Trade goods|trade goods]] are carried in, and heavy [[salvage]]. With a skipper it carries freight by itself.
+
+{{nav|Boats}}
+[[Category:Boats]]

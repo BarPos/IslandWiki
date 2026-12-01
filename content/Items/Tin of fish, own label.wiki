@@ -1,0 +1,10 @@
+# Tin of fish, own label
+{{item}}
+A '''tin of fish, own label''' comes out of the player's own [[cannery]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food|Business and luxuries}}
+[[Category:Items]] [[Category:Food]] [[Category:Business things]]

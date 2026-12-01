@@ -1,0 +1,10 @@
+# Captain's hat
+{{item}}
+A '''captain's hat''' is worn by [[Captain Doug]], and by people who would like to be him.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

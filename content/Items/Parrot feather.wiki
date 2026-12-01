@@ -1,0 +1,10 @@
+# Parrot feather
+{{item}}
+A '''parrot feather''' is lost by something in the [[jungle]] that is never seen.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Jungle finds]]

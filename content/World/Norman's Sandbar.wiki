@@ -1,0 +1,13 @@
+# Norman's Sandbar
+{{infobox
+| picture = island-sandbar
+| How many = one
+| Inhabitants = [[Norman]]
+| Signal = none of its own
+| Has = a dock, and a [[spring]] he does not know about
+| Distance = 650 to 1,250 m from the village
+}}
+'''Norman's Sandbar''' is a castaway's island with two palms. It is fifty metres from land. [[Norman]] has his back to it.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

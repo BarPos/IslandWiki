@@ -1,0 +1,10 @@
+# Torch
+{{item}}
+A '''torch''' lights what is in front of the player. Nights, wrecks and caves are black without it.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

@@ -1,0 +1,13 @@
+# Tin of beans
+{{item}}
+A '''tin of beans''' is a food that keeps for ever until it is opened.
+
+{{obtaining}}
+
+== Usage ==
+Three bites, then it leaves an {{i|Empty tin}}. Unopened it is the best food to keep in a [[sea chest]] for a storm.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

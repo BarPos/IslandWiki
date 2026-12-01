@@ -1,0 +1,16 @@
+# Empty bottle
+{{item}}
+An '''empty bottle''' is what is left when a bottle has been drunk.
+
+{{obtaining}}
+
+== Usage ==
+It is filled at a [[Village#Places|well]], at a [[spring]], in the sea, or by holding it out in the rain (not under a roof). Ten are wanted to bottle a whole batch of [[Brewing|beer]].
+
+{{usage}}
+
+== Trivia ==
+* Blown into, it hoots.
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

@@ -1,0 +1,13 @@
+# Solar still
+{{item}}
+A '''solar still''' makes drinking water out of the sea.
+
+{{obtaining}}
+
+== Usage ==
+It takes four litres of sea water and gives 0.45 L an hour at noon. At night it does nothing.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

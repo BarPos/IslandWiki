@@ -1,0 +1,10 @@
+# Grilled sardine
+{{item}}
+A '''grilled sardine''' is a [[sardine]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

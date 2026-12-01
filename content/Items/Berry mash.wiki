@@ -1,0 +1,10 @@
+# Berry mash
+{{item}}
+'''Berry mash''' is five berries in a coconut cup, warm.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

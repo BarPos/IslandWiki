@@ -1,0 +1,10 @@
+# Cup of water
+{{item}}
+A '''cup of water''' is a [[coconut cup]] that has been filled. There is safe, spring and sea water.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks}}
+[[Category:Items]] [[Category:Drinks]]

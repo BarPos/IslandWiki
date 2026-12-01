@@ -1,0 +1,66 @@
+Rope -> Coil of rope
+Rod -> Fishing rod
+Net, Nets, Fishing nets -> Fishing net
+Pot -> Cooking pot
+Boat -> Boats
+Island, Archipelago -> Islands
+Home, Shack -> Home island
+Villages -> Village
+Towns -> Town
+Wild islands -> Wild island
+Homes -> Home island
+Market, Shop, Clinic, Cafe, Well -> Village
+Harbour, Boat dealer -> Town
+Mechanic -> Greta
+Doug, Taxi -> Captain Doug
+Resort -> Dead resort
+Money, Prices -> Trading
+Haggling -> Trading
+Body -> Survival
+Tired, Tiredness -> Sleep
+Hunger -> Food
+Thirst -> Water
+Wounds, Injury -> Injuries
+Bends, The bends -> Diving
+Dysentery, Food poisoning -> Illness
+Hangover, Blackout -> Drinking
+Craving, Quitting -> Smoking
+Apps, App -> Phone
+Battery, Signal -> Phone
+Jobs, Board, Job -> Job board
+Loan, Insurance, Savings -> Bank
+Reputation, Squawk -> Opinion
+Salvage -> Wreck
+Trade -> Trading
+Beer -> Brewing
+Brand -> Brewing
+Hammered -> Drinking
+Animals, Animal -> Creatures
+Crab race, Crab track -> Crab racing
+Cruise liner, Liner -> Cruise ship
+Vote, Mayor -> Election
+Storm -> Weather
+Rain -> Weather
+Season, Day, Year -> Calendar
+The Very Exclusive, Club -> Very Exclusive
+Beach bar -> Beach bar, flat-packed
+Cabin -> Cabin, flat-packed
+Cannery -> Cannery, very flat-packed
+Statue -> Statue of yourself
+Cigar -> Good cigar
+Gnome -> Unlicensed garden gnome
+Cheese -> Goat cheese
+Parrot -> Animatronic parrot
+Owl -> Decoy owl
+Barricade -> Storm barricade
+Kombucha -> Glass of kombucha
+Fuel -> Canister of fuel
+Air tank, Tank -> Tank of air
+Helmet -> Diving helmet
+Pump -> Air pump and hose
+Logbook, Page -> Page of a logbook
+Treasure -> Treasure hunting
+Co-op, Friends, Voice chat -> Multiplayer
+Keys, Gamepad -> Controls
+Guides, Tutorial -> Tutorials
+Business -> Company

@@ -1,0 +1,14 @@
+# Outboard
+{{infobox
+| picture = outboard
+| Top speed = 7.5 m/s
+| Cargo = 90 kg
+| Price = $340
+| Tank = 20 L
+}}
+An '''outboard''' is the first boat worth saving for: it is nearly four times as fast as a [[rowboat]] and does not leak. It is sold by the dealer of a [[town]] with a full tank, which lasts 25 real minutes at full power.
+
+With a [[Company#People|skipper]] it earns money as a taxi.
+
+{{nav|Boats}}
+[[Category:Boats]]

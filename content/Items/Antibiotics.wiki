@@ -1,0 +1,10 @@
+# Antibiotics
+{{item}}
+'''Antibiotics''' end infections and [[Illness#Dysentery|dysentery]] six times as fast. Only clinics have them.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

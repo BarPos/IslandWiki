@@ -1,0 +1,13 @@
+# Statue of yourself
+{{item}}
+A '''statue of yourself''' looks like its owner, if they were taller and made of cement.
+
+{{obtaining}}
+
+== Usage ==
+It can be knocked on. It is hollow, which does not mean anything.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Luxuries]]

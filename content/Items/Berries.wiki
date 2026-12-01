@@ -1,0 +1,13 @@
+# Berries
+{{item}}
+'''Berries''' grow on grass, most of them on [[Wild island|wild islands]]. They are the only fresh thing that is nearly all carbohydrates.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* Four of them are the fee for landing on [[Goat Island]] on some days.
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

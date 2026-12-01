@@ -1,0 +1,13 @@
+# Fish stew
+{{item}}
+'''Fish stew''' is the best balanced meal there is: protein, fat and carbohydrates in nearly equal parts, and some water.
+
+{{obtaining}}
+
+== Usage ==
+It leaves a {{i|Coconut cup}}.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

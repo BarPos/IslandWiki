@@ -1,0 +1,20 @@
+# Lighthouse
+{{infobox
+| picture = island-lighthouse
+| How many = one
+| Signal = only once its mast is mended
+| For sale = $3,400
+}}
+The '''lighthouse''' has not shone for years. Its keeper put the lamp out and asked not to have it lit.
+
+== Searching ==
+{{auto|loot Lighthouse}}
+
+== Pictures ==
+[[Camera|Tropical Regret]] pays up to $9.00 for a perfect picture of it.
+
+== Trivia ==
+* The keeper's last page asks somebody to feed the cat. There is no cat.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

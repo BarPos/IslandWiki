@@ -1,0 +1,16 @@
+# Fishing rod
+{{item}}
+A '''fishing rod''' throws a line fourteen metres and makes fish bite a quarter sooner than a [[handline]].
+
+{{obtaining}}
+
+== Usage ==
+See [[Fishing]].
+
+{{usage}}
+
+== Trivia ==
+* Many an islander has reached their first [[outboard]] without ever owning one.
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]] [[Category:Fishing gear]]

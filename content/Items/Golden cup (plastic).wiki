@@ -1,0 +1,10 @@
+# Golden cup (plastic)
+{{item}}
+A '''golden cup (plastic)''' is won by beating [[Gary]] at [[beer pong]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

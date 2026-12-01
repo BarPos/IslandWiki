@@ -1,0 +1,16 @@
+# Tutorial:Brewing beer people like
+This guide is about making a '''name''' with '''[[brewing|beer]]'''.
+
+# A {{i|Brewing barrel}}: about $30, or eight planks, four nails and a rope at a bench.
+# Coconut beer first: four coconuts, a sugar, two bottles of water. Nearly everything is free.
+# Put the barrel in the shade, or where it is neither freezing nor hot. Wait 40 hours: not 20, not 120.
+# Ten {{i|Empty bottle|empty bottles}}.
+# Brews, on the phone. A name, a label. Choose well: a new name is an unknown name.
+# Sell five in every village, and look at what Brews says: some like a style 1.45 times as much as others. Go back there.
+# By the fifth batch the player is good at it. Then pale and dark ale.
+# When [[Gary]] comes, challenge him at the market.
+
+== Numbers ==
+Ten lovely coconut beers bring about $32. Ten lovely dark ones $35, more where they like it and know the name, up to 40%. Three barrels: every two days.
+
+[[Category:Guides]]

@@ -1,0 +1,13 @@
+# Beach bar, flat-packed
+{{item}}
+A '''beach bar''' comes flat-packed, and is put up on the player's own land.
+
+{{obtaining}}
+
+== Usage ==
+It is a business: see [[Company]]. It pours the beer that is put into it first, and a known brand of the player's own brings more.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Business things]]

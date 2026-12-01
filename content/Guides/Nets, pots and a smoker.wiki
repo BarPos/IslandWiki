@@ -1,0 +1,25 @@
+# Tutorial:Nets, pots and a smoker
+This guide is about '''earning while doing something else'''.
+
+== What to make ==
+# A {{i|Workbench}}: six planks and four nails, by hand. Driftwood gives planks, scrap gives nails.
+# A {{i|Fishing net}}: three rope, two planks, two stones. Twelve coconut cups are nine pieces of rope: eat the coconuts.
+# A {{i|Crab pot}} or two.
+# A {{i|Smoker}}: it needs two {{i|Corrugated sheet|corrugated sheets}}, which have to be bought.
+
+== Where to put nets ==
+* In knee-deep water, at least seven metres from a dock.
+* Not where it falls dry at low [[tide]].
+* On the calm side. Nine hours of storm tear one; a {{i|Coil of rope}} mends it.
+* Eight nets and pots altogether, per islander.
+
+== The round ==
+# Every morning: empty the nets, bait the pots with {{i|Fish bones}}.
+# Hang fish into the smoker with two pieces of driftwood. Three hours.
+# In the meantime a job, the beach, a house.
+# Smoked fish keeps ten days: sell it when the price is right.
+
+== Numbers ==
+A net catches 0.62 things an hour, about fifteen a day, most of them sardines. Four nets fill a [[market]] within a week: spread what they bring over three villages.
+
+[[Category:Guides]]

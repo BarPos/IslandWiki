@@ -1,0 +1,13 @@
+# Cabin, flat-packed
+{{item}}
+A '''cabin''' is a bed for [[Tourists|people who pay]] to be where the player lives.
+
+{{obtaining}}
+
+== Usage ==
+It is a business: see [[Company]].
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Business things]]

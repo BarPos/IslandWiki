@@ -1,0 +1,13 @@
+# Sweater
+{{item}}
+A '''sweater''' is warm. Wet, it is not.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* The keeper of the [[lighthouse]] left one behind.
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

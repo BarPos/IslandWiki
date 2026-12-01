@@ -1,0 +1,16 @@
+# Crab pot
+{{item}}
+A '''crab pot''' catches crabs: 0.26 an hour, and 2.2 times as many with bait.
+
+{{obtaining}}
+
+== Usage ==
+Fish bones, clams and sardines are bait for eight hours each. One islander can have eight nets and pots out at a time.
+
+{{usage}}
+
+== Trivia ==
+* [[Merv]]'s stand beside every village. Players ''can'' empty them.
+
+{{nav|Things that are put up|Tools}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Fishing gear]]

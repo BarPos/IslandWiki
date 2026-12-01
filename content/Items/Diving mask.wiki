@@ -1,0 +1,10 @@
+# Diving mask
+{{item}}
+A '''diving mask''' lets the player see 25 metres under water instead of 14.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage|Clothing}}
+[[Category:Items]] [[Category:Diving gear]] [[Category:Clothing]]

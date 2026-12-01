@@ -1,0 +1,10 @@
+# Waterproof case for smokes
+{{item}}
+A '''waterproof case for smokes''' keeps cigarettes dry in the sea.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

@@ -1,0 +1,10 @@
+# Smoked snapper
+{{item}}
+A '''smoked snapper''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

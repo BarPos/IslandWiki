@@ -1,0 +1,13 @@
+# Clam
+{{item}}
+A '''clam''' lies in shallow water.
+
+{{obtaining}}
+
+== Usage ==
+Raw ones are risky. They are also bait.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

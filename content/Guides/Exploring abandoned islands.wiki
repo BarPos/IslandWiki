@@ -1,0 +1,21 @@
+# Tutorial:Exploring abandoned islands
+This guide is for the '''[[lighthouse]]''', the '''[[outpost]]''' and the others.
+
+== Packing ==
+* {{i|Crowbar}}, {{i|Torch}}, two bandages, an antiseptic, food and water for a day.
+* An empty bag. The player comes back with 30 kg.
+* {{i|Wellies}}, for [[Snake|snakes]] and urchins.
+* Two {{i|Roll of cable|rolls of cable}} and a {{i|Circuit board}} (about $26 in a town), to mend the [[mast]]. From then on there is signal, and Doug.
+
+== Floors ==
+They creak. Do not run, do not stand still, do not go in two at a time. A floor that has given way stays away.
+
+== Animals ==
+* [[Boar]]: when it stops and looks, stand still. When it runs, step aside.
+* [[Monkey]]: put away what you like.
+* Driftwood swung with {{key|R}} scares both.
+
+== What is worth it ==
+What towns pay: the {{i|Lighthouse lens}} ($48), medals, the {{i|Animatronic parrot}} with an {{i|Engine part}} ($73), the pieces of the fondue fountain ($52, by boat), and the {{i|Page of a logbook|pages}}.
+
+[[Category:Guides]]

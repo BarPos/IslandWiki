@@ -1,0 +1,10 @@
+# Nicotine gum
+{{item}}
+'''Nicotine gum''' takes most of the craving for an hour and a half.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Beer and smoking|Medicines}}
+[[Category:Items]] [[Category:Smoking things]] [[Category:Medicine]]

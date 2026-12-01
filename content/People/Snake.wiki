@@ -1,0 +1,9 @@
+# Snake
+{{infobox
+| picture = snake
+| Where = jungles and abandoned islands
+}}
+A '''snake''' lies where it lies, hisses first, and bites whoever comes within a step. The bite hurts, makes queasy, and is treated like a [[Injuries#Kinds|sting]]. Through {{i|Wellies}} it cannot bite.
+
+{{nav|People and creatures}}
+[[Category:Creatures]]

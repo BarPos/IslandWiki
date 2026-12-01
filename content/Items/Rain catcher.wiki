@@ -1,0 +1,13 @@
+# Rain catcher
+{{item}}
+A '''rain catcher''' collects safe drinking water while it rains: up to three litres an hour, fifteen in all.
+
+{{obtaining}}
+
+== Usage ==
+Put up at home it makes [[spring]] water unnecessary from the first rain on.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

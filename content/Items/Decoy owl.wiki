@@ -1,0 +1,13 @@
+# Decoy owl
+{{item}}
+A '''decoy owl''' keeps [[Gull|gulls]] from stealing anything within 28 metres, for six days.
+
+{{obtaining}}
+
+== Usage ==
+After that a gull sits on it, and it has to be put somewhere else.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

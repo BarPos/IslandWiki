@@ -1,0 +1,41 @@
+# Islands
+{{picture|island-village|A [[village]]}}
+The '''archipelago''' is made of about forty-five islands, lying in a sea that takes the better part of a day to row across. Every world has other islands in other places, but always the same kinds.
+
+== Kinds of islands ==
+{|
+! Island !! How many !! What for
+| [[Home island]] || one for each player || living, building, sleeping
+| [[Village]] || a few, in the middle || selling, shopping, the clinic, jobs
+| [[Town]] || two || everything villages lack: bank, mechanic, harbour, boats
+| [[Wild island]] || many || berries, clams, crabs, springs, treasure
+| [[Reef]] || several || scrap and the wreck of a ferry, at low tide only
+| [[Jungle]] || two || orchids, truffles, tobacco, [[Boar|boars]]
+| [[Lighthouse]] || one || a lens, and a page
+| [[Fish farm]] || one || fish that all look the same way
+| [[Dead resort]] || one || towels, flamingos, a parrot
+| [[Outpost]] || one || rations, circuit boards, a radio
+| [[Airstrip]] || one || a runway for sale
+| [[Goat Island]] || one || parliament and cheese
+| [[Safe Harbour]] || one || retired pirates
+| [[Nothing Cove]] || one || there is no shop here
+| [[Waive HQ]] || one || what is left of a start-up
+| [[Tax Haven]] || one || no tax
+| [[Very Exclusive]] || one || rich people, behind a hedge
+| [[Norman's Sandbar]] || one || Norman
+|}
+
+== Buying an island ==
+[[Bank|Banks]] sell the deeds of uninhabited islands, from $1,300 for a reef to $6,500 for the [[dead resort]], and give 70% back. The owner may [[building|build]] there, and so may friends with the right to. Villages, towns and other people's homes are not for sale. [[Barnaby Gold]] buys islands, too.
+
+== Signal ==
+Most islands have a tower, and with it a [[Phone#Signal|signal]], which reaches about 900 metres. Reefs, [[Norman's Sandbar]], [[Nothing Cove]] and [[Tax Haven]] have none. The [[Jungle|jungles]] and the [[abandoned islands]] have a dead [[mast]], which can be mended.
+
+== The edge of the world ==
+From about 300 metres outside the outermost islands on, a current takes boats, swimmers and planes back, the harder the farther out they are. The [[jet ski]] gets about 320 metres into it.
+
+== Gallery ==
+{{gallery|island-home=Home island|island-village=Village|island-town=Town|island-wild=Wild island|island-reef=Reef at low tide|island-jungle=Jungle|island-lighthouse=Lighthouse|island-fishfarm=Fish farm|island-resort=Dead resort|island-outpost=Outpost|island-airstrip=Airstrip|island-goats=Goat Island|island-pirates=Safe Harbour|island-cove=Nothing Cove|island-startup=Waive HQ|island-taxhaven=Tax Haven|island-club=The Very Exclusive|island-sandbar=Norman's Sandbar}}
+
+{{nav|Islands}}
+[[Category:World]]

@@ -1,0 +1,13 @@
+# Ship's bell
+{{item}}
+A '''ship's bell''' is too heavy to carry. It goes up on a {{i|Lifting bag}} and into a boat.
+
+{{obtaining}}
+
+== Usage ==
+[[Harbour master|Harbour masters]] buy it out of the boat.
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

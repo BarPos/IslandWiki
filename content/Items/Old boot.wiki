@@ -1,0 +1,16 @@
+# Old boot
+{{item}}
+An '''old boot''' is what the player catches instead of a fish in shallow water.
+
+{{obtaining}}
+
+== Usage ==
+Shaken, it makes a noise. A market gives ten cents for it out of pity.
+
+{{usage}}
+
+== Trivia ==
+* Something always lives in it. It never comes out.
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

@@ -1,0 +1,13 @@
+# Stone
+{{item}}
+A '''stone''' is heavy, common and needed.
+
+{{obtaining}}
+
+== Usage ==
+Four of them and a {{i|Pot of paint}} become four [[Painted rock|painted rocks]].
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

@@ -1,0 +1,13 @@
+# Smoker
+{{item}}
+A '''smoker''' turns fish into [[Smoked mackerel|smoked fish]]: three hours for all that hangs in it.
+
+{{obtaining}}
+
+== Usage ==
+A piece of driftwood is an hour and a half of smoke.
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

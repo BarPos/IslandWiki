@@ -1,0 +1,27 @@
+# Wild island
+{{infobox
+| picture = island-wild
+| How many = many
+| Signal = yes
+| Dock = none
+| Has = springs, berries, crabs, clams
+| For sale = $2,400
+}}
+A '''wild island''' is an island nobody lives on. It is green, hilly, and has more of everything that grows than a [[home island]].
+
+== Foraging ==
+Berries grow from two metres up, clams and seaweed lie where the tide goes, crabs and scrap on the beach. See [[Foraging]] for numbers.
+
+== Spring ==
+Every wild island has a [[spring]], which is fresh water that things live in.
+
+== Dangers ==
+* Sea urchins, in the shallows. Shoes help; {{i|Wellies}} help most.
+* Coral and jellyfish.
+* The way back, at night.
+
+== Treasure ==
+[[Treasure hunting|Treasure]] is buried on wild islands and in [[Jungle|jungles]].
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

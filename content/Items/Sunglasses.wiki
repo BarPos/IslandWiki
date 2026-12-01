@@ -1,0 +1,10 @@
+# Sunglasses
+{{item}}
+'''Sunglasses''' are worn on the eyes. They darken the world.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

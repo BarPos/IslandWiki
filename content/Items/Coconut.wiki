@@ -1,0 +1,17 @@
+# Coconut
+{{item}}
+A '''coconut''' is a food that falls from palms. It holds food and water at once, and its shell becomes a [[Coconut cup|cup]].
+
+{{obtaining}}
+
+== Usage ==
+Eaten or drunk from in four goes, it leaves a {{i|Coconut cup}}. Being mostly fat, it is a poor diet on its own.
+
+{{usage}}
+
+== Trivia ==
+* Eleven is as many as anybody can eat at once, when empty.
+* Coconut beer is the only thing that palms are brewed into.
+
+{{nav|Food|Materials}}
+[[Category:Items]] [[Category:Food]] [[Category:Materials]]

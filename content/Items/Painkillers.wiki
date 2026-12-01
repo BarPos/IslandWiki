@@ -1,0 +1,10 @@
+# Painkillers
+{{item}}
+'''Painkillers''' give six hours of not noticing. Nothing is healed by them.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

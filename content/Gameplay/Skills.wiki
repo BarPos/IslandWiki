@@ -1,0 +1,19 @@
+# Skills
+A '''skill''' gets better by doing. The skills page of the [[bag]] shows all eight, from 0 to 100. The better the player is, the less the player learns from doing it again. There is nothing to spend and nothing to choose.
+
+{|
+! Skill !! Learned by !! What it does
+| Fishing || catching || longer to react, a stronger line
+| Mechanics || mending boats, masts, taps || patches hold better, work goes faster
+| Medicine || treating wounds, also friends' || medicine does up to two thirds more
+| Diving || diving, searching wrecks || the breath lasts up to 80% longer, a tank up to 30%
+| Trading || selling, haggling, smuggling || haggling works more often
+| Cooking || cooking || burns less, goes faster
+| Brewing || brewing || better beer
+| Building || building, crafting, searching || goes up to 45% faster
+|}
+
+Skills belong to the character and go along from world to world.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

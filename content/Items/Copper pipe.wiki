@@ -1,0 +1,10 @@
+# Copper pipe
+{{item}}
+A '''copper pipe''' comes from wrecks. Two of them mend the tap at [[Waive HQ]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

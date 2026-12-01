@@ -1,0 +1,10 @@
+# Generator
+{{item}}
+A '''generator''' charges a [[phone]] in 1.2 hours, day or night. It needs fuel, half a litre an hour, and it is loud.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

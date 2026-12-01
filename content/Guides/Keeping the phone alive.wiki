@@ -1,0 +1,20 @@
+# Tutorial:Keeping the phone alive
+This guide is about '''battery''' and '''water'''.
+
+== Battery ==
+* It lasts three days in the pocket and forty minutes in the hand. Look, and put it away.
+* A cafe charges it for $1.00. Do it on every market day.
+* At home: a {{i|Solar charger}} and three hours of sun.
+* On the way: a {{i|Power bank}}, from [[Waive HQ]].
+* At 10% it beeps. Call [[Captain Doug]] before it is empty: he comes all the same.
+
+== Water ==
+# When it says that it is wet, come up. It warns twice.
+# A wet phone dries by itself: ten hours in the pocket, under two at a fire. Not in the rain, not in the sea.
+# [[Greta]] dries it at once, for $18.00.
+# Before [[diving]], buy a {{i|Waterproof case}}. Every dive wets it.
+
+== Room ==
+24 MB are full from the first day. Delete Eel, with a heavy heart, and put Jobs on it. Two {{i|Memory card|cards}} of 12 MB end the matter.
+
+[[Category:Guides]]

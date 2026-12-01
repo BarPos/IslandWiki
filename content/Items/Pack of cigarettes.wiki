@@ -1,0 +1,13 @@
+# Pack of cigarettes
+{{item}}
+A '''pack of cigarettes''' holds eight.
+
+{{obtaining}}
+
+== Usage ==
+Four cigarettes instead of $10 say [[Opinion#Saying sorry|sorry]] to a village.
+
+{{usage}}
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

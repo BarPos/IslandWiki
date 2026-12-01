@@ -1,0 +1,24 @@
+# Smoking
+'''Smoking''' needs something to smoke and a flame: a {{i|Lighter}}, a match (not in the rain), a fire, or a friend with a lighter. Nobody who does not begin misses anything.
+
+== How ==
+# {{key|R}} lights it.
+# Held, it goes to the mouth and the player breathes in, full after two and a half seconds. Too long makes the player cough.
+# Let go, the smoke stays in.
+# {{key|T}} breathes out, for as long as it is held and the way the player looks.
+It burns down by itself, can be put out and lit again, and goes out in the sea and in the rain.
+
+== What it does ==
+The first one makes cough and dizzy. Each hooks a little more. Below 15% nobody notices anything; above it, '''craving''' shakes hands, slows work, shortens sleep and makes a bad haggler. Smoke takes up to a third of the breath under water.
+
+== Quitting ==
+QuitBuddy ([[Phone#Apps|app]], 2 MB) counts and comments every day. Dependence goes by 5.5% a day. {{i|Nicotine patch|Patches}} and {{i|Nicotine gum|gum}} take most of the craving. A death or a sunk boat brings it back at once.
+
+== Smoke break ==
+From the bag: an hour at the sea.
+
+== Money ==
+Cigarettes are money in [[Safe Harbour]], and say [[Opinion#Saying sorry|sorry]] in villages. In the middle of a deal somebody may hold out a pack.
+
+{{nav|Beer and smoking|Survival}}
+[[Category:Survival]]

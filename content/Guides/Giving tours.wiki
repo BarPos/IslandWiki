@@ -1,0 +1,18 @@
+# Tutorial:Giving tours
+This guide is about '''[[visitors]]''', 10:00 to 17:00, at docks of villages and towns.
+
+# Press {{key|E}} where they stand: "Show them round". At least two people; once a day.
+# Walk to the place that is named. They follow. Do not get into a boat, do not swim, do not take longer than four minutes.
+# At each of three places they ask: "And what is this?"
+{|
+! Answer !! Each person pays !! Somebody has a book
+| the truth || $0.32 || never
+| a tall story || $0.58 || 12%
+| the wildest || $1.05 || 36%
+|}
+# Whoever is caught loses a third of the group, and the village hears about it.
+# A tour with nothing but the truth is liked. One with nothing but lies is not.
+
+Good traders are caught less than half as often. Nine people, three wild answers, nobody with a book: $28.35.
+
+[[Category:Guides]]

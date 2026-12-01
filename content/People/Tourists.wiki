@@ -1,0 +1,7 @@
+# Tourists
+'''Tourists''' are people who come because of what somebody has built: bars, cabins, the resort, the airstrip. How many come depends on what there is and on how they get there: a [[ferry]] line counts most. There are more in the tourist season, and fewer in storms.
+
+The player sees up to twelve of them walk about.
+
+{{nav|People and creatures}}
+[[Category:People]]

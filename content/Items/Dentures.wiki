@@ -1,0 +1,10 @@
+# Dentures
+{{item}}
+'''Dentures''' are lost surprisingly often, and fetched for money from [[Job board|boards]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Job things]]

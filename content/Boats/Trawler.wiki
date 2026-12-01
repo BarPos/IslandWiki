@@ -1,0 +1,11 @@
+# Trawler
+{{infobox
+| picture = trawler
+| Top speed = 5.5 m/s
+| Cargo = 1,500 kg
+| Price = $2,900
+}}
+A '''trawler''' goes out at dawn with a skipper and two deckhands and smells from noon. Its fish goes into the player's own [[Cannery, very flat-packed|cannery]], if there is one.
+
+{{nav|Boats}}
+[[Category:Boats]]

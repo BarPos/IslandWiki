@@ -1,0 +1,10 @@
+# Camp bed
+{{item}}
+A '''camp bed''' is a real bed that can stand in any house the player has [[Building|built]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

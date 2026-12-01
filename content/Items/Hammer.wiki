@@ -1,0 +1,13 @@
+# Hammer
+{{item}}
+A '''hammer''' is for [[building]]. Taken into the hand on the player's own island, it shows everything that can be built.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* It can be made from a piece of driftwood, a stone and a rope, before the player has a cent.
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

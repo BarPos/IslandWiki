@@ -1,0 +1,17 @@
+# Airstrip
+{{infobox
+| picture = island-airstrip
+| How many = one
+| Signal = only once its mast is mended
+| For sale = $5,600
+}}
+The '''airstrip''' is a long, flat island with a runway and a hangar. Anybody with a [[seaplane]] may land on it, on wheels.
+
+== Searching ==
+{{auto|loot Airstrip}}
+
+== As a business ==
+Whoever buys it at a [[bank]] and hires a worker has small aeroplanes full of people with money coming in, and is paid for each. See [[Company]].
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

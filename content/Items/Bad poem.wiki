@@ -1,0 +1,10 @@
+# Bad poem
+{{item}}
+A '''bad poem''' comes out of a bottle. Read with {{key|R}}, it is worse every day.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

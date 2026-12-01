@@ -1,0 +1,10 @@
+# Dark ale
+{{item}}
+'''Dark ale''' is the strongest and dearest of the home-made beers.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Drinks|Beer and smoking}}
+[[Category:Items]] [[Category:Drinks]] [[Category:Beer]]

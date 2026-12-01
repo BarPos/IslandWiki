@@ -1,0 +1,10 @@
+# Boiled crab
+{{item}}
+A '''boiled crab''' is a [[crab]] that has regrets.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

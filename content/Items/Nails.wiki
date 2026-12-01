@@ -1,0 +1,13 @@
+# Nails
+{{item}}
+'''Nails''' hold planks together.
+
+{{obtaining}}
+
+== Usage ==
+A piece of scrap metal gives five, two empty tins give two.
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

@@ -1,0 +1,32 @@
+# Tutorial:Fishing
+This guide is about '''catching fish by hand''' without losing every second one.
+
+== Where ==
+* The end of the player's own dock is deep enough for sardines and mackerel.
+* From a boat over eight metres and more there are groupers, worth $13.50.
+* After a lot of catches bites come late. Go to another island, or wait: four fifths of the fish are back a day later.
+
+== How ==
+# Handline in the hand, look at the water, {{key|R}}.
+# Wait. Do not press anything: pulling early takes the line in.
+# "A BITE!" {{key|R}}, at once.
+# Hold {{key|R}}. The green bar fills.
+# "It pulls! Let go!" Let go. It loses a little, and the line rests.
+# Hold again. Three or four times, and it is landed.
+
+== Why it got away ==
+{|
+! What it says !! What happened
+| It took the bait and left. || too slow: there were one and a half seconds
+| The line slips. It got away. || held while it pulled
+| It swam off. || let go for too long
+| You pull the line in. || pressed before the bite
+|}
+
+== Better ==
+* Sober, rested, warm and dry hands do not shake.
+* The fishing skill gives up to 60% more time and a stronger line.
+* A {{i|Fishing rod}} reaches fourteen metres and makes fish bite a quarter sooner. It is worth it when the player fishes every day.
+* A ringing phone scares whatever was about to bite. Nobody can help it.
+
+[[Category:Guides]]

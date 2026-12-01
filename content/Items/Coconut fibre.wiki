@@ -1,0 +1,10 @@
+# Coconut fibre
+{{item}}
+'''Coconut fibre''' is pulled out of coconut cups and twisted into rope.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Materials]]

@@ -1,0 +1,13 @@
+# Pretty shell
+{{item}}
+A '''pretty shell''' is a find from the beach with no use but to be sold.
+
+{{obtaining}}
+
+== Usage ==
+Held to the ear, it has the sea in it. [[Visitors]] with cameras pay half as much again as a market.
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

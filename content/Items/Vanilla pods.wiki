@@ -1,0 +1,10 @@
+# Vanilla pods
+{{item}}
+'''Vanilla pods''' grow in the [[jungle]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Materials}}
+[[Category:Items]] [[Category:Jungle finds]]

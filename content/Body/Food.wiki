@@ -1,0 +1,17 @@
+# Food
+A stomach holds 4,000 kcal; a day takes about 2,100, twice as many for somebody who works hard.
+
+== Bites ==
+Things are eaten bite by bite: hold {{key|R}} with it in the hand, let go to stop. In the bag there is "a bite" and "all of it". The player stops by themselves when full. What was begun stays begun; shops do not want it.
+
+== Balance ==
+What was eaten in the last two days counts. With fewer than about 20% carbohydrates, which is fish and nothing else, breath comes back up to 40% slower. Bread, berries, beans and crisps help.
+
+== Weight ==
+Above 2,600 kcal in the stomach is put by, below 500 is taken out again. 75 kg are usual. Above 88 it costs breath and speed and keeps warm; below 62 the reverse. Everybody sees a belly.
+
+== What is safe ==
+{{auto|foods}}
+
+{{nav|Food|Survival}}
+[[Category:Survival]] [[Category:Food]]

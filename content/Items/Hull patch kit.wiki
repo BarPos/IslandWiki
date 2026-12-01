@@ -1,0 +1,13 @@
+# Hull patch kit
+{{item}}
+A '''hull patch kit''' mends a hole in a boat, up to 80% until the player is good at [[Skills|mechanics]].
+
+{{obtaining}}
+
+== Usage ==
+In the hand, {{key|R}} in or beside the boat.
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Boat things]]

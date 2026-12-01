@@ -1,0 +1,16 @@
+# Bread
+{{item}}
+'''Bread''' is the cheapest way to fill a stomach. It is nearly all carbohydrates, which a diet of fish lacks.
+
+{{obtaining}}
+
+== Usage ==
+A loaf is five bites.
+
+{{usage}}
+
+== Trivia ==
+* [[Goat Island|Goats]] take it as a fee on some days.
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

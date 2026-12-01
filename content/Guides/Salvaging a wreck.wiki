@@ -1,0 +1,32 @@
+# Tutorial:Salvaging a wreck
+This guide brings up an '''engine block''' ($88) with two people. One person with a {{i|Tank of air}} can do the same down to nine metres or so.
+
+== What the player needs ==
+* A boat with room: a [[cargo skiff]] is best.
+* {{i|Diving helmet}} and {{i|Air pump and hose}}, or a {{i|Tank of air}}.
+* {{i|Crowbar}}, {{i|Diving mask}}, {{i|Fins}}, {{i|Torch}}.
+* {{i|Lifting bag}}. It can be used again.
+* {{i|Waterproof case}} for the phone.
+
+== Finding it ==
+An {{i|Old chart}} from a town ($30) puts one on the map. Or swim over dark places.
+
+== Going down ==
+# Anchor over it ({{key|F}}).
+# One wears the helmet, the other takes the pump into the hands and stays in the boat.
+# The pumper holds {{key|R}} in good time, before the pressure falls, and rests in between. They see everything: air, breath, depth, blood.
+# The diver goes down with {{key|Ctrl}}. Thirty metres of hose.
+# {{key|E}} at what can be searched. Holds and engine rooms want the crowbar in the bag.
+
+== Bringing it up ==
+# What is too heavy lies there. {{key|E}} ties a lifting bag to it, and up it goes.
+# From the boat {{key|E}} hauls it aboard. The bag comes off and can be used again.
+# The [[harbour master]] buys it out of the boat.
+
+== Coming up ==
+Above the line on the diver's screen there is no hurry. Below it, wait at five metres until it says so. {{key|T}} pulls at the hose: agree beforehand on what one pull means.
+
+== What it brings ==
+Engine block $88, safe $72, bell $64, and the small things. It is full again after eight to ten days.
+
+[[Category:Guides]]

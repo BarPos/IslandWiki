@@ -1,0 +1,10 @@
+# Brass fitting
+{{item}}
+A '''brass fitting''' comes from wrecks.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

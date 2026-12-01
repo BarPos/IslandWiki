@@ -1,0 +1,13 @@
+# Trainers
+{{item}}
+'''Trainers''' are the shoes the player begins with.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* Wet shoes of every kind squelch, and everybody hears it.
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

@@ -1,0 +1,10 @@
+# Tweezers
+{{item}}
+'''Tweezers''' pull out the spines of sea urchins. They are not used up.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

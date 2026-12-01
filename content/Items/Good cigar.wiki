@@ -1,0 +1,13 @@
+# Good cigar
+{{item}}
+A '''good cigar''' makes one look like somebody: prices are 6% better while it burns. It can be made from three leaves of tobacco.
+
+{{obtaining}}
+
+== Usage ==
+One does not inhale a cigar. The [[Very Exclusive]] pays $34 for the first one.
+
+{{usage}}
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

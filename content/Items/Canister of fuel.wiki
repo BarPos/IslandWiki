@@ -1,0 +1,13 @@
+# Canister of fuel
+{{item}}
+A '''canister of fuel''' holds five litres.
+
+{{obtaining}}
+
+== Usage ==
+Held in the hand in or beside a boat, {{key|R}} pours it in. An empty canister can be refilled at shops and harbours for $5.20.
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]

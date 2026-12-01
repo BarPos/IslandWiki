@@ -1,0 +1,10 @@
+# Sextant
+{{item}}
+A '''sextant''' is the most valuable thing from a wreck that fits into a bag.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

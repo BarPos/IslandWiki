@@ -1,0 +1,16 @@
+# Cigarette
+{{item}}
+A '''cigarette''' is for [[smoking]], and money in [[Safe Harbour]].
+
+{{obtaining}}
+
+== Usage ==
+It burns for 210 real seconds by itself and nine times as fast while the player pulls. In the sea it becomes a wet cigarette, which dries, crooked, in three hours. At the end there is a butt.
+
+{{usage}}
+
+== Trivia ==
+* [[Gull|Gulls]] like them.
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

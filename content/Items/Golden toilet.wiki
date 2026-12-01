@@ -1,0 +1,16 @@
+# Golden toilet
+{{item}}
+The '''golden toilet''' is the dearest thing that earns nothing.
+
+{{obtaining}}
+
+== Usage ==
+The player can sit on it. Eighteen carats, two flushes.
+
+{{usage}}
+
+== Trivia ==
+* It is cold.
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Luxuries]]

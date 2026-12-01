@@ -1,0 +1,12 @@
+# Tutorial:Trading by the crate
+This guide is about '''[[Trading#Trade goods|trade goods]]''', which want a [[cargo skiff]].
+
+# At every market and harbour look at the crates: two kinds are made there and cheap. Write them down. They are the same for ever.
+# Find out who wants them: four kinds each.
+# Load. Crates go from the quay into the boat; the skiff takes 600 kg.
+# Sell six or seven of a kind in one place. The price falls with each, and rises again by a third a day.
+# Never go back empty.
+
+Where they are wanted, crates bring 22 to 35% over the usual price. {{i|Trade goods|Coffee and records}} are worth most for their weight.
+
+[[Category:Guides]]

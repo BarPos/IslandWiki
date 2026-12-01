@@ -1,0 +1,13 @@
+# Snapper
+{{item}}
+A '''snapper''' is a large red fish of deeper water.
+
+{{obtaining}}
+
+== Usage ==
+It is nearly pure protein. The [[Fish farm|pens of the old fish farm]] still have some.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

@@ -1,0 +1,16 @@
+# Bottle of water
+{{item}}
+A '''bottle of water''' is the usual way of carrying water. What is in a bottle is part of what it is: water from a shop, a well or the rain is safe, spring water is raw, and the sea is the sea.
+
+{{obtaining}}
+
+== Usage ==
+Drunk in five sips, it leaves an {{i|Empty bottle}}. [[Spring]] water gives one drinker in three [[Illness#Dysentery|dysentery]] unless it is boiled over a [[campfire]]; sea water costs 0.6 L for every litre drunk and makes queasy, but a [[solar still]] can use it. Mixed, the worse one wins.
+
+{{usage}}
+
+== Trivia ==
+* A thrown bottle [[Broken glass|breaks]]; a bottle put down does not.
+
+{{nav|Drinks}}
+[[Category:Items]] [[Category:Drinks]]

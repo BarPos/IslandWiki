@@ -1,0 +1,25 @@
+# Diving
+'''Diving''' is going under, and coming up again. {{key|Ctrl}} goes down. The breath lasts 35 seconds, less for [[Smoking|smokers]].
+
+== Gear ==
+{|
+! Thing !! What it does
+| {{i|Diving mask}} || the player sees 25 m instead of 14
+| {{i|Fins}} || a third faster
+| {{i|Tank of air}} || six minutes at the surface; ten metres down half of that
+| {{i|Diving helmet}} and a friend's {{i|Air pump and hose}} || as long as they pump, and thirty metres far
+| {{i|Torch}} || light
+| {{i|Waterproof case}} || the [[phone]] survives it
+|}
+
+== Pump and helmet ==
+Whoever wears the helmet is on the hose of the nearest friend with the pump in their hands. The friend holds {{key|R}} to pump, and sees the diver's air, breath, depth, blood and distance. {{key|T}} pulls at the hose, from either end. Pumping tires, a little faster than the player recovers.
+
+== The bends ==
+Below nine metres the deep presses something into the blood. Above the line, coming straight up hurts for six hours. Waiting at three to nine metres takes it out again. With one tank nobody gets there; with the hose or two tanks the player does.
+
+== Wrecks ==
+{{main|Wreck}}
+
+{{nav|Diving and salvage}}
+[[Category:Gameplay]] [[Category:Diving]]

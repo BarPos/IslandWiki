@@ -1,0 +1,10 @@
+# Signal antenna
+{{item}}
+A '''signal antenna''' in the bag is one more bar of signal.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Phone things]]

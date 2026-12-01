@@ -1,0 +1,13 @@
+# Box of fireworks
+{{item}}
+A '''box of fireworks''' goes up in five rockets that everybody within 900 metres sees.
+
+{{obtaining}}
+
+== Usage ==
+In the rain it goes pfff.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Luxuries]]

@@ -1,0 +1,10 @@
+# Jar of coconut oil
+{{item}}
+A '''jar of coconut oil''' is for skin, hair, hinges and [[Brenda|financial freedom]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

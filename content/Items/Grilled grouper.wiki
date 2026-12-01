@@ -1,0 +1,10 @@
+# Grilled grouper
+{{item}}
+A '''grilled grouper''' is the largest meal the player can make in one go.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

@@ -1,0 +1,16 @@
+# Tax Haven
+{{infobox
+| picture = island-taxhaven
+| How many = one
+| Has = the Bank of Nowhere in Particular
+}}
+'''Tax Haven''' is an island with a very small bank on it, in which four hundred businesses live. One of them is a goat.
+
+== Registration ==
+For $450 the player is registered there for 28 days; every further 28 days cost $150. Whoever is registered:
+* pays no island tax from [[Complaint|complaints]],
+* pays no harbour dues,
+* has a bag in which [[customs]] find nothing.
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

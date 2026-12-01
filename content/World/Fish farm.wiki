@@ -1,0 +1,14 @@
+# Fish farm
+{{infobox
+| picture = island-fishfarm
+| How many = one
+| Signal = only once its mast is mended
+| For sale = $2,800
+}}
+The '''fish farm''' is a shed and some pens in the sea. All of the fish look the same way: north-east.
+
+== Searching ==
+{{auto|loot Fish farm}}
+
+{{nav|Islands}}
+[[Category:World]] [[Category:Islands]]

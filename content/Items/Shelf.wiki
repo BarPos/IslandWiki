@@ -1,0 +1,10 @@
+# Shelf
+{{item}}
+A '''shelf''' is a storage of middle size that looks tidy from far away.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]] [[Category:Storage]]

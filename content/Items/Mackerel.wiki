@@ -1,0 +1,13 @@
+# Mackerel
+{{item}}
+A '''mackerel''' is a middle-sized fish. It is worth nearly three times as much as a [[sardine]] and weighs three and a half times as much.
+
+{{obtaining}}
+
+== Usage ==
+Villages and towns ask for it more than for anything else.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

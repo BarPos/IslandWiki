@@ -1,0 +1,13 @@
+# Aquarium
+{{item}}
+An '''aquarium''' keeps nine kilos of fish that look at the player. They know.
+
+{{obtaining}}
+
+== Usage ==
+Only raw, whole fish can be put in.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Luxuries]]

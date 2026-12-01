@@ -1,0 +1,10 @@
+# Beanie
+{{item}}
+A '''beanie''' is the warmest hat.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

@@ -1,0 +1,10 @@
+# Sun cream
+{{item}}
+'''Sun cream''' is eight hours of not frying.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Medicines}}
+[[Category:Items]] [[Category:Medicine]]

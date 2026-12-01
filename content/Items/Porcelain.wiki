@@ -1,0 +1,10 @@
+# Porcelain
+{{item}}
+'''Porcelain''' comes from wrecks, unbroken, against all reason.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

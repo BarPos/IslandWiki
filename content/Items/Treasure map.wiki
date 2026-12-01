@@ -1,0 +1,10 @@
+# Treasure map
+{{item}}
+A '''treasure map''' is read with {{key|R}}; after that the phone knows where the treasure is, more or less. See [[Treasure hunting]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

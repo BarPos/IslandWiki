@@ -1,0 +1,10 @@
+# Dried fish
+{{item}}
+'''Dried fish''' keeps for twenty-five days, which is why it is asked for before long trips.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]

@@ -1,0 +1,28 @@
+# Brewing
+'''Brewing''' makes beer in a {{i|Brewing barrel}}.
+
+== A batch ==
+{{auto|brews}}
+The table's prices are for awful, poor, decent, good and lovely beer. Water is poured in out of bottles, which come back empty. A batch takes 40 hours; it can be had from 20 on, not as good, and is past it after 120. Ten bottles come out, if there are ten empty ones. Three barrels work at once.
+
+== How good it is ==
+42% at first, up to 45% more for somebody skilled, 16% luck, less for old berries, cold nights and hot noons while it works.
+
+== A brand ==
+With the Brews [[Phone#Apps|app]] (2 MB) the player gives it a name of up to sixteen letters and one of six labels, and sees where it is known. Each place likes each style 0.7 to 1.45 times as much as usual, for ever. Being known adds up to 40%. A new name is an unknown name.
+
+== The beer of the week ==
+Once a week the villages choose one. It is [[Gary]]'s, unless the player's own is known to more than 60%: then it is a coin, and $25.
+
+== Festivals ==
+* Small ones hang on [[Job board|boards]] now and then: ten to thirty bottles of one style.
+* Every fourteen days somebody wants two hundred, none of them Gary's, in six days: home-made ones bring 1.35 times their price, and $400 are shared by those who made theirs, if there were enough.
+
+== A bar ==
+A [[Beach bar, flat-packed|bar]] of the player's own pours what the player puts into it first.
+
+== See also ==
+* [[Tutorial:Brewing beer people like]]
+
+{{nav|Beer and smoking|Gameplay}}
+[[Category:Gameplay]]

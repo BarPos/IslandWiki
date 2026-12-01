@@ -1,0 +1,10 @@
+# Shoes
+{{item}}
+'''Shoes''' are for people who are expected somewhere.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

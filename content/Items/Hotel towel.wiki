@@ -1,0 +1,10 @@
+# Hotel towel
+{{item}}
+A '''hotel towel''' is not stolen if there is no hotel any more.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

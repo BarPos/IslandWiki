@@ -1,0 +1,16 @@
+# Rubber duck
+{{item}}
+A '''rubber duck''' is a yellow bath toy.
+
+{{obtaining}}
+
+== Usage ==
+It squeaks. After a [[Blimp|blimp crash]] seventy of them float about, and for ten days markets pay 8% of the usual for one.
+
+{{usage}}
+
+== Trivia ==
+* The [[Tutorial:First day|First day]] is not complete without one.
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

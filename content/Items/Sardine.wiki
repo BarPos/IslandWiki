@@ -1,0 +1,16 @@
+# Sardine
+{{item}}
+A '''sardine''' is the commonest fish and the first that most islanders catch.
+
+{{obtaining}}
+
+== Usage ==
+Raw, one fish in twelve brings [[Illness#Food poisoning|food poisoning]]. Grilled, smoked or dried it is safe and worth more.
+
+{{usage}}
+
+== Trivia ==
+* The phone once ordered forty of them for somebody who was [[Drinking|hammered]]. It does that.
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

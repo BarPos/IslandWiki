@@ -1,0 +1,10 @@
+# Baked clams
+{{item}}
+'''Baked clams''' are three clams out of the fire.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

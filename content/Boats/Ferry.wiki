@@ -1,0 +1,12 @@
+# Ferry
+{{infobox
+| picture = ferry
+| Top speed = 7 m/s
+| Cargo = 2,000 kg
+| Price = $2,600
+| Seats = 24
+}}
+A '''ferry''' goes back and forth between two docks all day, with a skipper and a deckhand. It is what brings [[tourists]]. Large as it is, it lies at anchor off the dock. Anybody may ride on it, and pays.
+
+{{nav|Boats}}
+[[Category:Boats]]

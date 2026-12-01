@@ -1,0 +1,10 @@
+# Nurse's cap
+{{item}}
+A '''nurse's cap''' makes nobody better at [[medicine]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

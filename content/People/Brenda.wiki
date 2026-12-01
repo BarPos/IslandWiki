@@ -1,0 +1,9 @@
+# Brenda
+'''Brenda''' rings with an opportunity. It is not a pyramid. It is a triangle of friends.
+
+It costs $40.00, for ten jars of {{i|Jar of coconut oil|coconut oil}}. Each friend who is talked into it brings $4.00 and a rank, from Silver Coconut to Diamond Coconut. After eleven days Coconutly International is gone, and so is Brenda, and everybody the player knows has ten jars.
+
+It ends at a loss.
+
+{{nav|People and creatures}}
+[[Category:People]]

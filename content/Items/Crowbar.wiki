@@ -1,0 +1,10 @@
+# Crowbar
+{{item}}
+A '''crowbar''' opens what does not want to be opened: holds, engine rooms and steel lockers.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Tools|Diving and salvage}}
+[[Category:Items]] [[Category:Tools]] [[Category:Diving gear]]

@@ -1,0 +1,10 @@
+# Wellies
+{{item}}
+'''Wellies''' are rubber boots, and the only shoes a [[snake]] cannot bite through.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Clothing}}
+[[Category:Items]] [[Category:Clothing]]

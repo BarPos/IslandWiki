@@ -1,0 +1,26 @@
+# Tutorial:Playing with friends
+This guide is about '''[[multiplayer]]'''.
+
+== Hosting ==
+# Title screen, "Play with friends", "Host a game". Choose a world, or make one: money separate, shared, or with a common account.
+# The code of six letters is in the menu ({{key|Esc}}). Read it to them.
+# Friends with the free game can join, too. Only the full game hosts.
+
+== Joining ==
+"Play with friends", the code, "Join". All need the same version: it is at the bottom left of the title screen.
+
+== The first evening together ==
+# Everybody gets an island. Text each other a pin.
+# One fishes, one collects, one takes jobs. Meet at the market.
+# Give each other rights: Messages, the friend, "+". Build and use.
+# Share trunk and bed, at the trunk.
+# Sleep at the same time: the night goes by only when all do.
+
+== Things only two can do ==
+* Dive with [[Diving#Pump and helmet|pump and helmet]].
+* Carry somebody home.
+* Treat each other's wounds better than the player's own.
+* Throw and catch: hold {{key|G}}, let go; the other one holds {{key|R}} with empty hands.
+* File [[Complaint|complaints]].
+
+[[Category:Guides]]

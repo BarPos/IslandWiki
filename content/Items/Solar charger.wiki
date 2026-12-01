@@ -1,0 +1,10 @@
+# Solar charger
+{{item}}
+A '''solar charger''' charges a [[phone]] within ten metres: three hours of sun from empty to full.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Things that are put up}}
+[[Category:Items]] [[Category:Furniture]]

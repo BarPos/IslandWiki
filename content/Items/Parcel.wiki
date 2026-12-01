@@ -1,0 +1,13 @@
+# Parcel
+{{item}}
+A '''parcel''' is somebody else's. It is picked up at one [[job board]] and handed in at another.
+
+{{obtaining}}
+
+{{usage}}
+
+== Trivia ==
+* "A parcel for my aunt. It ticks."
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Job things]]

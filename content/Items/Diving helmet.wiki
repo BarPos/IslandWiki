@@ -1,0 +1,10 @@
+# Diving helmet
+{{item}}
+A '''diving helmet''' makes its wearer breathe through the hose of a friend who holds an {{i|Air pump and hose}}.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Diving and salvage|Clothing}}
+[[Category:Items]] [[Category:Diving gear]] [[Category:Clothing]]

@@ -1,0 +1,10 @@
+# Broken glass
+{{item}}
+'''Broken glass''' is what is left of a thrown bottle. It lies there for a while and cannot be picked up.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Curiosities}}
+[[Category:Items]] [[Category:Curiosities]]

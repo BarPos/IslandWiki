@@ -1,0 +1,16 @@
+# Safe
+{{item}}
+A '''safe''' weighs seventy kilos and is sold as it is.
+
+{{obtaining}}
+
+== Usage ==
+[[Harbour master|Harbour masters]] buy it out of the boat.
+
+{{usage}}
+
+== Trivia ==
+* It takes three men to open one. There are old coins in it, and a sandwich.
+
+{{nav|Diving and salvage}}
+[[Category:Items]] [[Category:Salvage]]

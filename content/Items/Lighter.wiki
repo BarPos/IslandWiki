@@ -1,0 +1,10 @@
+# Lighter
+{{item}}
+A '''lighter''' lights cigarettes, also in the rain, also a friend's.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Beer and smoking}}
+[[Category:Items]] [[Category:Smoking things]]

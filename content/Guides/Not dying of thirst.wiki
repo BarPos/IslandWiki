@@ -1,0 +1,20 @@
+# Tutorial:Not dying of thirst
+This guide is about '''water'''. The player needs 2.6 litres a day and more in the sun.
+
+== The first three days ==
+# Drink at a well whenever the player passes it. Three litres fit into a body.
+# Never throw away a bottle. {{i|Empty bottle|Empty ones}} also wash up.
+# Fill everything at the well before going home: bottles, {{i|Empty tin|tins}}, {{i|Coconut cup|cups}}.
+# A {{i|Coconut}} is 0.4 litres and 350 kcal.
+
+== At home ==
+# A {{i|Rain catcher}} from the shop (about $10) collects three litres an hour in pouring rain, and holds fifteen.
+# A {{i|Campfire}} and a {{i|Cooking pot}} make any spring safe.
+# A {{i|Solar still}} turns four litres of sea into water, 0.45 litres an hour at noon. It is slow, and the only one that needs neither rain nor a spring.
+
+== Never ==
+* '''The sea.''' Each litre takes more than it gives.
+* '''Spring water as it is.''' One drink in three is two days of regret.
+* '''Beer''' as water. It is, now; it is not, later.
+
+[[Category:Guides]]

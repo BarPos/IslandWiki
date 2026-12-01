@@ -1,0 +1,13 @@
+# Cannery, very flat-packed
+{{item}}
+A '''cannery''' makes tins out of fish, any fish.
+
+{{obtaining}}
+
+== Usage ==
+It is a business: see [[Company]]. What the player's own [[trawler]] catches goes into it by itself.
+
+{{usage}}
+
+{{nav|Business and luxuries}}
+[[Category:Items]] [[Category:Business things]]

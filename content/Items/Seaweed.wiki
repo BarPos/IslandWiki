@@ -1,0 +1,13 @@
+# Seaweed
+{{item}}
+'''Seaweed''' lies where the tide goes.
+
+{{obtaining}}
+
+== Usage ==
+Dried, it keeps for over a month.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]]
