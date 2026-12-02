@@ -4,7 +4,7 @@ This guide is about '''[[multiplayer]]'''.
 == Hosting ==
 # Title screen, "Play with friends", "Host a game". Choose a world, or make one: money separate, shared, or with a common account.
 # The code of six letters is in the menu ({{key|Esc}}). Read it to them.
-# Friends with the free edition can join, too. Only the full game hosts: see [[Getting the game#The friend pass|the friend pass]].
+# Friends with the Free version can join, too. Only the Supporter version hosts: see [[Getting the game#The friend pass|the friend pass]].
 
 == Joining ==
 "Play with friends", the code, "Join". All need the same version: it is at the bottom left of the title screen.

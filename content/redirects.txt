@@ -64,7 +64,7 @@ Co-op, Friends, Voice chat -> Multiplayer
 Keys, Gamepad -> Controls
 Guides, Tutorial -> Tutorials
 Business -> Company
-Friend pass, Free edition, Full game, Editions, Buying, Store, Itch.io -> Getting the game
+Friend pass, Free version, Supporter version, Supporter, Free edition, Full game, Versions, Editions, Buying, Store, Itch.io -> Getting the game
 Tuna -> Yellowfin tuna
 Moray, Eel -> Moray eel
 Mahi mahi, Dorado -> Mahi-mahi

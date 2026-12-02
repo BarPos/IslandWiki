@@ -1,23 +1,23 @@
 # Getting the game
-'''Island? I Hardly Know Her''' is on [https://barpos.itch.io/island-i-hardly-know-her itch.io], for Windows and macOS. It is sold like a '''friend pass''': only the one who hosts has to buy it. Everybody else plays with the free edition.
+'''Island? I Hardly Know Her''' is on [https://barpos.itch.io/island-i-hardly-know-her itch.io], for Windows and macOS. It comes in two versions and is sold like a '''friend pass''': only the one who hosts needs the '''Supporter version'''. Everybody else plays with the '''Free version'''.
 
-== Editions ==
+== Versions ==
 {|
-! !! Full game !! Free edition
-| Price || $4.99 or more || free
+! !! Free version !! Supporter version
+| Price || free || $4.99 or more
 | Play alone || yes || yes
 | Join friends || yes || yes
-| Host friends || yes || no
+| Host friends || no || yes
 |}
 
-On the store page the free edition is under "Download demo". It is not a demo: nothing is missing but hosting.
+On the store page the Free version is under "Download demo". It is not a demo: nothing is missing but hosting. On a Mac the Free version is called "Island? I Hardly Know Her" and the Supporter version "Island? I Hardly Know Her (Supporter)".
 
 == The friend pass ==
-* One full game is enough for a group of up to six. The host buys it and the other five download the free edition, then [[Tutorial:Playing with friends|join with the code]].
-* Worlds and characters are the same in both editions. A character made in the free edition goes along into a friend's world, and into the full game later.
-* Whoever wants to host their own world on another evening needs the full game.
+* One Supporter version is enough for a group of up to six. The host buys it and the other five download the Free version, then [[Tutorial:Playing with friends|join with the code]].
+* Worlds and characters are the same in both versions. A character made in the Free version goes along into a friend's world, and into the Supporter version later.
+* Whoever wants to host their own world on another evening needs the Supporter version.
 * Everybody playing together needs the same version: it is at the bottom left of the title screen. When a new version comes out, all download it.
-* The free edition may be passed on to friends as it is. The full game may not.
+* The Free version may be passed on to friends as it is. The Supporter version may not.
 
 == What a computer needs ==
 * '''Windows:''' 64-bit Windows 10 or 11, and a graphics card with DirectX 12 or Vulkan.

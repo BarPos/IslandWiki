@@ -1,5 +1,5 @@
 # Multiplayer
-'''Multiplayer''' is for up to six people in one world. The [[Getting the game|full game]] hosts; everybody can join, with the [[Getting the game#The friend pass|free edition]], too.
+'''Multiplayer''' is for up to six people in one world. The [[Getting the game|Supporter version]] hosts; everybody can join, with the [[Getting the game#The friend pass|Free version]], too.
 
 == Joining ==
 Over the internet with a code of six letters that the host sees in the menu, or on one network by address. All have to have the same version.
