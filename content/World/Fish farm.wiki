@@ -7,6 +7,9 @@
 }}
 The '''fish farm''' is a shed and some pens in the sea. All of the fish look the same way: north-east.
 
+== Fish ==
+What got out of the pens stayed: {{i|Salmon}} bite here and nowhere else, with {{i|Lionfish}}, as around every [[Abandoned islands|abandoned island]].
+
 == Searching ==
 {{auto|loot Fish farm}}
 

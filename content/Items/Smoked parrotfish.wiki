@@ -1,0 +1,10 @@
+# Smoked parrotfish
+{{item}}
+A '''smoked parrotfish''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

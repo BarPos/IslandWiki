@@ -1,0 +1,13 @@
+# Yellowfin tuna
+{{item}}
+A '''yellowfin tuna''' is the largest fish there is: about nine kilos. It lives only on the open sea, away from every island, in water twelve metres deep and more.
+
+{{obtaining}}
+
+== Usage ==
+It fights for a long time. One feeds a person for days, and sells for more than anything else that swims. The [[Fishing tournament|tournament]] has never seen one.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

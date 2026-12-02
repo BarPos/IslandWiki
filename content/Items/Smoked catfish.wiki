@@ -1,0 +1,10 @@
+# Smoked catfish
+{{item}}
+A '''smoked catfish''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

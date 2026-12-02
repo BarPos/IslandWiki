@@ -1,0 +1,10 @@
+# Grilled lionfish
+{{item}}
+A '''grilled lionfish''' is a [[Lionfish|lionfish]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

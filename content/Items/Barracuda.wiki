@@ -1,0 +1,13 @@
+# Barracuda
+{{item}}
+A '''barracuda''' is a long silver fish with teeth and black spots near its tail. It waits around [[Wreck|wrecks]] and [[Reef|reefs]].
+
+{{obtaining}}
+
+== Usage ==
+It fights hard and keeps well.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

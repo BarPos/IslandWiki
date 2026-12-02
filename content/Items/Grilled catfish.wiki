@@ -1,0 +1,10 @@
+# Grilled catfish
+{{item}}
+A '''grilled catfish''' is a [[Catfish|catfish]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

@@ -1,0 +1,13 @@
+# Lionfish
+{{item}}
+A '''lionfish''' is red and white and mostly fins. It lives around the [[Abandoned islands|abandoned islands]], which nobody has kept clean.
+
+{{obtaining}}
+
+== Usage ==
+It is small and easy to land, and it is good to eat.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

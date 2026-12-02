@@ -15,6 +15,9 @@ Reefs have more {{i|Scrap metal}} than any other place. It lies down to 1.4 metr
 The wreck of a ferry lies on the reef. With a {{i|Crowbar}} it can be searched.
 {{auto|loot Reef}}
 
+== Fish ==
+{{i|Parrotfish}} bite around reefs by day, and {{i|Barracuda|barracudas}} at any time. Where a wreck lies there are {{i|Moray eel|moray eels}} too.
+
 == Dangers ==
 Coral cuts are the dirtiest [[Injuries|wounds]] there are. Clean them.
 

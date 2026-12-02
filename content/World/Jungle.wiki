@@ -15,6 +15,9 @@ In the middle of a jungle the [[phone]] does not know where it is, until the isl
 == Foraging ==
 {{i|Orchid|Orchids}} and {{i|Truffle|truffles}} grow high up, {{i|Vanilla pods}} and {{i|Leaf of tobacco|tobacco}} lower down, {{i|Parrot feather|feathers}} everywhere. They come back slowly: one to five a day.
 
+== Catfish ==
+At night {{i|Catfish}} bite in the brown water around it, from 19:00 to 6:00.
+
 == The cave ==
 The cave is dark. Bring a {{i|Torch}}.
 {{auto|loot Jungle}}

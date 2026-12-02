@@ -1,0 +1,10 @@
+# Grilled bonefish
+{{item}}
+A '''grilled bonefish''' is a [[Bonefish|bonefish]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

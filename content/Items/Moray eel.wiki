@@ -1,0 +1,13 @@
+# Moray eel
+{{item}}
+A '''moray eel''' lives in [[Wreck|wrecks]] and nowhere else, and does not want to leave.
+
+{{obtaining}}
+
+== Usage ==
+For its size it is the strongest thing on a line. Let go every time it pulls.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

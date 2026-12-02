@@ -1,0 +1,10 @@
+# Grilled parrotfish
+{{item}}
+A '''grilled parrotfish''' is a [[Parrotfish|parrotfish]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

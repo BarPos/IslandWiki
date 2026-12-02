@@ -1,0 +1,13 @@
+# Mahi-mahi
+{{item}}
+A '''mahi-mahi''' is green and gold with blue spots and a forehead like a wall. It lives on the open sea, away from every island, and bites only by day.
+
+{{obtaining}}
+
+== Usage ==
+It fights well and sells well.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

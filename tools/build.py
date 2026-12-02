@@ -227,7 +227,19 @@ WANTED = {
     "plank": (8, 16, "for the dock"), "rope": (3, 6, "for the fleet"), "salt": (3, 8, "for the kitchen"), "scrap": (4, 8, "for art"), "driftwood": (4, 8, "for atmosphere"), "smokedmackerel": (3, 6, "for the hotel"),
     "smokedsardine": (6, 12, "for breakfast"), "grilledmackerel": (3, 5, "for the mayor"), "driedfish": (5, 10, "for a long trip"), "boiledcrab": (3, 6, "for the council"), "stone": (8, 14, "for a wall"),
 }
-FISH = {"sardine": "0–14 m", "mackerel": "1.4–40 m", "snapper": "3–60 m", "grouper": "8–60 m", "boot": "0–4 m"}
+WATERS = {"Anywhere": "", "Reef": " around [[Reef|reefs]]", "Flats": " in the shallows of [[Wild island|wild islands]]", "Wreck": " within 45 m of a [[wreck]]", "OpenSea": " on the open sea, away from every island",
+          "Abandoned": " around [[Abandoned islands|abandoned islands]]", "FishFarm": " at the [[fish farm]]", "Jungle": " around the [[jungle]]"}
+WHEN = {"Always": "", "Day": ", by day", "Night": ", at night"}
+
+
+def fish_habits():
+    """What bites where, from the game: (fish, from, to, how common, how strong, waters, when) for each."""
+    out = {}
+    for row in GAME["Fish"]:
+        item, low, high, _, _, where, when = [x.strip() for x in row.strip("()").split(",")]
+        deep = f"{number(float(low))}–{number(float(high))} m" if float(high) < 100 else f"{number(float(low))} m and more"
+        out.setdefault(item, []).append(f"in water {deep} deep{WATERS[where]}{WHEN[when]}")
+    return out
 
 
 def obtaining(members):
@@ -266,9 +278,10 @@ def obtaining(members):
     for c in GAME["Crates"]:
         if c["Item"] in members:
             part("Washed-up crates", f'<p>One in seven {link("Washed-up crate", "washed-up crates")} holds {"one" if c["Most"] == 1 else "one to " + str(c["Most"])} of it.</p>')
-    hooked = [m for m in members if m in FISH]
+    habits = fish_habits()
+    hooked = [m for m in members if m in habits]
     if hooked:
-        part("Fishing", "".join(f"<p>Bites on a {link('Handline', 'handline')} or {link('Fishing rod', 'rod')} in water {FISH[m]} deep.</p>" for m in hooked))
+        part("Fishing", "".join(f"<p>Bites on a {link('Handline', 'handline')} or {link('Fishing rod', 'rod')} " + inline(", and ".join(habits[m])) + ".</p>" for m in hooked))
     for m in members:
         if m in NET:
             part("Nets", f'<p>{number(100 * NET[m] / sum(NET.values()))}% of what a {link("Fishing net", "fishing net")} catches.</p>')

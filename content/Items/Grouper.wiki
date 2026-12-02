@@ -1,6 +1,6 @@
 # Grouper
 {{item}}
-A '''grouper''' is the largest fish the player can catch by hand, and the most valuable.
+A '''grouper''' is the largest fish that lives around every island. Only the [[Yellowfin tuna|tuna]] and the [[mahi-mahi]] of the open sea are larger.
 
 {{obtaining}}
 

@@ -1,0 +1,13 @@
+# Salmon
+{{item}}
+A '''salmon''' has no business in these waters. It got out of the pens of the [[fish farm]] and stayed, and it bites nowhere else.
+
+{{obtaining}}
+
+== Usage ==
+It has never had to fight for anything, and it shows: it comes in nearly by itself. It is the fattest fish there is. The pens still have some.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

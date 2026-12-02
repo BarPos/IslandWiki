@@ -23,6 +23,9 @@ Swimming over a wreck puts it on the map, within 26 metres. So does an {{i|Old c
 Holds, crates and engine rooms want a {{i|Crowbar}}. Below fifteen metres nobody has been before, and there is more of everything.
 {{auto|loot Wreck}}
 
+== Fish ==
+Within 45 metres of a wreck {{i|Barracuda|barracudas}} and {{i|Moray eel|moray eels}} bite. A line over a wreck is a good line.
+
 == Heavy things ==
 {{main|Tutorial:Salvaging a wreck}}
 Bells, engine blocks and safes go into no bag. A {{i|Lifting bag}} is tied to them under water with {{key|E}}; on the surface {{key|E}} hauls them into a boat beside them, and the [[harbour master]] buys them out of it.

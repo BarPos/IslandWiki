@@ -1,0 +1,13 @@
+# Catfish
+{{item}}
+A '''catfish''' has whiskers and a flat head. It lives in the brown water around the [[jungle]] and bites only at night.
+
+{{obtaining}}
+
+== Usage ==
+It is good to eat, whatever it looks like.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

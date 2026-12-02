@@ -12,6 +12,9 @@ A '''wild island''' is an island nobody lives on. It is green, hilly, and has mo
 == Foraging ==
 Berries grow from two metres up, clams and seaweed lie where the tide goes, crabs and scrap on the beach. See [[Foraging]] for numbers.
 
+== Bonefish ==
+In the shallows, less than two and a half metres deep, {{i|Bonefish}} bite. They fight like a grouper and sell for little.
+
 == Spring ==
 Every wild island has a [[spring]], which is fresh water that things live in.
 

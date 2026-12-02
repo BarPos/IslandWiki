@@ -1,0 +1,10 @@
+# Smoked mahi-mahi
+{{item}}
+A '''smoked mahi-mahi''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

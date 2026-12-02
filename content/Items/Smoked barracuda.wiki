@@ -1,0 +1,10 @@
+# Smoked barracuda
+{{item}}
+A '''smoked barracuda''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

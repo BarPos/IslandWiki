@@ -1,0 +1,10 @@
+# Grilled moray eel
+{{item}}
+A '''grilled moray eel''' is a [[Moray eel|moray eel]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

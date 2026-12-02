@@ -1,0 +1,10 @@
+# Smoked lionfish
+{{item}}
+A '''smoked lionfish''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

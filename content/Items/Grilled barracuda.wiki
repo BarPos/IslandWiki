@@ -1,0 +1,10 @@
+# Grilled barracuda
+{{item}}
+A '''grilled barracuda''' is a [[Barracuda|barracuda]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

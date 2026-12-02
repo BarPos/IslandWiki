@@ -1,0 +1,10 @@
+# Smoked bonefish
+{{item}}
+A '''smoked bonefish''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

@@ -1,0 +1,10 @@
+# Grilled tuna
+{{item}}
+A '''grilled tuna''' is a [[Yellowfin tuna|yellowfin tuna]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]

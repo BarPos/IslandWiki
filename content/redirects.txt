@@ -65,3 +65,6 @@ Keys, Gamepad -> Controls
 Guides, Tutorial -> Tutorials
 Business -> Company
 Friend pass, Free edition, Full game, Editions, Buying, Store, Itch.io -> Getting the game
+Tuna -> Yellowfin tuna
+Moray, Eel -> Moray eel
+Mahi mahi, Dorado -> Mahi-mahi

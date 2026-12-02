@@ -1,0 +1,13 @@
+# Parrotfish
+{{item}}
+A '''parrotfish''' is green and pink and has a beak, which it uses on coral. It lives around [[Reef|reefs]] and bites only by day.
+
+{{obtaining}}
+
+== Usage ==
+The beak is not for eating. Everything behind it is.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

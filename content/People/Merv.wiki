@@ -1,7 +1,7 @@
 # Merv
 '''Merv''' sells fish in towns on four days out of five, and now and then in a village. Where he has been, prices are low.
 
-He answers texts. "sell 5 mackerel" makes a deal: so many to the nearest board by tomorrow night, for a little more than they are worth. He takes sardines, mackerel, snapper, grouper, crabs and clams, between two and thirty of them.
+He answers texts. "sell 5 mackerel" makes a deal: so many to the nearest board by tomorrow night, for a little more than they are worth. He takes any fish, crabs and clams, between two and thirty of them.
 
 Asked where the fish are, he knows.
 

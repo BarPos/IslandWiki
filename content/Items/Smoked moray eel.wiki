@@ -1,0 +1,10 @@
+# Smoked moray eel
+{{item}}
+A '''smoked moray eel''' keeps ten days.
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Smoked food]]

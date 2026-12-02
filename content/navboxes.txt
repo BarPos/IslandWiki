@@ -35,9 +35,9 @@ Every week: Fishing tournament
 Why: The light under the water
 
 Food
-Fish: Sardine; Mackerel; Snapper; Grouper; Crab; Clam
-Cooked: Grilled sardine; Grilled mackerel; Grilled snapper; Grilled grouper; Boiled crab; Baked clams; Fish stew; Berry mash; Burnt something
-Smoked and dried: Smoked sardine; Smoked mackerel; Smoked snapper; Smoked grouper; Dried fish; Dried seaweed
+Fish: Sardine; Mackerel; Snapper; Grouper; Parrotfish; Bonefish; Barracuda; Moray eel; Yellowfin tuna; Mahi-mahi; Lionfish; Salmon; Catfish; Crab; Clam
+Cooked: Grilled sardine; Grilled mackerel; Grilled snapper; Grilled grouper; Grilled parrotfish; Grilled bonefish; Grilled barracuda; Grilled moray eel; Grilled tuna; Grilled mahi-mahi; Grilled lionfish; Grilled salmon; Grilled catfish; Boiled crab; Baked clams; Fish stew; Berry mash; Burnt something
+Smoked and dried: Smoked sardine; Smoked mackerel; Smoked snapper; Smoked grouper; Smoked parrotfish; Smoked bonefish; Smoked barracuda; Smoked moray eel; Smoked tuna; Smoked mahi-mahi; Smoked lionfish; Smoked salmon; Smoked catfish; Dried fish; Dried seaweed
 Grown: Coconut; Berries; Seaweed; Truffle
 Bought: Bread; Tin of beans; Crisps; Goat cheese
 Other: Military rations; Tin of fish, own label

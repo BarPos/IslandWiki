@@ -1,0 +1,13 @@
+# Bonefish
+{{item}}
+A '''bonefish''' is a silver fish of the shallows of [[Wild island|wild islands]], in water less than two and a half metres deep.
+
+{{obtaining}}
+
+== Usage ==
+It fights like a [[grouper]] and sells for little: it is mostly bones. Fishers keep it for the story.
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Fish]]

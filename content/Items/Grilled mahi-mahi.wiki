@@ -1,0 +1,10 @@
+# Grilled mahi-mahi
+{{item}}
+A '''grilled mahi-mahi''' is a [[Mahi-mahi|mahi-mahi]] that has been over a [[campfire]].
+
+{{obtaining}}
+
+{{usage}}
+
+{{nav|Food}}
+[[Category:Items]] [[Category:Food]] [[Category:Cooked food]]
