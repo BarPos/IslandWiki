@@ -68,3 +68,5 @@ Friend pass, Free version, Supporter version, Supporter, Free edition, Full game
 Tuna -> Yellowfin tuna
 Moray, Eel -> Moray eel
 Mahi mahi, Dorado -> Mahi-mahi
+Seabed, Sea bed, Ocean floor, Depth -> Sea floor
+Lead line, Lead, Depth sounder -> Sounding line

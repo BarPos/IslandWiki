@@ -1,0 +1,20 @@
+# Sea floor
+The '''sea floor''' is sand everywhere, and as deep as it is wherever the player is.
+
+== Around islands ==
+Every island goes down from its beach over a reef shelf into the deep, to thirty metres. That is where its ground ends.
+
+== Between islands ==
+From there the floor goes its own way, over a few hundred metres: up onto '''banks''' only fourteen metres under the waves, and down into '''deeps''' of sixty. Banks and deeps are hundreds of metres across, and the same for everybody in a world.
+
+Beyond the [[Islands|edge of the archipelago]] it falls away further, as everything does out there.
+
+== Finding out how deep ==
+A {{i|Sounding line}} says how deep it is where the player lets it down. Diving down to look works too, for a while: the [[Diving|breath]] lasts 35 seconds.
+
+== What it is good for ==
+* [[Fishing]]: what bites depends on the depth where the line lies. Over a bank there are sardines far out at sea; over a deep only [[Yellowfin tuna|tuna]] and [[mahi-mahi]].
+* [[Diving]]: banks are the only places far out where the bottom can be reached.
+
+{{nav|Islands}}
+[[Category:World]]

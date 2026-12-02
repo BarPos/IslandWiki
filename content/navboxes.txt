@@ -16,7 +16,7 @@ Lived on: Home island; Village; Town
 Nature: Wild island; Reef; Jungle
 Abandoned: Lighthouse; Fish farm; Dead resort; Outpost; Waive HQ; Airstrip
 Special: Goat Island; Safe Harbour; Nothing Cove; Tax Haven; Very Exclusive; Norman's Sandbar
-Things on them: Spring; Mast; Wreck; Job board
+Things on them: Spring; Mast; Wreck; Sea floor; Job board
 
 Boats
 Small: Rowboat; Outboard; Motorboat; Cargo skiff; Jet ski
@@ -86,7 +86,7 @@ Jungle: Orchid; Vanilla pods; Parrot feather; Truffle
 Wholesale: Trade goods
 
 Tools
-Hands: Hammer; Crowbar; Shovel; Torch; Compass; Wheelbarrow; Cooking pot; Pot of paint
+Hands: Hammer; Crowbar; Shovel; Torch; Compass; Sounding line; Wheelbarrow; Cooking pot; Pot of paint
 Fishing: Handline; Fishing rod; Fishing net; Crab pot
 Boats: Hull patch kit; Engine part; Canister of fuel; Roll of cable; Circuit board; Old chart
 Phone: Memory card; Waterproof case; Burner phone; Power bank; Signal antenna

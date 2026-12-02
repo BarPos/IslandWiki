@@ -1,0 +1,17 @@
+# Sounding line
+{{item}}
+A '''sounding line''' is a lead on a knotted line. Held in the hand, {{key|R}} lets it down where the player looks, or straight down out of a boat, and after a moment says how deep the water is there, at this [[tide]].
+
+{{obtaining}}
+
+== Usage ==
+* Fish bite at their own depths: see [[Fishing#What bites|what bites]]. [[Yellowfin tuna|Tuna]] want twelve metres and more, [[sardine|sardines]] no more than fourteen.
+* Where the lead knocks on metal, there is a [[wreck]] below.
+* "The line is nearly out": more than forty metres. Nobody dives that far.
+* "Mind the boat": less than two metres.
+* On land it has nothing to go into.
+
+{{usage}}
+
+{{nav|Tools}}
+[[Category:Items]] [[Category:Tools]]
