@@ -3,7 +3,7 @@ Money: Fishing; Beachcombing; Foraging; Trading; Job board; Bank; Company; Camer
 Making: Crafting; Cooking; Building; Brewing
 Out there: Diving; Wreck; Boats; Map
 People: Opinion; Multiplayer; Phone; Complaint; Customs; Spam call
-The player: Survival; Skills; Bag; Carrying; Controls
+The player: Survival; Skills; Bag; Carrying; Controls; Getting the game
 
 Survival
 Needs: Water; Food; Sleep; Temperature; Health

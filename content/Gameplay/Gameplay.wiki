@@ -20,7 +20,7 @@ A day takes 48 minutes. A season has 28 days, a year two of them.
 
 == With others ==
 {{main|Multiplayer}}
-Up to six people play in one world, each with an island of their own.
+Up to six people play in one world, each with an island of their own. Only the host has to buy the game: see [[Getting the game#The friend pass|the friend pass]].
 
 {{nav|Gameplay}}
 [[Category:Gameplay]]

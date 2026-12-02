@@ -64,3 +64,4 @@ Co-op, Friends, Voice chat -> Multiplayer
 Keys, Gamepad -> Controls
 Guides, Tutorial -> Tutorials
 Business -> Company
+Friend pass, Free edition, Full game, Editions, Buying, Store, Itch.io -> Getting the game

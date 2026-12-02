@@ -1,0 +1,35 @@
+# Getting the game
+'''Island? I Hardly Know Her''' is on [https://barpos.itch.io/island-i-hardly-know-her itch.io], for Windows and macOS. It is sold like a '''friend pass''': only the one who hosts has to buy it. Everybody else plays with the free edition.
+
+== Editions ==
+{|
+! !! Full game !! Free edition
+| Price || $4.99 or more || free
+| Play alone || yes || yes
+| Join friends || yes || yes
+| Host friends || yes || no
+|}
+
+On the store page the free edition is under "Download demo". It is not a demo: nothing is missing but hosting.
+
+== The friend pass ==
+* One full game is enough for a group of up to six. The host buys it and the other five download the free edition, then [[Tutorial:Playing with friends|join with the code]].
+* Worlds and characters are the same in both editions. A character made in the free edition goes along into a friend's world, and into the full game later.
+* Whoever wants to host their own world on another evening needs the full game.
+* Everybody playing together needs the same version: it is at the bottom left of the title screen. When a new version comes out, all download it.
+* The free edition may be passed on to friends as it is. The full game may not.
+
+== What a computer needs ==
+* '''Windows:''' 64-bit Windows 10 or 11, and a graphics card with DirectX 12 or Vulkan.
+* '''macOS:''' 13 or newer, on Apple silicon.
+* About 250 MB of disk space. The internet only for playing over the internet. No account.
+
+== Installing ==
+The files are not signed yet, so the computer asks once.
+* '''Windows:''' unpack the whole zip into a folder and start Island.exe. If Windows says that it protected the PC: "More info", "Run anyway".
+* '''macOS:''' open the disk image and drag the game onto Applications. If macOS says that it cannot be checked: System Settings, Privacy & Security, "Open Anyway".
+
+Worlds and settings are kept apart from the game, and stay when it is updated or removed.
+
+{{nav|Gameplay}}
+[[Category:Gameplay]]

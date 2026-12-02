@@ -189,6 +189,7 @@ def named(item, text=None):
 
 def inline(text):
     text = html.escape(text, quote=False)
+    text = re.sub(r"\[(https://[^\s\]]+) ([^\]]+)\]", r'<a class="external" href="\1" rel="noopener">\2</a>', text)
     text = re.sub(r"\{\{i\|([^}|]+)(?:\|([^}]+))?\}\}", lambda m: item_link(html.unescape(m[1]), html.unescape(m[2]) if m[2] else None), text)
     text = re.sub(r"\{\{key\|([^}]+)\}\}", r"<kbd>\1</kbd>", text)
     text = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", lambda m: link(html.unescape(m[1]), html.unescape(m[2])), text)
@@ -621,7 +622,7 @@ def home():
     return (
         '<div class="hero"><img class="pixel" src="../assets/pictures/island-sandbar.png" alt="A very small island"><div><h1>Welcome to the Island? I Hardly Know Her Wiki</h1>'
         f'<p>Everything about the survival tycoon game with gulls: {len(articles)} articles, about {len(MEMBERS)} kinds of things, and one hurricane with feelings.</p>'
-        f'<p><a class="button" href="{resolve("Tutorial:First day").file}">Your first day</a> <a class="button" href="{resolve("Tutorials").file}">All guides</a> <a class="button" href="{resolve("Gameplay").file}">Gameplay</a></p></div></div>'
+        f'<p><a class="button" href="{resolve("Tutorial:First day").file}">Your first day</a> <a class="button" href="{resolve("Tutorials").file}">All guides</a> <a class="button" href="{resolve("Gameplay").file}">Gameplay</a> <a class="button" href="{resolve("Getting the game").file}">Get the game</a></p></div></div>'
         '<div class="cards">' + big("Item", "Items", "seachest", "from coconuts to golden toilets") + big("Islands", "Islands", "island-village", "eighteen kinds of them") + big("Boats", "Boats", "rowboat", "what floats, and for how long")
         + big("Survival", "Survival", "campfire", "water, food, sleep, warmth") + big("Creatures", "Creatures", "boar", "and what they want from you") + big("People", "People", "people", "Doug, Greta, Merv, Norman") + big("Company", "Business", "ferry", "from handline to cargo ship")
         + big("Events", "Events", "storm", "storms, blimps, elections") + "</div>"
@@ -639,7 +640,7 @@ def home():
 # ------------------------------------------------------------------------------------------------ pages
 
 current = None
-SIDE = [("Wiki", [("Main Page", "Main page"), ("Special:All pages", "All pages"), ("Special:Categories", "Categories")]), ("Guides", [("Tutorials", "All guides"), ("Tutorial:First day", "First day"), ("Controls", "Controls")]),
+SIDE = [("Wiki", [("Main Page", "Main page"), ("Special:All pages", "All pages"), ("Special:Categories", "Categories"), ("Getting the game", "Get the game")]), ("Guides", [("Tutorials", "All guides"), ("Tutorial:First day", "First day"), ("Controls", "Controls")]),
         ("Game", [("Gameplay", "Gameplay"), ("Item", "Items"), ("Crafting", "Crafting"), ("Islands", "Islands"), ("Boats", "Boats"), ("People", "People"), ("Creatures", "Creatures"), ("Survival", "Survival"), ("Phone", "Phone"), ("Company", "Business"), ("Events", "Events"), ("Multiplayer", "Multiplayer")])]
 
 
