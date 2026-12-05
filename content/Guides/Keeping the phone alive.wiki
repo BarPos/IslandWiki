@@ -2,7 +2,8 @@
 This guide is about '''battery''' and '''water'''.
 
 == Battery ==
-* It lasts three days in the pocket and forty minutes in the hand. Look, and put it away.
+* It lasts six days in the pocket and eighty minutes in the hand. Look, and put it away.
+* On a call, put it away too: the call goes on, and the battery lasts three hours instead of eighty minutes.
 * A cafe charges it for $1.00. Do it on every market day.
 * At home: a {{i|Solar charger}} and three hours of sun.
 * On the way: a {{i|Power bank}}, from [[Waive HQ]].

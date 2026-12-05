@@ -1,7 +1,7 @@
 # Phone
 {{infobox
 | picture = phone
-| Battery = three days of the game, or 40 real minutes with the screen on
+| Battery = six days of the game in the pocket, three real hours on a call in the pocket, 80 real minutes with the screen on
 | Room = 24 MB, and 12 for each of two {{i|Memory card|cards}}
 | Condition = cracked
 }}
@@ -34,6 +34,14 @@ The '''phone''' ({{key|Q}}) is cheap, cracked, and everything depends on it. Wha
 What the phone comes with fills it. Something has to go before anything else fits.
 
 == Battery ==
+{|
+! The phone is !! A full battery lasts
+| in the pocket || six days of the game
+| in the pocket, on a call || three real hours
+| in the hand, with the screen on || 80 real minutes
+|}
+A call goes on with the phone put away ({{key|Q}}), and the dark screen saves most of the battery.
+
 It beeps at 10%. Charging: at a cafe ($1.00), with a {{i|Solar charger}}, a {{i|Generator}} or a {{i|Power bank}}. A dead phone does nothing: no texts, no pins, no jobs. [[Captain Doug]] comes all the same if he was called before.
 
 == Signal ==
