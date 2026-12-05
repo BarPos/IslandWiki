@@ -19,6 +19,9 @@ On the store page the Free version is under "Download demo". It is not a demo: n
 * Everybody playing together needs the same version: it is at the bottom left of the title screen. When a new version comes out, all download it.
 * The Free version may be passed on to friends as it is. The Supporter version may not.
 
+== New versions ==
+When a newer version is on itch.io, the title screen says so in yellow, next to the version at the bottom left: "update available", and its number. The game asks itch.io once when it starts; Settings, "Look for updates on itch.io", turns that off. Download the new one, and tell the friends you play with: everybody needs the same version.
+
 == What a computer needs ==
 * '''Windows:''' 64-bit Windows 10 or 11, and a graphics card with DirectX 12 or Vulkan.
 * '''macOS:''' 13 or newer, on Apple silicon.
